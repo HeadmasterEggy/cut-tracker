@@ -89,7 +89,7 @@
       </div>
       <div class="col col-side">
     <div class="card o1 agent-only coach-card" id="coachCard">
-      <div class="coach-h"><i class="avatar">C</i><div><b>Claude 的点评</b><div class="muted" id="coachTime"></div></div></div>
+      <div class="coach-h"><i class="avatar">AI</i><div><b>AI 点评</b><div class="muted" id="coachTime"></div></div></div>
       <div class="coach" id="coachText"></div>
       <button class="ghost small coach-more" id="coachMore" hidden>展开全部</button>
     </div>
@@ -217,7 +217,7 @@
         <div><label>蛋白质 g/kg 体重</label><input id="sProtK" type="number" inputmode="decimal" step="0.1"></div>
       </div>
       <button class="manual" id="saveSet" style="margin-top:12px">保存设置</button>
-      <div class="muted agent-only" style="margin-top:8px">想改目标直接跟 Claude 说。</div>
+      <div class="muted agent-only" style="margin-top:8px">想改目标直接跟 AI 说。</div>
     </div>
     <div class="card">
       <h2>计算结果</h2>
@@ -246,7 +246,7 @@
   <button data-tab="foods"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>食物库</button>
   <button data-tab="settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>设置</button>
   <div class="side-goal" id="sideGoal"></div>
-  <div class="side-foot muted"><span class="manual">数据只存在本机浏览器</span><span class="agent-only">数据由 Claude 记账</span>← → 键切换日期</div>
+  <div class="side-foot muted"><span class="manual">数据只存在本机浏览器</span><span class="agent-only">数据由 AI 记账</span>← → 键切换日期</div>
 </nav>
 <div class="toast" id="toast"></div>
 
