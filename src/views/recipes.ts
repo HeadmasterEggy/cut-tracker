@@ -110,7 +110,7 @@ export function renderRecipes() {
 
   $('rcpList').innerHTML = list.length
     ? list.map(renderCard).join('')
-    : `<div class="card rcp-empty"><div class="rcp-empty-i">🍲</div><b>${all.length ? '没找到匹配的菜谱' : '还没有收录菜谱'}</b><div class="muted">${all.length ? '换个关键词或标签试试' : '把食谱截图发给 Claude 就能收进来'}</div></div>`;
+    : `<div class="card rcp-empty"><div class="rcp-empty-i">🍲</div><b>${all.length ? '没找到匹配的菜谱' : '还没有收录菜谱'}</b><div class="muted">${all.length ? '换个关键词或标签试试' : '把食谱截图发给 AI 就能收进来'}</div></div>`;
 }
 
 export function initRecipes() {
