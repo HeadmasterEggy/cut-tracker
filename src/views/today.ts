@@ -147,7 +147,10 @@ function renderFoods(p: ReturnType<typeof plan>, t: Totals) {
         <div><span>占当天热量</span><b>${t.kcal ? r0(f.kcal / t.kcal * 100) : 0}<small>%</small></b></div>
         <div><span>占蛋白目标</span><b>${r0(f.protein / p.protein * 100)}<small>%</small></b></div>
         <div><span>每 100 kcal 蛋白</span><b class="${dens >= goalRatio ? 'ok' : dens >= goalRatio / 2 ? '' : 'warn'}">${r1(dens)}<small>g</small></b></div>
-        <div class="fd-note">${f.fat != null && f.carbs != null ? `碳水 ${r1(f.carbs)} g · 脂肪 ${r1(f.fat)} g<br>` : ''}${verdict}${lib ? `<br>食物库：每 ${lib.per}${esc(lib.unit)} ${lib.kcal} kcal · ${lib.protein} g 蛋白` : ''}</div>
+        <div><span>碳水</span><b>${f.carbs != null ? `${r1(f.carbs)}<small>g</small>` : '—'}</b></div>
+        <div><span>膳食纤维</span><b>${f.fiber != null ? `${r1(f.fiber)}<small>g</small>` : '—'}</b></div>
+        <div><span>脂肪</span><b>${f.fat != null ? `${r1(f.fat)}<small>g</small>` : '—'}</b></div>
+        <div class="fd-note">${verdict}${lib ? `<br>食物库：每 ${lib.per}${esc(lib.unit)} ${lib.kcal} kcal · ${lib.protein} g 蛋白` : ''}</div>
       </div></div></div>
       <button class="del" data-food="${i}" aria-label="删除">×</button></li>`;
   }).join('')

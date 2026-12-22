@@ -182,14 +182,16 @@ def main():
     ap.add_argument("args", nargs="*")
     ap.add_argument("--date")
     ap.add_argument("--name")
+    ap.add_argument("--fiber", type=float)
     a = ap.parse_args()
     d, ds = load(), resolve_date(a.date)
     c, x = a.cmd, a.args
+    fib = {"fiber": round(a.fiber, 1)} if a.fiber is not None else {}
 
     if c == "food":
         label, kcal, prot = x[0], float(x[1]), float(x[2])
         day(d, ds)["foods"].append({"name": a.name or label, "label": label,
-                                    "kcal": round(kcal, 1), "protein": round(prot, 1), **fat_carbs(x, 3)})
+                                    "kcal": round(kcal, 1), "protein": round(prot, 1), **fat_carbs(x, 3), **fib})
     elif c == "lib":
         f = next((f for f in d["foods"] if f["name"] == x[0]), None)
         if not f:
@@ -200,6 +202,8 @@ def main():
              "protein": round(f["protein"] * amt / f["per"], 1)}
         if "fat" in f and "carbs" in f:
             e.update(fat=round(f["fat"] * amt / f["per"], 1), carbs=round(f["carbs"] * amt / f["per"], 1))
+        if "fiber" in f:
+            e.update(fiber=round(f["fiber"] * amt / f["per"], 1))
         day(d, ds)["foods"].append(e)
     elif c == "ex":
         e = {"type": x[0], "min": int(x[1]), "kcal": int(x[2]) if len(x) > 2 else 0}
@@ -220,15 +224,15 @@ def main():
         print("删掉了：", removed)
     elif c == "addlib":
         f = {"name": x[0], "per": float(x[1]), "unit": x[2], "kcal": float(x[3]), "protein": float(x[4]),
-             **fat_carbs(x, 5)}
+             **fat_carbs(x, 5), **fib}
         d["foods"] = [g for g in d["foods"] if g["name"] != f["name"]] + [f]
     elif c == "macros":
-        mc = fat_carbs(x, 2) or sys.exit("用法：macros food|lib N|名称 脂肪 碳水")
+        mc = fat_carbs(x, 2) or sys.exit("用法：macros food|lib N|名称 脂肪 碳水 [--fiber 纤维]")
         if x[0] == "food":
-            day(d, ds)["foods"][int(x[1]) - 1].update(mc)
+            day(d, ds)["foods"][int(x[1]) - 1].update({**mc, **fib})
         else:
             f = next((f for f in d["foods"] if f["name"] == x[1]), None) or sys.exit(f"食物库里没有「{x[1]}」")
-            f.update(mc)
+            f.update({**mc, **fib})
     elif c == "coach":
         d["coach"] = {"updated": now().isoformat(timespec="minutes"), "text": x[0]}
     elif c != "summary":

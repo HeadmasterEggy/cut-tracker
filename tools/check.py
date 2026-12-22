@@ -36,7 +36,9 @@ def check_num(where, v, lo, hi):
 
 
 def check_macros(where, f, hi):
-    """脂肪、碳水可以都没有（旧数据），有就两个都要有，而且和热量对得上。"""
+    """脂肪、碳水可以都没有（旧数据），有就两个都要有，而且和热量对得上；膳食纤维可选。"""
+    if "fiber" in f:
+        check_num(f"{where}.fiber", f["fiber"], 0, hi)
     has = [k for k in ("fat", "carbs") if k in f]
     if not has:
         return
