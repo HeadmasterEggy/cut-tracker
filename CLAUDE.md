@@ -1,6 +1,6 @@
-# 给 Claude 的记账规则
+# 给 AI 的记账规则
 
-Joey 在减脂，Claude 负责记账和给建议，网页（GitHub Pages）只读 `data/log.json` 做仪表盘。
+Joey 在减脂，AI 负责记账和给建议，网页（GitHub Pages）只读 `data/log.json` 做仪表盘。
 Joey 用中文写，回复也用中文，简短、口语，不要长篇大论。
 
 ## Joey 发来的东西怎么处理

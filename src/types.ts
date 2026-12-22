@@ -1,4 +1,4 @@
-// data/log.json 的结构（Claude 用 tools/log.py 写，网页只读）。
+// data/log.json 的结构（AI 用 tools/log.py 写，网页只读）。
 // 手动模式下 localStorage 里存的也是同一个结构。
 
 export type Sex = 'm' | 'f';

@@ -216,7 +216,7 @@ li.open .fd { grid-template-rows: 1fr; }
 .coach-h { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .coach-h b { font-size: 14px; }
 .coach-h .muted { font-size: 11px; }
-.avatar { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; font-style: normal; font-weight: 800; font-size: 14px; color: #04261a; background: linear-gradient(135deg, var(--accent), var(--blue)); flex: none; }
+.avatar { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; font-style: normal; font-weight: 800; font-size: 12px; color: #04261a; background: linear-gradient(135deg, var(--accent), var(--blue)); flex: none; }
 .coach { font-size: 14px; line-height: 1.65; }
 .coach p { margin: 0 0 6px; }
 .coach p:first-child { font-weight: 600; }
@@ -560,7 +560,7 @@ svg text { fill: var(--faint); font-size: 11px; font-family: -apple-system, "Pin
   #libList, body.agent #libList { grid-template-columns: 1fr; }
 }
 
-/* 仪表盘模式：数据来自 data/log.json，由 Claude 记账，网页只读 */
+/* 仪表盘模式：数据来自 data/log.json，由 AI 记账，网页只读 */
 .agent-only { display: none; }
 body.agent .agent-only { display: block; }
 body.agent .manual, body.agent button.del { display: none; }

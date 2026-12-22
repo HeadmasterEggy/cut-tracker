@@ -55,5 +55,5 @@ loadRemote().then(ok => {
     toast('先填一下身体数据');
   }
 });
-// 回到页面时刷新一下，拿到 Claude 刚记的
+// 回到页面时刷新一下，拿到 AI 刚记的
 document.addEventListener('visibilitychange', () => { if (!document.hidden && agentMode) loadRemote(); });

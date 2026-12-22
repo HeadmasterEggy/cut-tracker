@@ -1,4 +1,4 @@
-// 仪表盘模式（Claude 记账）：读 data/log.json，显示点评和最近 7 天
+// 仪表盘模式（AI 记账）：读 data/log.json，显示点评和最近 7 天
 import { S, agentMode, curDate, save, setAgentMode, setState, withDefaults } from '../state';
 import { plan, totals } from '../calc';
 import { $, esc, r0, shift, today } from '../util';
