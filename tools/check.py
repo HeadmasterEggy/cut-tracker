@@ -184,6 +184,48 @@ def check_log():
         if all(is_num(x) for x in (bw, b.get("fatMass"), b.get("bodyFat"))) and abs(b["fatMass"] / bw * 100 - b["bodyFat"]) > 1.5:
             err(w, f"脂肪 {b['fatMass']} kg ÷ 体重 {bw} = {b['fatMass'] / bw * 100:.1f}%，和体脂率 {b['bodyFat']}% 对不上，多半打错了")
 
+    if "recipes" in d:
+        rs = d["recipes"]
+        if not isinstance(rs, list):
+            err("recipes", "应该是数组（每个元素是一道菜谱）")
+        else:
+            rids = set()
+            for i, r in enumerate(rs):
+                rw = f"recipes[{i}]"
+                if not isinstance(r, dict):
+                    err(rw, "应该是对象")
+                    continue
+                rid = r.get("id")
+                if not isinstance(rid, str) or not rid.strip():
+                    err(rw, "缺少非空字符串 id")
+                elif rid in rids:
+                    err(rw, f"菜谱 id 重复：{rid!r}")
+                else:
+                    rids.add(rid)
+                if not isinstance(r.get("title"), str) or not r["title"].strip():
+                    err(rw, "缺少 title")
+                for key in ("ingredients", "seasonings"):
+                    if key not in r:
+                        if key == "ingredients":
+                            err(rw, "缺少 ingredients 数组")
+                        continue
+                    arr = r[key]
+                    if not isinstance(arr, list) or (key == "ingredients" and not arr):
+                        err(f"{rw}.{key}", "应该是非空数组" if key == "ingredients" else "应该是数组")
+                        continue
+                    for j, it in enumerate(arr, 1):
+                        if not isinstance(it, dict) or not isinstance(it.get("name"), str) or not it["name"].strip() or not isinstance(it.get("amount"), str) or not it["amount"].strip():
+                            err(f"{rw}.{key}[{j}]", "需要非空字符串 name 和 amount")
+                steps = r.get("steps")
+                if not isinstance(steps, list) or not steps or not all(isinstance(s, str) and s.strip() for s in steps):
+                    err(f"{rw}.steps", "应该是非空步骤字符串数组")
+                for key in ("tags", "tips"):
+                    if key in r and (not isinstance(r[key], list) or not all(isinstance(s, str) and s.strip() for s in r[key])):
+                        err(f"{rw}.{key}", "应该是字符串数组")
+                for key in ("subtitle", "image", "source", "time", "servings"):
+                    if key in r and not isinstance(r[key], str):
+                        err(f"{rw}.{key}", f"应该是字符串，现在是 {r[key]!r}")
+
     if "coach" in d:
         c = d["coach"]
         if not isinstance(c, dict) or not isinstance(c.get("text"), str):
