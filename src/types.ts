@@ -69,6 +69,27 @@ export interface BodyComp {
   subFat?: number; // 皮下脂肪率 %
 }
 
+export interface RecipeIngredient {
+  name: string;
+  amount: string;
+}
+
+/** 减脂菜谱（只读展示，数据存 data/log.json） */
+export interface Recipe {
+  id: string;
+  title: string;
+  subtitle?: string;
+  image?: string; // 相对路径，如 recipes/beef-radish-soup.jpg
+  source?: string;
+  tags?: string[];
+  time?: string; // 如 '约 30 分钟'
+  servings?: string; // 如 '2–3 餐'
+  ingredients: RecipeIngredient[];
+  seasonings?: RecipeIngredient[];
+  steps: string[];
+  tips?: string[];
+}
+
 /** 'YYYY-MM-DD' 日期字符串 */
 export type DateStr = string;
 
@@ -78,6 +99,7 @@ export interface LogData {
   days: Record<DateStr, Day>;
   weights: Record<DateStr, number>;
   body?: Record<DateStr, BodyComp>; // 体脂秤读数，一天一条（同一天再称会覆盖）
+  recipes?: Recipe[]; // 减脂菜谱
   coach?: Coach;
 }
 
