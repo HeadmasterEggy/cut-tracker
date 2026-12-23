@@ -264,6 +264,16 @@
    "fat": 3.7,
    "carbs": 11.4,
    "fiber": 1.8
+  },
+  {
+   "name": "Birch & Waite Yoghurt Ranch 酱",
+   "per": 25.0,
+   "unit": "ml",
+   "kcal": 69.0,
+   "protein": 0.8,
+   "fat": 6.5,
+   "carbs": 1.9,
+   "fiber": 0.0
   }
  ],
  "days": {
@@ -1369,13 +1379,22 @@
      "fiber": 5.4
     },
     {
-     "name": "Woolworths Asian Style Salad Kit",
-     "label": "Woolworths Asian Style Salad Kit 4份",
-     "kcal": 360.0,
-     "protein": 8.0,
-     "fat": 14.8,
-     "carbs": 45.6,
+     "name": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
+     "label": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
+     "kcal": 235.0,
+     "protein": 7.0,
+     "fat": 8.9,
+     "carbs": 32.0,
      "fiber": 7.2
+    },
+    {
+     "name": "Birch & Waite Yoghurt Ranch 酱",
+     "label": "Birch & Waite Yoghurt Ranch 酱 50ml",
+     "kcal": 138.0,
+     "protein": 1.6,
+     "fat": 13.0,
+     "carbs": 3.8,
+     "fiber": 0.0
     }
    ],
    "ex": []
@@ -1402,8 +1421,8 @@
  },
  "setupDone": true,
  "coach": {
-  "updated": "2026-12-23T22:31+11:00",
-  "text": "12-23：已吃 2110 / 1594 kcal（超 516），蛋白 137 / 144 g（基本凑够），碳水 176 / 138 g、脂肪 95 / 51 g、膳食纤维约 32.8 g（纤维超棒！）。整袋沙拉（350g）其实有 360 kcal（酱料和脆面占了不少）；今天超了没关系，不用饿回来，明天正常按 1594 kcal 吃、少点酱料和肥肉就行。"
+  "updated": "2026-12-23T22:35+11:00",
+  "text": "12-23：已吃 2123 / 1594 kcal（超 529），蛋白 138 / 144 g（基本凑够），碳水 166 / 138 g、脂肪 102 / 51 g、膳食纤维约 32.8 g（纤维超棒！）。沙拉已改成去原酱 + Birch & Waite Yoghurt Ranch 50 mL（估，约 138 kcal）；要是倒得比 50 mL 少或没放脆面，热量会低不少。明天正常按 1594 kcal 吃就行。"
  },
  "body": {
   "2026-11-22": {
