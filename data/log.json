@@ -1360,15 +1360,6 @@
      "fiber": 0.0
     },
     {
-     "name": "Woolworths Asian Style Salad Kit",
-     "label": "Woolworths Asian Style Salad Kit 1份",
-     "kcal": 90.0,
-     "protein": 2.0,
-     "fat": 3.7,
-     "carbs": 11.4,
-     "fiber": 1.8
-    },
-    {
      "name": "橙子 1 个（带皮 318g，去皮约 223g）",
      "label": "橙子 1 个（带皮 318g，去皮约 223g）",
      "kcal": 105.0,
@@ -1376,6 +1367,15 @@
      "fat": 0.3,
      "carbs": 26.0,
      "fiber": 5.4
+    },
+    {
+     "name": "Woolworths Asian Style Salad Kit",
+     "label": "Woolworths Asian Style Salad Kit 4份",
+     "kcal": 360.0,
+     "protein": 8.0,
+     "fat": 14.8,
+     "carbs": 45.6,
+     "fiber": 7.2
     }
    ],
    "ex": []
@@ -1402,8 +1402,8 @@
  },
  "setupDone": true,
  "coach": {
-  "updated": "2026-12-23T22:27+11:00",
-  "text": "12-23：已吃 1840 / 1594 kcal（超 246），蛋白 131 / 144 g（差 13 g），碳水 141 / 138 g、脂肪 84 / 51 g、膳食纤维约 27.4 g（纤维很棒！）。今天主要是牛肉卷按肥牛估高了一点，如果实际是偏瘦款热量会低不少；今晚不用再补了，明天正常按 1594 kcal 吃就行。"
+  "updated": "2026-12-23T22:31+11:00",
+  "text": "12-23：已吃 2110 / 1594 kcal（超 516），蛋白 137 / 144 g（基本凑够），碳水 176 / 138 g、脂肪 95 / 51 g、膳食纤维约 32.8 g（纤维超棒！）。整袋沙拉（350g）其实有 360 kcal（酱料和脆面占了不少）；今天超了没关系，不用饿回来，明天正常按 1594 kcal 吃、少点酱料和肥肉就行。"
  },
  "body": {
   "2026-11-22": {
