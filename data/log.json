@@ -247,15 +247,6 @@
    "carbs": 53.1
   },
   {
-   "name": "Coles Hot Roast Beef",
-   "per": 100.0,
-   "unit": "g",
-   "kcal": 209.0,
-   "protein": 20.6,
-   "fat": 13.2,
-   "carbs": 0.5
-  },
-  {
    "name": "Woolworths Asian Style Salad Kit",
    "per": 1.0,
    "unit": "份",
@@ -273,6 +264,16 @@
    "protein": 0.8,
    "fat": 6.5,
    "carbs": 1.9,
+   "fiber": 0.0
+  },
+  {
+   "name": "Coles Hot Roast Beef",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 209.0,
+   "protein": 20.6,
+   "fat": 13.2,
+   "carbs": 1.7,
    "fiber": 0.0
   }
  ],
@@ -1361,15 +1362,6 @@
      "fiber": 3.6
     },
     {
-     "name": "牛肉卷 250g（估：常规肥牛卷）",
-     "label": "牛肉卷 250g（估：常规肥牛卷）",
-     "kcal": 600.0,
-     "protein": 45.0,
-     "fat": 46.0,
-     "carbs": 0.0,
-     "fiber": 0.0
-    },
-    {
      "name": "橙子 1 个（带皮 318g，去皮约 223g）",
      "label": "橙子 1 个（带皮 318g，去皮约 223g）",
      "kcal": 105.0,
@@ -1394,6 +1386,15 @@
      "protein": 1.6,
      "fat": 13.0,
      "carbs": 3.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 250g",
+     "kcal": 522.5,
+     "protein": 51.5,
+     "fat": 33.0,
+     "carbs": 4.2,
      "fiber": 0.0
     }
    ],
@@ -1454,12 +1455,12 @@
      "fiber": 0.0
     },
     {
-     "name": "牛肉卷 100g（估：昨天同款常规肥牛卷）",
-     "label": "牛肉卷 100g（估：昨天同款常规肥牛卷）",
-     "kcal": 240.0,
-     "protein": 18.0,
-     "fat": 18.4,
-     "carbs": 0.0,
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 100g",
+     "kcal": 209.0,
+     "protein": 20.6,
+     "fat": 13.2,
+     "carbs": 1.7,
      "fiber": 0.0
     }
    ],
@@ -1488,8 +1489,8 @@
  },
  "setupDone": true,
  "coach": {
-  "updated": "2026-12-24T15:10+11:00",
-  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。烤鸡肉改成 100g、加上昨天同款牛肉卷 100g 后，今天已吃 1295 / 1577 kcal（剩 282），蛋白 86 / 142 g（差 57 g），脂肪 59 / 51 g 略超、碳水 104 / 138 g。晚上剩下的 282 kcal 尽量全给低脂高蛋白（比如 160–170g 熟鸡胸肉或两勺蛋白粉），把蛋白拉满、稳过 1500 下限。"
+  "updated": "2026-12-24T15:12+11:00",
+  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。已把昨天和今天的熟牛肉都按包装上的 Coles Hot Roast Beef 修正（每 100g 209 kcal / 20.6 g 蛋白 / 13.2 g 脂肪）。今天目前 1264 / 1577 kcal（剩 313），蛋白 88 / 142 g（差 54 g），脂肪 54 / 51 g 刚好卡线、碳水 106 / 138 g。晚上剩下的 313 kcal 尽量全给低脂高蛋白（比如 160g 熟鸡胸肉配点青菜），蛋白就能直接凑够。"
  },
  "body": {
   "2026-11-22": {
