@@ -1502,12 +1502,12 @@
     },
     {
      "name": "Coles Kitchen American BBQ Salad Kit",
-     "label": "Coles Kitchen American BBQ Salad Kit 100g",
-     "kcal": 84.4,
-     "protein": 1.9,
-     "fat": 5.7,
-     "carbs": 5.0,
-     "fiber": 3.1
+     "label": "Coles Kitchen American BBQ Salad Kit 400g",
+     "kcal": 337.6,
+     "protein": 7.6,
+     "fat": 22.8,
+     "carbs": 20.0,
+     "fiber": 12.4
     }
    ],
    "ex": []
@@ -1535,8 +1535,8 @@
  },
  "setupDone": true,
  "coach": {
-  "updated": "2026-12-24T23:30+11:00",
-  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。今天收工在 1628 / 1577 kcal（仅超 51，控制很稳！），蛋白 123 / 142 g（差 19 g），碳水 139 / 138 g、脂肪 63 / 51 g。昨天漏记的大杯全脂奶（295 kcal）和橙子 350g 也已补改，昨天总计 2428 kcal。明天正常按 1577 kcal 吃、蛋白稍微再拉高一点就行。"
+  "updated": "2026-12-24T23:32+11:00",
+  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。BBQ 沙拉已改成整袋 400g（338 kcal / 7.6 g 蛋白 / 12.4 g 纤维），今天收工在 1882 / 1577 kcal（超 305），蛋白 129 / 142 g（差 13 g），碳水 154 / 138 g、脂肪 80 / 51 g。整袋沙拉酱料热量不低，但纤维吃得很足；明天正常按 1577 kcal 吃就行。"
  },
  "body": {
   "2026-11-22": {
