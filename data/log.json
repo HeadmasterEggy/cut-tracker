@@ -275,6 +275,16 @@
    "fat": 13.2,
    "carbs": 1.7,
    "fiber": 0.0
+  },
+  {
+   "name": "Coles Kitchen American BBQ Salad Kit",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 84.4,
+   "protein": 1.9,
+   "fat": 5.7,
+   "carbs": 5.0,
+   "fiber": 3.1
   }
  ],
  "days": {
@@ -1362,15 +1372,6 @@
      "fiber": 3.6
     },
     {
-     "name": "橙子 1 个（带皮 318g，去皮约 223g）",
-     "label": "橙子 1 个（带皮 318g，去皮约 223g）",
-     "kcal": 105.0,
-     "protein": 2.0,
-     "fat": 0.3,
-     "carbs": 26.0,
-     "fiber": 5.4
-    },
-    {
      "name": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
      "label": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
      "kcal": 235.0,
@@ -1395,6 +1396,24 @@
      "protein": 45.0,
      "fat": 46.0,
      "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "label": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "kcal": 115.0,
+     "protein": 2.2,
+     "fat": 0.3,
+     "carbs": 28.9,
+     "fiber": 5.9
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
      "fiber": 0.0
     }
    ],
@@ -1462,6 +1481,33 @@
      "fat": 13.2,
      "carbs": 1.7,
      "fiber": 0.0
+    },
+    {
+     "name": "烤鸡胸 100g（估）",
+     "label": "烤鸡胸 100g（估）",
+     "kcal": 165.0,
+     "protein": 31.0,
+     "fat": 3.6,
+     "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "label": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "kcal": 115.0,
+     "protein": 2.2,
+     "fat": 0.3,
+     "carbs": 28.9,
+     "fiber": 5.9
+    },
+    {
+     "name": "Coles Kitchen American BBQ Salad Kit",
+     "label": "Coles Kitchen American BBQ Salad Kit 100g",
+     "kcal": 84.4,
+     "protein": 1.9,
+     "fat": 5.7,
+     "carbs": 5.0,
+     "fiber": 3.1
     }
    ],
    "ex": []
@@ -1489,8 +1535,8 @@
  },
  "setupDone": true,
  "coach": {
-  "updated": "2026-12-24T15:13+11:00",
-  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。今天吃的 100g 是 Coles Hot Roast Beef（209 kcal / 20.6 g 蛋白）；昨天的肥牛卷 250g 已改回原样。今天目前 1264 / 1577 kcal（剩 313），蛋白 88 / 142 g（差 54 g），脂肪 54 / 51 g 刚好卡线、碳水 106 / 138 g。晚上剩下的 313 kcal 尽量全给低脂高蛋白（比如 160g 熟鸡胸肉配点青菜），蛋白就能直接凑够。"
+  "updated": "2026-12-24T23:30+11:00",
+  "text": "12-24：早称 88.9 kg（7 天均重 91.1 kg）。今天收工在 1628 / 1577 kcal（仅超 51，控制很稳！），蛋白 123 / 142 g（差 19 g），碳水 139 / 138 g、脂肪 63 / 51 g。昨天漏记的大杯全脂奶（295 kcal）和橙子 350g 也已补改，昨天总计 2428 kcal。明天正常按 1577 kcal 吃、蛋白稍微再拉高一点就行。"
  },
  "body": {
   "2026-11-22": {
