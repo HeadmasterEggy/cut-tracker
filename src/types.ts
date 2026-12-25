@@ -97,6 +97,7 @@ export interface WorkoutExercise {
   name: string;
   en?: string; // 英文名，方便在健身房找器械或搜教学
   image?: string; // 相对路径，如 workouts/back-extension.jpg
+  frames?: string[]; // 多帧动作图，悬停/点击时像 GIF 一样循环播放
   focus: string; // 主要发力部位
   equipment: string; // 器械 / 场地
   sets: string; // 组数 × 次数
@@ -109,6 +110,7 @@ export interface WorkoutExercise {
 /** 训练计划（只读展示，数据存 data/log.json） */
 export interface WorkoutPlan {
   id: string;
+  group?: string; // 分区短名，如 腰部 / 背部 / 练腿 / 胸部 / 肩臂
   title: string;
   subtitle?: string;
   tags?: string[];

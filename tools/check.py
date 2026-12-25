@@ -248,6 +248,8 @@ def check_log():
                     wids.add(wid)
                 if not isinstance(wp.get("title"), str) or not wp["title"].strip():
                     err(ww, "缺少 title")
+                if "group" in wp and (not isinstance(wp["group"], str) or not wp["group"].strip()):
+                    err(f"{ww}.group", "应该是非空字符串")
                 exs = wp.get("exercises")
                 if not isinstance(exs, list) or not exs:
                     err(f"{ww}.exercises", "应该是非空动作数组")
@@ -270,6 +272,8 @@ def check_log():
                             err(f"{ew}.{key}", "缺少非空字符串")
                     if "image" in ex and not isinstance(ex["image"], str):
                         err(f"{ew}.image", f"应该是字符串，现在是 {ex['image']!r}")
+                    if "frames" in ex and (not isinstance(ex["frames"], list) or len(ex["frames"]) < 2 or not all(isinstance(s, str) and s.strip() for s in ex["frames"])):
+                        err(f"{ew}.frames", "应该是至少 2 张图片路径的数组")
                     cues = ex.get("cues")
                     if not isinstance(cues, list) or not cues or not all(isinstance(s, str) and s.strip() for s in cues):
                         err(f"{ew}.cues", "应该是非空动作要点字符串数组")

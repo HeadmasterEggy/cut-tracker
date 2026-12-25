@@ -7,6 +7,7 @@ import {
   setFlash, setRing, shakeEl, staggerList,
 } from '../anim';
 import { renderAgent } from './agent';
+import { getDoneWorkouts, removeDoneWorkout, renderWorkout } from './workout';
 
 const PAL = ['#3ddc97', '#6ea8ff', '#b197fc', '#fbbf24', '#f472b6', '#2dd4bf', '#fb923c', '#a3e635'];
 const WK = '日一二三四五六';
@@ -63,18 +64,31 @@ export function renderToday() {
   $('dayHint').textContent = hint;
   // 电脑端总览里的几个数
   const wToday = S.weights[curDate], ratio = t.kcal ? t.protein / t.kcal * 100 : 0, goalRatio = p.protein / p.target * 100;
+  const doneWk = getDoneWorkouts(curDate);
+  const exKpiVal = t.exMin || !doneWk.length
+    ? `${numSpan(t.exMin)} <small>分钟${t.exKcal ? ` · ${r0(t.exKcal)} kcal` : ''}${doneWk.length ? ` · ${doneWk.length} 动作` : ''}</small>`
+    : `${numSpan(doneWk.length)} <small>个训练动作</small>`;
   $('heroKpis').innerHTML = `
-    <div class="stat"><span class="muted">运动</span><b>${numSpan(t.exMin)} <small>分钟${t.exKcal ? ` · ${r0(t.exKcal)} kcal` : ''}</small></b></div>
+    <div class="stat"><span class="muted">运动</span><b>${exKpiVal}</b></div>
     <div class="stat"><span class="muted">${wToday ? '当天体重' : '最近体重'}</span><b>${numSpan(r1(wToday || p.w), 1)} <small>kg</small></b></div>
     <div class="stat" title="目标比例 ${r1(goalRatio)} g / 100 kcal"><span class="muted">每 100 kcal 蛋白</span><b class="${!t.kcal ? '' : ratio >= goalRatio ? 'ok' : 'warn'}">${t.kcal ? numSpan(r1(ratio), 1) : '—'} <small>g · 目标 ${r1(goalRatio)}</small></b></div>`;
   animateNums($('heroKpis'));
   renderDeficit(p.tdee, t.kcal, isToday);
   renderFoods(p, t);
 
-  $('exList').innerHTML = d.ex.length ? d.ex.map((e, i) => `
+  const exRows = d.ex.map((e, i) => `
     <li><span class="ex-ic">${/力量|练/.test(e.type) ? '🏋️' : /跑/.test(e.type) ? '🏃' : /骑/.test(e.type) ? '🚴' : '🚶'}</span><span class="name">${esc(e.type)}</span>
       <span class="num">${e.min || 0} 分钟${e.kcal ? `<br><span class="muted">${e.kcal} kcal</span>` : ''}</span>
-      <button class="del" data-ex="${i}" aria-label="删除">×</button></li>`).join('')
+      <button class="del" data-ex="${i}" aria-label="删除">×</button></li>`);
+  const wkRows = doneWk.map(w => `
+    <li class="wk-today-li"><span class="ex-ic">🏋️</span><span class="name"><span class="wk-today-g">${esc(w.group)}</span>${esc(w.name)}</span>
+      <span class="num"><span class="muted">${esc(w.sets)}</span></span>
+      <button type="button" class="wk-x" data-wkdel="${esc(w.key)}" aria-label="取消该动作">×</button></li>`);
+  const wkFoot = doneWk.length
+    ? `<li class="wk-today-foot"><span class="muted">本机打卡 ${doneWk.length} 个动作</span><button type="button" class="ghost small" data-wkcopy="1">复制发给 AI</button></li>`
+    : '';
+  $('exList').innerHTML = (exRows.length || wkRows.length)
+    ? exRows.join('') + wkRows.join('') + wkFoot
     : `<li class="muted empty">${isToday ? '今天' : '这天'}还没运动</li>`;
   applyFlash('foodList'); applyFlash('exList');
 
@@ -308,6 +322,22 @@ export function initToday() {
     if (navigator.vibrate) navigator.vibrate(8);
   };
   $('exList').onclick = e => {
+    const wkCopy = (e.target as Element).closest<HTMLElement>('[data-wkcopy]');
+    if (wkCopy) {
+      const doneWk = getDoneWorkouts(curDate);
+      const txt = `${curDate === today() ? '今天' : curDate} 练了：` + doneWk.map(w => `${w.name}（${w.group}）`).join('、');
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(txt).then(() => toast('已复制，发给 AI 可永久同步')).catch(() => toast(txt));
+      else toast(txt);
+      return;
+    }
+    const wkDel = (e.target as Element).closest<HTMLElement>('[data-wkdel]');
+    if (wkDel) {
+      const k = wkDel.dataset.wkdel!;
+      removeDoneWorkout(k, curDate);
+      renderToday(); renderWorkout();
+      toast('已取消该训练动作');
+      return;
+    }
     const b = (e.target as Element).closest<HTMLElement>('[data-ex]'); if (!b) return;
     const i = Number(b.dataset.ex), dd = day(curDate);
     removeAnimated(b.closest('li'), () => {
