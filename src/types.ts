@@ -92,6 +92,31 @@ export interface Recipe {
   tips?: string[];
 }
 
+export interface WorkoutExercise {
+  id: string;
+  name: string;
+  en?: string; // 英文名，方便在健身房找器械或搜教学
+  image?: string; // 相对路径，如 workouts/back-extension.jpg
+  focus: string; // 主要发力部位
+  equipment: string; // 器械 / 场地
+  sets: string; // 组数 × 次数
+  rest?: string; // 组间休息
+  difficulty?: string; // 入门 / 进阶
+  cues: string[]; // 动作要点
+  avoid?: string; // 常见错误提醒
+}
+
+/** 训练计划（只读展示，数据存 data/log.json） */
+export interface WorkoutPlan {
+  id: string;
+  title: string;
+  subtitle?: string;
+  tags?: string[];
+  duration?: string;
+  notes?: string[];
+  exercises: WorkoutExercise[];
+}
+
 /** 'YYYY-MM-DD' 日期字符串 */
 export type DateStr = string;
 
@@ -102,6 +127,7 @@ export interface LogData {
   weights: Record<DateStr, number>;
   body?: Record<DateStr, BodyComp>; // 体脂秤读数，一天一条（同一天再称会覆盖）
   recipes?: Recipe[]; // 减脂菜谱
+  workouts?: WorkoutPlan[]; // 训练计划
   coach?: Coach;
 }
 

@@ -228,6 +228,52 @@ def check_log():
                     if key in r and not isinstance(r[key], str):
                         err(f"{rw}.{key}", f"应该是字符串，现在是 {r[key]!r}")
 
+    if "workouts" in d:
+        ws_list = d["workouts"]
+        if not isinstance(ws_list, list):
+            err("workouts", "应该是数组（每个元素是一个训练计划）")
+        else:
+            wids = set()
+            for i, wp in enumerate(ws_list):
+                ww = f"workouts[{i}]"
+                if not isinstance(wp, dict):
+                    err(ww, "应该是对象")
+                    continue
+                wid = wp.get("id")
+                if not isinstance(wid, str) or not wid.strip():
+                    err(ww, "缺少非空字符串 id")
+                elif wid in wids:
+                    err(ww, f"训练计划 id 重复：{wid!r}")
+                else:
+                    wids.add(wid)
+                if not isinstance(wp.get("title"), str) or not wp["title"].strip():
+                    err(ww, "缺少 title")
+                exs = wp.get("exercises")
+                if not isinstance(exs, list) or not exs:
+                    err(f"{ww}.exercises", "应该是非空动作数组")
+                    continue
+                eids = set()
+                for j, ex in enumerate(exs, 1):
+                    ew = f"{ww}.exercises[{j}]"
+                    if not isinstance(ex, dict):
+                        err(ew, "应该是对象")
+                        continue
+                    eid = ex.get("id")
+                    if not isinstance(eid, str) or not eid.strip():
+                        err(ew, "缺少非空字符串 id")
+                    elif eid in eids:
+                        err(ew, f"动作 id 重复：{eid!r}")
+                    else:
+                        eids.add(eid)
+                    for key in ("name", "focus", "equipment", "sets"):
+                        if not isinstance(ex.get(key), str) or not ex[key].strip():
+                            err(f"{ew}.{key}", "缺少非空字符串")
+                    if "image" in ex and not isinstance(ex["image"], str):
+                        err(f"{ew}.image", f"应该是字符串，现在是 {ex['image']!r}")
+                    cues = ex.get("cues")
+                    if not isinstance(cues, list) or not cues or not all(isinstance(s, str) and s.strip() for s in cues):
+                        err(f"{ew}.cues", "应该是非空动作要点字符串数组")
+
     if "coach" in d:
         c = d["coach"]
         if not isinstance(c, dict) or not isinstance(c.get("text"), str):
