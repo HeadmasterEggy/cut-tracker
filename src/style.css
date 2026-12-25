@@ -783,3 +783,146 @@ body.agent #tab-settings input, body.agent #tab-settings select { pointer-events
   .wk-prog-w { min-width: 220px; }
   .wk-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
 }
+
+/* ---------- 极简视觉化动效 & 今日运动新 UI ---------- */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+@keyframes exPulseRing {
+  0% { transform: scale(.82); opacity: .65; }
+  70% { transform: scale(1.45); opacity: 0; }
+  100% { transform: scale(1.45); opacity: 0; }
+}
+@keyframes exFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+
+/* 进度条微流光 */
+.meter-fill, .dz-prog .bar > div, .hdr-prog > div, .sg-bar i { position: relative; overflow: hidden; }
+.meter-fill::after, .dz-prog .bar > div::after {
+  content: ''; position: absolute; inset: 0; width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.32), transparent);
+  animation: shimmer 2.8s var(--ease) infinite;
+}
+.meter-s { display: flex; justify-content: flex-end; font-size: 11px; margin-top: 2px; }
+.meter-h span { white-space: nowrap; }
+@media (max-width: 480px) {
+  .mc { padding: 6px 5px; }
+  .mc b { font-size: 14px; line-height: 1.15; }
+  .mc b small { display: block; margin-left: 0; font-size: 10px; opacity: .78; }
+}
+
+/* 紧凑缺口卡片 */
+.dz-badge {
+  font-family: var(--num); font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+  background: rgba(var(--accent-rgb),.12); color: var(--accent);
+}
+.dz-badge.warn { background: rgba(var(--warn-rgb),.14); color: var(--warn); }
+.dz-key.dz-compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.dz-key.dz-compact .dz-tile { padding: 9px 10px; }
+.dz-key.dz-compact .dz-tile b { font-size: 18px; }
+.dz-key.dz-compact .dz-tile span { font-size: 11px; }
+
+/* 今日运动新 UI */
+.ex-h { display: flex; align-items: center; gap: 8px; }
+.ex-pulse {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--faint); position: relative; display: inline-block;
+}
+.ex-pulse.on { background: var(--accent); box-shadow: 0 0 8px rgba(var(--accent-rgb),.7); }
+.ex-pulse.on::after {
+  content: ''; position: absolute; inset: -4px; border-radius: 50%;
+  border: 1.5px solid var(--accent); animation: exPulseRing 2s ease-out infinite;
+}
+.ex-pill {
+  font-family: var(--num); font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+  background: var(--card-2); color: var(--muted); border: 1px solid var(--line);
+}
+.ex-pill.on { background: rgba(var(--accent-rgb),.14); color: var(--accent); border-color: rgba(var(--accent-rgb),.32); }
+.ex-list { display: flex; flex-direction: column; gap: 6px; }
+.ex-list li.ex-item {
+  border-bottom: none; padding: 8px 10px; border-radius: 12px;
+  background: var(--card-2); border: 1px solid var(--line); gap: 8px;
+}
+.ex-list li.ex-item:hover { border-color: rgba(var(--accent-rgb),.35); background: rgba(var(--accent-rgb),.04); }
+.ex-tag {
+  font-family: var(--num); font-size: 11px; font-weight: 600; color: var(--muted);
+  background: var(--raise); padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.ex-list li.ex-empty {
+  border-bottom: none; flex-direction: column; justify-content: center; align-items: center;
+  gap: 12px; padding: 18px 10px 12px; text-align: center;
+}
+.ex-orb {
+  position: relative; width: 52px; height: 52px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: radial-gradient(circle, rgba(var(--accent-rgb),.18), rgba(var(--blue-rgb),.06) 70%);
+  border: 1px solid rgba(var(--accent-rgb),.3); color: var(--accent);
+  animation: exFloat 3s ease-in-out infinite;
+}
+.ex-orb svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ex-ring {
+  position: absolute; inset: -4px; border-radius: 50%; border: 1px solid rgba(var(--accent-rgb),.35);
+  animation: exPulseRing 2.6s ease-out infinite; pointer-events: none;
+}
+.ex-ring.r2 { animation-delay: 1.3s; }
+.ex-cta {
+  width: auto; padding: 7px 16px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: linear-gradient(135deg, rgba(var(--accent-rgb),.18), rgba(var(--blue-rgb),.16));
+  color: var(--accent); border: 1px solid rgba(var(--accent-rgb),.4);
+}
+.ex-cta:hover { filter: brightness(1.15); transform: translateY(-1px); }
+
+/* ---------- 电脑端「今天」一屏 Bento 仪表盘（无整页滚动） ---------- */
+@media (min-width: 1100px) and (min-height: 740px) {
+  body:has(#tab-today.on) { height: 100vh; overflow: hidden; padding-bottom: 0; display: flex; flex-direction: column; }
+  body:has(#tab-today.on) header { padding: 14px 32px 10px; flex: none; }
+  body:has(#tab-today.on) main {
+    flex: 1; min-height: 0; width: 100%; max-width: 1360px;
+    padding: 0 32px 16px; display: flex; flex-direction: column;
+  }
+  #tab-today.on { flex: 1; min-height: 0; gap: 12px; }
+  #tab-today.on .week-card { padding: 10px 16px; flex: none; }
+  #tab-today.on .week-h { margin-bottom: 6px; }
+  #tab-today.on .wd { padding: 6px 6px; }
+  #tab-today.on .cols {
+    flex: 1; min-height: 0; gap: 14px; align-items: stretch;
+    grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  }
+  #tab-today.on .col { min-height: 0; height: 100%; gap: 14px; }
+  #tab-today.on .card { padding: 16px 18px; }
+  #tab-today.on .card-h { margin-bottom: 8px; }
+  /* 左上 Hero 紧凑化 */
+  #tab-today.on .hero { flex: none; padding: 16px 20px; gap: 22px; }
+  #tab-today.on .ring-wrap { width: 164px; }
+  #tab-today.on .ring-center .big { font-size: 36px; }
+  #tab-today.on .hero-side { gap: 10px; }
+  #tab-today.on .meter-bar { height: 8px; }
+  #tab-today.on .mc { padding: 6px 8px; }
+  #tab-today.on .mc b { font-size: 14px; }
+  #tab-today.on .hero-kpis { gap: 8px; margin-top: 0; }
+  #tab-today.on .hero-kpis .stat { padding: 7px 10px; }
+  #tab-today.on .hero-kpis .stat b { font-size: 17px; }
+  /* 左下 食物卡占满剩余高度，内部平滑滚动 */
+  #tab-today.on .food-card { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  #tab-today.on .stack-w { flex: none; margin-bottom: 6px; }
+  #tab-today.on #foodList {
+    flex: 1; min-height: 0; overflow-y: auto; padding-right: 4px;
+    scrollbar-width: thin; scrollbar-color: #334155 transparent;
+  }
+  /* 右列三张卡严丝合缝铺满 */
+  #tab-today.on .deficit-card { flex: none; }
+  #tab-today.on .dz-prog { margin-top: 8px; }
+  #tab-today.on .week-sum { flex: none; }
+  #tab-today.on .wbars { height: 112px; margin-bottom: 8px; }
+  #tab-today.on #weekStats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  #tab-today.on #weekStats .stat { padding: 6px 8px; }
+  #tab-today.on #weekStats .stat b { font-size: 15px; }
+  #tab-today.on .ex-card { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  #tab-today.on #exList {
+    flex: 1; min-height: 0; overflow-y: auto; justify-content: center;
+    scrollbar-width: thin; scrollbar-color: #334155 transparent;
+  }
+  #tab-today.on #exList:has(.ex-item) { justify-content: flex-start; }
+}

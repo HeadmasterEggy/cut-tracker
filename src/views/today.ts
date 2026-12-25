@@ -1,6 +1,6 @@
 // 「今天」页：进度环、吃了什么、运动、日期切换
 import { S, curDate, setCurDate, day, save } from '../state';
-import { deficitPlan, KCAL_PER_KG, macros, plan, totals, type Totals } from '../calc';
+import { deficitPlan, macros, plan, totals, type Totals } from '../calc';
 import { $, $in, $sel, esc, r0, r1, shift, today, toast } from '../util';
 import {
   RM, animateNums, applyFlash, confetti, countTo, flashBtn, floatText, numSpan, removeAnimated, retrigger,
@@ -37,59 +37,64 @@ export function renderToday() {
   kb.className = 'meter-fill' + (left < -150 ? ' bad' : left < 0 ? ' warn' : '');
   $('floorTick').style.left = Math.min(100, p.floor / p.target * 100) + '%';
   $('kcalSub').innerHTML = left >= 0
-    ? `还能吃 <b>${r0(left)}</b> kcal · 竖线是下限 ${p.floor}`
-    : `超了 <b>${r0(-left)}</b> kcal，明天正常吃就好`;
+    ? `剩 <b>${r0(left)}</b>`
+    : `超 <b>${r0(-left)}</b>`;
   $('proteinLine').innerHTML = `${r0(t.protein)} <small>/ ${r0(p.protein)} g</small>`;
   $('proteinBar').style.width = Math.min(100, pPct * 100) + '%';
   const short = p.protein - t.protein;
-  $('proteinSub').innerHTML = short > 0
-    ? `还差 <b>${r0(short)}</b> g ≈ 熟鸡胸 ${r0(short / 31 * 100)} g`
-    : '已达标 ✓';
+  $('proteinSub').innerHTML = short > 0 ? `差 <b>${r0(short)}</b> g` : '✓';
 
-  // 三大营养素：已吃 / 每天目标。没记脂肪、碳水的条目不算进去，会在标题里说明
+  // 三大营养素：紧凑视觉进度条
   const m = macros(p);
   const mc = (cls: string, name: string, ate: number, goal: number) => `
-      <div class="mc ${cls}"><span>${name}</span><b>${r0(ate)}<small> g</small></b>
-        <i class="mc-bar"><i style="width:${Math.min(100, goal ? ate / goal * 100 : 0)}%"></i></i><em>目标 ${r0(goal)} g</em></div>`;
+      <div class="mc ${cls}"><span>${name}</span><b>${r0(ate)}<small> / ${r0(goal)}g</small></b>
+        <i class="mc-bar"><i style="width:${Math.min(100, goal ? ate / goal * 100 : 0)}%"></i></i></div>`;
   $('macroBox').innerHTML = `
-    <div class="mc-h">三大营养素 <small>已吃 / 目标（按 ${r0(p.target)} kcal）${t.noMacro ? ` · ${t.noMacro} 条没记碳水脂肪` : ''}</small></div>
-    <div class="mc-row">${mc('p', '蛋白质', t.protein, m.protein)}${mc('c', '碳水', t.carbs, m.carbs)}${mc('f', '脂肪', t.fat, m.fat)}
-    </div>`;
+    <div class="mc-row">${mc('p', '蛋白', t.protein, m.protein)}${mc('c', '碳水', t.carbs, m.carbs)}${mc('f', '脂肪', t.fat, m.fat)}</div>`;
 
-  let hint = '';
-  const hour = new Date().getHours();
-  if (t.kcal > 0 && isToday && hour >= 20 && t.kcal < p.floor) hint = `⚠️ 今天才 ${r0(t.kcal)} kcal，低于 ${p.floor}，晚上补点蛋白质（鸡胸/牛肉/鸡蛋/牛奶）。`;
-  else if (t.kcal > 0 && t.protein < p.protein * 0.6 && t.kcal > p.target * 0.6) hint = '蛋白质偏少，剩下的热量优先给肉、蛋、奶。';
-  else if (left < 0) hint = '今天超了一点，没关系，明天正常吃，别饿回来。';
-  $('dayHint').textContent = hint;
   // 电脑端总览里的几个数
   const wToday = S.weights[curDate], ratio = t.kcal ? t.protein / t.kcal * 100 : 0, goalRatio = p.protein / p.target * 100;
   const doneWk = getDoneWorkouts(curDate);
   const exKpiVal = t.exMin || !doneWk.length
-    ? `${numSpan(t.exMin)} <small>分钟${t.exKcal ? ` · ${r0(t.exKcal)} kcal` : ''}${doneWk.length ? ` · ${doneWk.length} 动作` : ''}</small>`
-    : `${numSpan(doneWk.length)} <small>个训练动作</small>`;
+    ? `${numSpan(t.exMin)} <small>分钟${doneWk.length ? ` · ${doneWk.length} 项` : ''}</small>`
+    : `${numSpan(doneWk.length)} <small>个动作</small>`;
   $('heroKpis').innerHTML = `
     <div class="stat"><span class="muted">运动</span><b>${exKpiVal}</b></div>
-    <div class="stat"><span class="muted">${wToday ? '当天体重' : '最近体重'}</span><b>${numSpan(r1(wToday || p.w), 1)} <small>kg</small></b></div>
-    <div class="stat" title="目标比例 ${r1(goalRatio)} g / 100 kcal"><span class="muted">每 100 kcal 蛋白</span><b class="${!t.kcal ? '' : ratio >= goalRatio ? 'ok' : 'warn'}">${t.kcal ? numSpan(r1(ratio), 1) : '—'} <small>g · 目标 ${r1(goalRatio)}</small></b></div>`;
+    <div class="stat"><span class="muted">体重</span><b>${numSpan(r1(wToday || p.w), 1)} <small>kg</small></b></div>
+    <div class="stat" title="目标 ${r1(goalRatio)} g / 100 kcal"><span class="muted">蛋白密度</span><b class="${!t.kcal ? '' : ratio >= goalRatio ? 'ok' : 'warn'}">${t.kcal ? numSpan(r1(ratio), 1) : '—'} <small>g/百卡</small></b></div>`;
   animateNums($('heroKpis'));
   renderDeficit(p.tdee, t.kcal, isToday);
   renderFoods(p, t);
 
+  const hasEx = d.ex.length > 0 || doneWk.length > 0;
+  $('exPulse').classList.toggle('on', hasEx);
+  const badgeParts = [
+    t.exMin ? `${t.exMin} 分钟` : '',
+    doneWk.length ? `${doneWk.length} 个动作` : '',
+  ].filter(Boolean);
+  $('exBadge').textContent = badgeParts.length ? badgeParts.join(' · ') : '待激活';
+  $('exBadge').classList.toggle('on', hasEx);
+
   const exRows = d.ex.map((e, i) => `
-    <li><span class="ex-ic">${/力量|练/.test(e.type) ? '🏋️' : /跑/.test(e.type) ? '🏃' : /骑/.test(e.type) ? '🚴' : '🚶'}</span><span class="name">${esc(e.type)}</span>
-      <span class="num">${e.min || 0} 分钟${e.kcal ? `<br><span class="muted">${e.kcal} kcal</span>` : ''}</span>
+    <li class="ex-item"><span class="ex-ic">${/力量|练/.test(e.type) ? '🏋️' : /跑/.test(e.type) ? '🏃' : /骑/.test(e.type) ? '🚴' : '🚶'}</span><span class="name">${esc(e.type)}</span>
+      <span class="ex-tag">${e.min || 0} 分钟${e.kcal ? ` · ${e.kcal} kcal` : ''}</span>
       <button class="del" data-ex="${i}" aria-label="删除">×</button></li>`);
   const wkRows = doneWk.map(w => `
-    <li class="wk-today-li"><span class="ex-ic">🏋️</span><span class="name"><span class="wk-today-g">${esc(w.group)}</span>${esc(w.name)}</span>
-      <span class="num"><span class="muted">${esc(w.sets)}</span></span>
+    <li class="ex-item wk-today-li"><span class="ex-ic">🏋️</span><span class="name"><span class="wk-today-g">${esc(w.group)}</span>${esc(w.name)}</span>
+      <span class="ex-tag">${esc(w.sets)}</span>
       <button type="button" class="wk-x" data-wkdel="${esc(w.key)}" aria-label="取消该动作">×</button></li>`);
   const wkFoot = doneWk.length
-    ? `<li class="wk-today-foot"><span class="muted">本机打卡 ${doneWk.length} 个动作</span><button type="button" class="ghost small" data-wkcopy="1">复制发给 AI</button></li>`
+    ? `<li class="wk-today-foot"><button type="button" class="ghost small" data-wkcopy="1">复制同步</button><button type="button" class="ghost small" data-go-wk="1">+ 继续加动作</button></li>`
     : '';
-  $('exList').innerHTML = (exRows.length || wkRows.length)
+  $('exList').innerHTML = hasEx
     ? exRows.join('') + wkRows.join('') + wkFoot
-    : `<li class="muted empty">${isToday ? '今天' : '这天'}还没运动</li>`;
+    : `<li class="ex-empty">
+        <div class="ex-orb" aria-hidden="true">
+          <i class="ex-ring r1"></i><i class="ex-ring r2"></i>
+          <svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M4 9v6M20 9v6M6.5 12h11"/></svg>
+        </div>
+        <button type="button" class="ex-cta" data-go-wk="1">去训练打卡 ›</button>
+      </li>`;
   applyFlash('foodList'); applyFlash('exList');
 
   renderFoodPicker();
@@ -149,26 +154,24 @@ function renderFoods(p: ReturnType<typeof plan>, t: Totals) {
   const scale = Math.max(p.target, t.kcal), goalRatio = p.protein / p.target * 100;
   $('foodStack').innerHTML = items.length ? `<div class="stack">${items.map(({ f, i, c }, n) =>
     `<i data-i="${i}" style="--c:${c};--i:${n};width:${f.kcal / scale * 100}%" title="${esc(f.label || f.name)} · ${r0(f.kcal)} kcal"></i>`).join('')}${t.kcal < p.target ? '<i class="rest"></i>' : ''}</div>
-    <div class="stack-cap"><span>按热量占比${t.kcal < p.target ? '，斜纹是还能吃的' : ''} · 点一条看详情</span><span>${r0(t.kcal)} / ${r0(p.target)} kcal</span></div>` : '';
+    <div class="stack-cap"><span>${items.length} 项</span><span>${r0(t.kcal)} / ${r0(p.target)} kcal</span></div>` : '';
   $('foodList').innerHTML = items.length ? items.map(({ f, i, c }) => {
-    const dens = f.kcal ? f.protein / f.kcal * 100 : 0, lib = S.foods.find(x => x.name === f.name);
-    const verdict = !f.kcal ? '' : dens >= goalRatio ? `高于目标比例 ${r1(goalRatio)} g，多吃这类` : dens >= goalRatio / 2 ? `低于目标比例 ${r1(goalRatio)} g，搭配高蛋白的吃` : `主要是热量，蛋白很少（目标比例 ${r1(goalRatio)} g）`;
+    const dens = f.kcal ? f.protein / f.kcal * 100 : 0;
     return `<li data-i="${i}" style="--c:${c}" class="${openFood === i ? 'open' : ''}">
       <button class="fi" aria-expanded="${openFood === i}"><i class="sw"></i><span class="name">${esc(f.label || f.name)}</span>
-        <span class="num">${r0(f.kcal)} kcal<small>${r1(f.protein)} g 蛋白</small></span>
+        <span class="num">${r0(f.kcal)} kcal<small>${r1(f.protein)} g</small></span>
         <svg class="chev" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       <div class="fd"><div><div class="fd-in">
-        <div><span>占当天热量</span><b>${t.kcal ? r0(f.kcal / t.kcal * 100) : 0}<small>%</small></b></div>
-        <div><span>占蛋白目标</span><b>${r0(f.protein / p.protein * 100)}<small>%</small></b></div>
-        <div><span>每 100 kcal 蛋白</span><b class="${dens >= goalRatio ? 'ok' : dens >= goalRatio / 2 ? '' : 'warn'}">${r1(dens)}<small>g</small></b></div>
+        <div><span>热量占比</span><b>${t.kcal ? r0(f.kcal / t.kcal * 100) : 0}<small>%</small></b></div>
+        <div><span>蛋白占比</span><b>${r0(f.protein / p.protein * 100)}<small>%</small></b></div>
+        <div><span>蛋白密度</span><b class="${dens >= goalRatio ? 'ok' : dens >= goalRatio / 2 ? '' : 'warn'}">${r1(dens)}<small>g</small></b></div>
         <div><span>碳水</span><b>${f.carbs != null ? `${r1(f.carbs)}<small>g</small>` : '—'}</b></div>
         <div><span>膳食纤维</span><b>${f.fiber != null ? `${r1(f.fiber)}<small>g</small>` : '—'}</b></div>
         <div><span>脂肪</span><b>${f.fat != null ? `${r1(f.fat)}<small>g</small>` : '—'}</b></div>
-        <div class="fd-note">${verdict}${lib ? `<br>食物库：每 ${lib.per}${esc(lib.unit)} ${lib.kcal} kcal · ${lib.protein} g 蛋白` : ''}</div>
       </div></div></div>
       <button class="del" data-food="${i}" aria-label="删除">×</button></li>`;
   }).join('')
-    : `<li class="muted empty">${curDate === today() ? '今天还没记录' : '这天没有记录'}</li>`;
+    : `<li class="muted empty">—</li>`;
 }
 
 export function selectDay(ds: string) {
@@ -179,39 +182,34 @@ export function selectDay(ds: string) {
   staggerList($('foodList')); staggerList($('exList'));
 }
 
-// 热量缺口：离目标还差多少、每天要缺多少、当天实际缺了多少
+// 热量缺口：纯视觉磁贴 + 进度条，去长文
 const k = (n: number) => r0(n).toLocaleString('en-US');
 function renderDeficit(tdee: number, eaten: number, isToday: boolean) {
-  const dp = deficitPlan(today()), box = $('deficitBox');
+  const dp = deficitPlan(today()), box = $('deficitBox'), badge = $('deficitBadge');
   $('deficitCard').hidden = !dp;
   if (!dp) return;
   const goal = S.settings.goal, w = r1(plan().w), dayDef = tdee - eaten;
-  $('deficitTitle').textContent = `热量缺口（${dp.goalDate.slice(5)} 到 ${goal} kg）`;
+  $('deficitTitle').textContent = `缺口 · ${dp.goalDate.slice(5)} → ${goal} kg`;
   if (dp.remaining <= 0) {
-    box.innerHTML = `<div class="dz-key"><div class="dz-tile ok"><span>还差</span><b>已到目标 🎉</b></div></div>`;
-    $('deficitNote').textContent = $('deficitDone').innerHTML = ''; $('deficitBar').style.width = '100%';
+    badge.textContent = '已达标 🎉'; badge.className = 'dz-badge ok';
+    box.innerHTML = `<div class="dz-key"><div class="dz-tile ok"><span>目标</span><b>已达成 🎉</b></div></div>`;
+    $('deficitDone').innerHTML = ''; $('deficitBar').style.width = '100%';
     return;
   }
-  // 来不及时（要的缺口比吃到下限还大），「可吃」按下限显示，不会出现负数
   const over = dp.daysLeft <= 0, floor = plan().floor, late = dp.perDay > dp.maxPerDay;
-  const eat = Math.max(floor, tdee - dp.perDay), def = late ? dp.maxPerDay : dp.perDay;
+  const eat = Math.max(floor, tdee - dp.perDay);
+  badge.textContent = over ? '已到期' : late ? `预计 ${r1(dp.projected)} kg` : `剩 ${dp.daysLeft} 天`;
+  badge.className = 'dz-badge ' + (over || late ? 'warn' : 'ok');
   box.innerHTML = over
-    ? `<div class="dz-key"><div class="dz-tile warn"><span>目标日期 ${dp.goalDate}</span><b>已到期</b></div></div>`
-    : `<div class="dz-key">
-      <div class="dz-tile ${late ? 'warn' : 'ok'}"><span>每天需要缺口</span><b>${k(dp.perDay)}<small>kcal</small></b><em>${late ? `剩 ${dp.daysLeft} 天，来不及` : `剩 ${dp.daysLeft} 天（含今天）`}</em></div>
-      <div class="dz-tile ${late ? 'warn' : 'ok'}"><span>${late ? '按下限吃' : '每天只能吃'}</span><b>${k(eat)}<small>kcal</small></b><em>${late ? `${dp.goalDate.slice(5)} 大约到 ${r1(dp.projected)} kg` : '按这个吃能按时到'}</em></div>
-    </div>
-    <div class="dz-eq">消耗 <b>${k(tdee)}</b><i>−</i>缺口 <b>${k(def)}</b><i>=</i>可吃 <b class="${late ? 'warn' : 'ok'}">${k(eat)}</b></div>`;
-  box.innerHTML += `<div class="dz-mini">
-      <div><span>还差总缺口</span><b>${k(dp.remaining)}<small>kcal</small></b><em>${w} → ${goal} kg</em></div>
-      <div><span>${isToday ? '今天缺口（到目前）' : '当天缺口'}</span><b class="${dayDef < 0 ? 'bad' : ''}">${dayDef < 0 ? '超 ' + k(-dayDef) : k(dayDef)}<small>kcal</small></b><em>吃了 ${k(eaten)}</em></div>
+    ? `<div class="dz-key"><div class="dz-tile warn"><span>${dp.goalDate}</span><b>已到期</b></div></div>`
+    : `<div class="dz-key dz-compact">
+      <div class="dz-tile ${late ? 'warn' : 'ok'}"><span>日需缺口</span><b>${k(dp.perDay)}<small>kcal</small></b></div>
+      <div class="dz-tile ${late ? 'warn' : 'ok'}"><span>${late ? '下限可吃' : '日可吃'}</span><b>${k(eat)}<small>kcal</small></b></div>
+      <div class="dz-tile"><span>${isToday ? '今日缺口' : '当日缺口'}</span><b class="${dayDef < 0 ? 'bad' : 'ok'}">${dayDef < 0 ? '-' + k(-dayDef) : k(dayDef)}<small>kcal</small></b></div>
     </div>`;
   const pct = dp.total ? dp.done / dp.total * 100 : 0;
-  $('deficitDone').innerHTML = `<span>已完成 <b>${r0(pct)}%</b> · ${S.settings.start} → ${w} kg</span><span>${k(dp.done)} / ${k(dp.total)} kcal</span>`;
+  $('deficitDone').innerHTML = `<span><b>${r0(pct)}%</b> · ${S.settings.start} → ${w} kg</span><span>剩 ${k(dp.remaining)} kcal</span>`;
   $('deficitBar').style.width = pct + '%';
-  $('deficitNote').textContent = over ? '' : late
-    ? `⚠️ 剩 ${dp.daysLeft} 天减 ${r1(dp.remaining / KCAL_PER_KG)} kg 来不及（每天要缺 ${k(dp.perDay)}，吃到下限也只能缺 ${k(dp.maxPerDay)}）。别低于 ${floor}，${dp.goalDate.slice(5)} 大约到 ${r1(dp.projected)} kg。`
-    : '';
 }
 
 const ring = (id: string) => document.getElementById(id) as unknown as SVGElement;
@@ -322,6 +320,11 @@ export function initToday() {
     if (navigator.vibrate) navigator.vibrate(8);
   };
   $('exList').onclick = e => {
+    const goWk = (e.target as Element).closest<HTMLElement>('[data-go-wk]');
+    if (goWk) {
+      document.querySelector<HTMLElement>('nav button[data-tab="workout"]')?.click();
+      return;
+    }
     const wkCopy = (e.target as Element).closest<HTMLElement>('[data-wkcopy]');
     if (wkCopy) {
       const doneWk = getDoneWorkouts(curDate);

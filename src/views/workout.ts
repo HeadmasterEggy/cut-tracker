@@ -207,7 +207,7 @@ export function renderWorkout() {
             </button>`;
           }).join('')}
         </div>
-        <div class="wk-nav-tip">悬停或点击动作图看动图 · 点「+ 记到今天」同步到主页（本机保存）${doneKeys.length ? ` · 今日共 <b>${doneKeys.length}</b> 个动作` : ''}</div>
+        ${doneKeys.length ? `<div class="wk-nav-tip">今日已练 <b>${doneKeys.length}</b></div>` : ''}
       </div>
     </div>`;
 

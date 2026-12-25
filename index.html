@@ -39,7 +39,6 @@
         </svg>
         <div class="ring-center"><div class="rc-l" id="ringLabel">还能吃</div><div class="big" id="kcalLeft">0</div><div class="rc-u" id="ringUnit">kcal</div></div>
         <div class="ring-anchor" id="proteinWrap"></div>
-        <span class="ring-hint">点一下切换</span>
       </div>
       <div class="hero-side">
         <div class="meter k" id="kcalMeter">
@@ -55,7 +54,6 @@
         <div class="macros" id="macroBox"></div>
         <div class="hero-kpis" id="heroKpis"></div>
       </div>
-      <div class="hint" id="dayHint"></div>
     </div>
     <div class="card o5 manual">
       <h2>添加食物</h2>
@@ -67,7 +65,7 @@
       <div class="muted" id="foodPreview" style="margin:6px 0"></div>
       <button id="addFood">加到今天</button>
       <details style="margin-top:10px">
-        <summary class="muted">手动输入（外食、不在列表里的）</summary>
+        <summary class="muted">手动输入</summary>
         <div class="row" style="margin-top:8px">
           <input id="cName" placeholder="名称">
           <input id="cKcal" type="number" inputmode="decimal" placeholder="热量 kcal" style="max-width:110px">
@@ -88,26 +86,22 @@
     </div>
       </div>
       <div class="col col-side">
-    <div class="card o1 agent-only coach-card" id="coachCard">
-      <div class="coach-h"><i class="avatar">AI</i><div><b>AI 点评</b><div class="muted" id="coachTime"></div></div></div>
-      <div class="coach" id="coachText"></div>
-      <button class="ghost small coach-more" id="coachMore" hidden>展开全部</button>
-    </div>
-    <div class="card o4" id="deficitCard">
-      <h2 id="deficitTitle">热量缺口</h2>
+    <div class="card o4 deficit-card" id="deficitCard">
+      <div class="card-h"><h2 id="deficitTitle">热量缺口</h2><span class="dz-badge" id="deficitBadge"></span></div>
       <div id="deficitBox"></div>
       <div class="dz-prog"><div class="dz-prog-h" id="deficitDone"></div><div class="bar"><div id="deficitBar"></div></div></div>
-      <div id="deficitNote"></div>
-      <div class="dz-foot">按 1 kg 脂肪 ≈ 7700 kcal、每天消耗约 TDEE 估算；运动不算进去。</div>
     </div>
     <div class="card o7 agent-only week-sum">
       <div class="card-h"><h2>最近 7 天</h2><span class="legend"><i class="lg-t"></i>目标 <i class="lg-f"></i>下限</span></div>
       <div class="wbars" id="weekChart"></div>
       <div class="grid2" id="weekStats"></div>
     </div>
-    <div class="card o8">
-      <h2>今天运动</h2>
-      <ul class="list" id="exList"></ul>
+    <div class="card o8 ex-card">
+      <div class="card-h">
+        <h2 class="ex-h"><i class="ex-pulse" id="exPulse"></i>今日运动</h2>
+        <span class="ex-pill" id="exBadge"></span>
+      </div>
+      <ul class="list ex-list" id="exList"></ul>
       <div class="row manual" style="margin-top:8px">
         <select id="exType">
           <option>快走</option><option>力量训练</option><option>骑车</option>
@@ -117,7 +111,6 @@
         <input id="exKcal" type="number" inputmode="numeric" placeholder="kcal(可选)" style="max-width:110px">
       </div>
       <button class="ghost manual" id="addEx" style="margin-top:8px">记录运动</button>
-      <div class="muted manual" style="margin-top:6px">运动消耗只做记录，不加回可吃热量（目标里已经算了日常活动，手表也常常算高）。</div>
     </div>
       </div>
     </div>
@@ -266,7 +259,6 @@
   <button data-tab="workout"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M4 9v6M20 9v6M6.5 12h11"/></svg>训练</button>
   <button data-tab="settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>设置</button>
   <div class="side-goal" id="sideGoal"></div>
-  <div class="side-foot muted"><span class="manual">数据只存在本机浏览器</span><span class="agent-only">数据由 AI 记账</span>← → 键切换日期</div>
 </nav>
 <div class="toast" id="toast"></div>
 
