@@ -285,6 +285,16 @@
    "fat": 5.7,
    "carbs": 5.0,
    "fiber": 3.1
+  },
+  {
+   "name": "Coles Kitchen Kaleslaw Salad Kit",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 125.0,
+   "protein": 3.0,
+   "fat": 10.3,
+   "carbs": 3.7,
+   "fiber": 3.5
   }
  ],
  "days": {
@@ -1560,6 +1570,33 @@
     {
      "name": "生菜约 100g（估）",
      "label": "生菜约 100g（估）",
+     "kcal": 15.0,
+     "protein": 1.3,
+     "fat": 0.2,
+     "carbs": 2.9,
+     "fiber": 1.3
+    },
+    {
+     "name": "Coles Kitchen Kaleslaw Salad Kit",
+     "label": "Coles Kitchen Kaleslaw Salad Kit 350g",
+     "kcal": 437.5,
+     "protein": 10.5,
+     "fat": 36.1,
+     "carbs": 12.9,
+     "fiber": 12.2
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 150g",
+     "kcal": 313.5,
+     "protein": 30.9,
+     "fat": 19.8,
+     "carbs": 2.5,
+     "fiber": 0.0
+    },
+    {
+     "name": "生菜 100g（估）",
+     "label": "生菜 100g（估）",
      "kcal": 15.0,
      "protein": 1.3,
      "fat": 0.2,
