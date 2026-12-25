@@ -1824,11 +1824,7 @@
       "每组走 25–30 米或计时 30–40 秒，换手再来一次。"
      ],
      "avoid": "千万别向拎重物那侧塌肩歪腰，也别耸肩缩脖子。",
-     "image": "workouts/farmer-carry.jpg",
-     "frames": [
-      "workouts/farmer-carry.jpg",
-      "workouts/farmer-carry-2.jpg"
-     ]
+     "image": "workouts/farmer-carry.jpg"
     },
     {
      "id": "side-plank",
@@ -1845,11 +1841,7 @@
       "核心和臀部发力把髋部抬离地面，让头、肩、髋、踝成一条直线。",
       "保持均匀呼吸，感受贴近地面那一侧的腰腹绷紧，到时间换边。"
      ],
-     "avoid": "髋部不要往下掉，也不要含胸驼背或憋气；撑不住可以先屈膝降难度。",
-     "frames": [
-      "workouts/side-plank.jpg",
-      "workouts/side-plank-2.jpg"
-     ]
+     "avoid": "髋部不要往下掉，也不要含胸驼背或憋气；撑不住可以先屈膝降难度。"
     },
     {
      "id": "glute-bridge",
@@ -1866,11 +1858,7 @@
       "呼气用脚跟蹬地、夹紧臀部把髋部顶起，直到肩、髋、膝成一条斜直线。",
       "顶峰用力夹臀停顿 1–2 秒，再慢速下放，进阶可在髋部放一块杠铃片。"
      ],
-     "avoid": "不要靠顶腰、挺肚子发力，如果下背发酸说明顶太高或没收腹。",
-     "frames": [
-      "workouts/glute-bridge.jpg",
-      "workouts/glute-bridge-2.jpg"
-     ]
+     "avoid": "不要靠顶腰、挺肚子发力，如果下背发酸说明顶太高或没收腹。"
     },
     {
      "id": "cable-woodchopper",
@@ -1887,11 +1875,7 @@
       "核心收紧，手臂保持微伸，靠躯干转动把把手斜向下拉向对侧膝盖外侧。",
       "下放回程要慢，抵抗配重拉回去的惯性，做完一侧换边。"
      ],
-     "avoid": "不要只用手臂硬拽，也不要甩腰借力，重量选能全程稳住控制的轻中重量。",
-     "frames": [
-      "workouts/cable-woodchopper.jpg",
-      "workouts/cable-woodchopper-2.jpg"
-     ]
+     "avoid": "不要只用手臂硬拽，也不要甩腰借力，重量选能全程稳住控制的轻中重量。"
     }
    ],
    "group": "腰部"
@@ -1906,7 +1890,7 @@
     "上背",
     "改善体态"
    ],
-   "duration": "约 25–30 分钟",
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
    "notes": [
     "练背的核心是“先沉肩、再用肘部往后/往下带”，不要只用手臂硬拉。",
     "每组顶峰夹紧肩胛骨停顿 1 秒，放回时控制速度、别让配重哐当砸下去。"
@@ -1995,6 +1979,48 @@
       "顶峰停顿 1 秒感受后肩和上背收紧，缓慢放回。"
      ],
      "avoid": "重量宁轻勿重，不要靠身体后仰借力硬拽。"
+    },
+    {
+     "id": "straight-arm-pulldown",
+     "name": "绳索直臂下压",
+     "en": "Straight-Arm Pulldown",
+     "image": "workouts/straight-arm-pulldown.jpg",
+     "frames": [
+      "workouts/straight-arm-pulldown.jpg",
+      "workouts/straight-arm-pulldown-2.jpg"
+     ],
+     "focus": "背阔肌孤立 · 找背部发力感",
+     "equipment": "龙门架高位滑轮",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "滑轮调至最高，双手与肩同宽抓直杆或双头绳，后退一步微微俯身。",
+      "手肘微屈锁死角度，沉肩，用背阔肌发力把横杆弧线压向大腿前侧。",
+      "底部停顿 1 秒挤压背阔肌，再慢速控制抬回至手臂与地面略高于水平。"
+     ],
+     "avoid": "不要靠屈伸手肘变成三头下压，也不要耸肩。"
+    },
+    {
+     "id": "assisted-pullup",
+     "name": "助力引体向上",
+     "en": "Assisted Pull-Up",
+     "image": "workouts/assisted-pullup.jpg",
+     "frames": [
+      "workouts/assisted-pullup.jpg",
+      "workouts/assisted-pullup-2.jpg"
+     ],
+     "focus": "背阔肌 · 上背整体 · 二头肌",
+     "equipment": "引体助力机 / 弹力带",
+     "sets": "3 组 × 8–10 次",
+     "rest": "75 秒",
+     "difficulty": "入门",
+     "cues": [
+      "选一个能稳稳拉起 8–10 次的助力配重（配重越大越轻松），宽握把手。",
+      "先沉肩把胸挺向横杆，双肘向下拉起至下巴过杆。",
+      "下放要慢（2–3 秒），拉长背阔肌后再拉下一次。"
+     ],
+     "avoid": "不要借惯性蹬腿弹起，也不要下巴前伸耸肩凑数。"
     }
    ]
   },
@@ -2008,7 +2034,7 @@
     "臀腿",
     "高消耗"
    ],
-   "duration": "约 30–35 分钟",
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
    "notes": [
     "练腿消耗热量很高，练前 5 分钟快走/空手蹲热身，膝盖顺着脚尖方向走、不要内扣。",
     "动作幅度以“腰背不弓、膝盖不痛”为准，循序渐进加重量。"
@@ -2097,6 +2123,48 @@
       "吸气慢速还原，不要让配重直接砸回去。"
      ],
      "avoid": "不要借臀部抬起或甩腿借力。"
+    },
+    {
+     "id": "split-squat",
+     "name": "哑铃分腿蹲",
+     "en": "Dumbbell Split Squat",
+     "image": "workouts/split-squat.jpg",
+     "frames": [
+      "workouts/split-squat.jpg",
+      "workouts/split-squat-2.jpg"
+     ],
+     "focus": "臀大肌 · 股四头肌 · 单腿稳定",
+     "equipment": "哑铃（可进阶后脚垫凳）",
+     "sets": "3 组 × 每侧 10 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "前后大跨步站稳，双手各拎一只哑铃自然垂于体侧，上身略微前倾。",
+      "垂直向下蹲至后膝接近地面（不砸地），前脚全脚掌踩稳发力蹬起。",
+      "做完一侧全部次数再换腿。"
+     ],
+     "avoid": "前膝不要往内扣，步伐不要太窄以免重心不稳。"
+    },
+    {
+     "id": "leg-extension",
+     "name": "坐姿腿屈伸",
+     "en": "Leg Extension",
+     "image": "workouts/leg-extension.jpg",
+     "frames": [
+      "workouts/leg-extension.jpg",
+      "workouts/leg-extension-2.jpg"
+     ],
+     "focus": "股四头肌孤立（大腿前侧）",
+     "equipment": "腿屈伸机",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调靠背让膝盖窝贴住座垫前缘、膝关节对齐转轴，滚垫压在脚背上方。",
+      "呼气平稳把小腿向前抬起至接近伸直，顶峰停顿 1 秒感受大腿前侧收紧。",
+      "吸气慢速下放，不让配重直接相撞。"
+     ],
+     "avoid": "不要用爆发力猛踢腿，也不要选过重导致膝盖不舒服。"
     }
    ]
   },
@@ -2110,7 +2178,7 @@
     "上胸",
     "安全推举"
    ],
-   "duration": "约 25–30 分钟",
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
    "notes": [
     "推胸前先“沉肩 + 肩胛骨微微后收夹紧靠垫”，把胸挺起来，这样发力全在胸上、不会肩膀前侧疼。"
    ],
@@ -2198,6 +2266,48 @@
       "做不了标准款可以把双手撑在史密斯杆或平凳上做上斜俯卧撑。"
      ],
      "avoid": "不要塌腰掉屁股，也不要屁股撅太高。"
+    },
+    {
+     "id": "cable-crossover",
+     "name": "高位绳索夹胸",
+     "en": "Cable Crossover",
+     "image": "workouts/cable-crossover.jpg",
+     "frames": [
+      "workouts/cable-crossover.jpg",
+      "workouts/cable-crossover-2.jpg"
+     ],
+     "focus": "胸肌下沿 · 中缝雕刻",
+     "equipment": "龙门架双侧高位",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "两侧滑轮调高，抓 D 型把手向前迈一步、前后脚站稳，上身微前倾。",
+      "手肘微屈固定，双臂沿弧线向斜下方（小腹前）夹拢，顶峰夹紧胸肌停顿 1 秒。",
+      "慢速展开至手肘与肩齐平，感受胸部拉伸。"
+     ],
+     "avoid": "不要借身体往前压的惯性，手臂不要往后甩过头伤肩。"
+    },
+    {
+     "id": "db-bench-press",
+     "name": "平凳哑铃卧推",
+     "en": "Dumbbell Bench Press",
+     "image": "workouts/db-bench-press.jpg",
+     "frames": [
+      "workouts/db-bench-press.jpg",
+      "workouts/db-bench-press-2.jpg"
+     ],
+     "focus": "胸大肌整体 · 核心稳定",
+     "equipment": "哑铃 + 平凳",
+     "sets": "4 组 × 8–12 次",
+     "rest": "75 秒",
+     "difficulty": "入门",
+     "cues": [
+      "平躺凳上双脚踩实，肩胛骨微收沉肩贴凳，腰部留自然微拱。",
+      "大臂与躯干呈约 45° 角，吸气下放哑铃至胸口两侧，呼气垂直推起。",
+      "顶峰不要用力把两只哑铃撞在一起，保持胸肌持续发力。"
+     ],
+     "avoid": "不要耸肩、不要手腕过度后折，新手别贪重。"
     }
    ]
   },
@@ -2211,7 +2321,7 @@
     "显腰细",
     "二头三头"
    ],
-   "duration": "约 20–25 分钟",
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
    "notes": [
     "练肩最怕重量太大导致耸肩借力；侧平举用 4–8 kg 小哑铃做标准比甩大重量有效得多。"
    ],
@@ -2296,6 +2406,47 @@
       "呼气弯举至哑铃接近肩部，顶峰夹紧二头 1 秒，再慢速控制下放。"
      ],
      "avoid": "不要借晃腰甩起来，下放时别直接自由落体。"
+    },
+    {
+     "id": "hammer-curl",
+     "name": "哑铃锤式弯举",
+     "en": "Hammer Curl",
+     "image": "workouts/hammer-curl.jpg",
+     "frames": [
+      "workouts/hammer-curl.jpg",
+      "workouts/hammer-curl-2.jpg"
+     ],
+     "focus": "肱肌 · 二头外侧 · 前臂",
+     "equipment": "哑铃",
+     "sets": "3 组 × 10–12 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双手对握哑铃（掌心相对，像拿锤子一样），大臂贴紧身体两侧不动。",
+      "呼气将哑铃向上弯举至肩前，顶峰停顿 1 秒再慢速控制下放。"
+     ],
+     "avoid": "不要晃腰借力，手腕保持中立别乱翻。"
+    },
+    {
+     "id": "overhead-tricep-ext",
+     "name": "过头绳索臂屈伸",
+     "en": "Overhead Cable Tricep Extension",
+     "image": "workouts/overhead-tricep-ext.jpg",
+     "frames": [
+      "workouts/overhead-tricep-ext.jpg",
+      "workouts/overhead-tricep-ext-2.jpg"
+     ],
+     "focus": "肱三头肌长头（手臂围度核心）",
+     "equipment": "龙门架 + 双头绳",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "背对龙门架，抓双头绳举过头顶、前后脚站稳微前倾，大臂尽量固定在耳侧。",
+      "呼气向前上方伸直小臂，顶峰把绳头微微向两侧分开挤压三头。",
+      "吸气慢速屈肘放回脑后，充分拉伸三头肌长头。"
+     ],
+     "avoid": "大臂不要外展太开或上下乱晃，核心收紧别塌腰。"
     }
    ]
   }
