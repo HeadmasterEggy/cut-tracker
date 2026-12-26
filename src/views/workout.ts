@@ -157,9 +157,6 @@ function renderPlan(wp: WorkoutPlan, doneSet: Set<string>) {
   const total = wp.exercises.length;
   const done = wp.exercises.filter(ex => doneSet.has(exKey(wp.id, ex.id))).length;
   const pct = total ? Math.round(done / total * 100) : 0;
-  const notes = wp.notes?.length
-    ? `<details class="wk-notes-d"><summary>训练提醒（点击查看）</summary><div class="wk-notes"><ul>${wp.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></div></details>`
-    : '';
 
   return `
     <div class="card wk-card">
@@ -176,7 +173,6 @@ function renderPlan(wp: WorkoutPlan, doneSet: Set<string>) {
           <div class="wk-bar"><i style="width:${pct}%"></i></div>
         </div>
       </div>
-      ${notes}
       <div class="wk-list">
         ${wp.exercises.map((ex, i) => renderExercise(wp.id, ex, i, doneSet)).join('')}
       </div>
