@@ -2056,10 +2056,6 @@
           "name": "宽握高位下拉",
           "en": "Wide-Grip Lat Pulldown",
           "image": "workouts/lat-pulldown.jpg",
-          "frames": [
-            "workouts/lat-pulldown.jpg",
-            "workouts/lat-pulldown-2.jpg"
-          ],
           "focus": "背阔肌 · 上背宽度",
           "equipment": "高位下拉机",
           "sets": "4 组 × 10–12 次",
@@ -2077,10 +2073,6 @@
           "name": "坐姿绳索划船",
           "en": "Seated Cable Row",
           "image": "workouts/seated-cable-row.jpg",
-          "frames": [
-            "workouts/seated-cable-row.jpg",
-            "workouts/seated-cable-row-2.jpg"
-          ],
           "focus": "中背 · 菱形肌 · 背阔肌",
           "equipment": "坐姿划船机",
           "sets": "4 组 × 10–12 次",
@@ -2098,10 +2090,6 @@
           "name": "单臂哑铃划船",
           "en": "One-Arm Dumbbell Row",
           "image": "workouts/one-arm-db-row.jpg",
-          "frames": [
-            "workouts/one-arm-db-row.jpg",
-            "workouts/one-arm-db-row-2.jpg"
-          ],
           "focus": "背阔肌单侧 · 修正左右不平衡",
           "equipment": "哑铃 + 平凳",
           "sets": "3 组 × 每侧 10–12 次",
@@ -2119,10 +2107,6 @@
           "name": "绳索面拉",
           "en": "Face Pull",
           "image": "workouts/face-pull.jpg",
-          "frames": [
-            "workouts/face-pull.jpg",
-            "workouts/face-pull-2.jpg"
-          ],
           "focus": "三角肌后束 · 上背护肩",
           "equipment": "龙门架 + 双头绳",
           "sets": "3 组 × 12–15 次",
@@ -2140,10 +2124,6 @@
           "name": "绳索直臂下压",
           "en": "Straight-Arm Pulldown",
           "image": "workouts/straight-arm-pulldown.jpg",
-          "frames": [
-            "workouts/straight-arm-pulldown.jpg",
-            "workouts/straight-arm-pulldown-2.jpg"
-          ],
           "focus": "背阔肌孤立 · 找背部发力感",
           "equipment": "龙门架高位滑轮",
           "sets": "3 组 × 12–15 次",
@@ -2161,10 +2141,6 @@
           "name": "助力引体向上",
           "en": "Assisted Pull-Up",
           "image": "workouts/assisted-pullup.jpg",
-          "frames": [
-            "workouts/assisted-pullup.jpg",
-            "workouts/assisted-pullup-2.jpg"
-          ],
           "focus": "背阔肌 · 上背整体 · 二头肌",
           "equipment": "引体助力机 / 弹力带",
           "sets": "3 组 × 8–10 次",
@@ -2200,10 +2176,6 @@
           "name": "倒蹬机",
           "en": "Leg Press",
           "image": "workouts/leg-press.jpg",
-          "frames": [
-            "workouts/leg-press.jpg",
-            "workouts/leg-press-2.jpg"
-          ],
           "focus": "股四头肌 · 臀大肌",
           "equipment": "倒蹬机",
           "sets": "4 组 × 10–12 次",
@@ -2221,10 +2193,6 @@
           "name": "高脚杯深蹲",
           "en": "Goblet Squat",
           "image": "workouts/goblet-squat.jpg",
-          "frames": [
-            "workouts/goblet-squat.jpg",
-            "workouts/goblet-squat-2.jpg"
-          ],
           "focus": "大腿前侧 · 臀部 · 核心",
           "equipment": "哑铃 / 壶铃",
           "sets": "3 组 × 10–12 次",
@@ -2242,10 +2210,6 @@
           "name": "罗马尼亚硬拉",
           "en": "Romanian Deadlift",
           "image": "workouts/romanian-deadlift.jpg",
-          "frames": [
-            "workouts/romanian-deadlift.jpg",
-            "workouts/romanian-deadlift-2.jpg"
-          ],
           "focus": "大腿后侧（腘绳肌）· 臀部 · 下背",
           "equipment": "杠铃 / 哑铃",
           "sets": "3 组 × 10–12 次",
@@ -2263,10 +2227,6 @@
           "name": "坐姿腿弯举",
           "en": "Seated Leg Curl",
           "image": "workouts/seated-leg-curl.jpg",
-          "frames": [
-            "workouts/seated-leg-curl.jpg",
-            "workouts/seated-leg-curl-2.jpg"
-          ],
           "focus": "大腿后侧（腘绳肌）",
           "equipment": "坐姿腿弯举机",
           "sets": "3 组 × 12–15 次",
@@ -2284,10 +2244,6 @@
           "name": "哑铃分腿蹲",
           "en": "Dumbbell Split Squat",
           "image": "workouts/split-squat.jpg",
-          "frames": [
-            "workouts/split-squat.jpg",
-            "workouts/split-squat-2.jpg"
-          ],
           "focus": "臀大肌 · 股四头肌 · 单腿稳定",
           "equipment": "哑铃（可进阶后脚垫凳）",
           "sets": "3 组 × 每侧 10 次",
@@ -2305,10 +2261,6 @@
           "name": "坐姿腿屈伸",
           "en": "Leg Extension",
           "image": "workouts/leg-extension.jpg",
-          "frames": [
-            "workouts/leg-extension.jpg",
-            "workouts/leg-extension-2.jpg"
-          ],
           "focus": "股四头肌孤立（大腿前侧）",
           "equipment": "腿屈伸机",
           "sets": "3 组 × 12–15 次",
@@ -2343,10 +2295,6 @@
           "name": "器械坐姿推胸",
           "en": "Machine Chest Press",
           "image": "workouts/chest-press.jpg",
-          "frames": [
-            "workouts/chest-press.jpg",
-            "workouts/chest-press-2.jpg"
-          ],
           "focus": "胸大肌中束 · 三头肌",
           "equipment": "坐姿推胸机",
           "sets": "4 组 × 10–12 次",
@@ -2364,10 +2312,6 @@
           "name": "上斜哑铃卧推",
           "en": "Incline Dumbbell Press",
           "image": "workouts/incline-db-press.jpg",
-          "frames": [
-            "workouts/incline-db-press.jpg",
-            "workouts/incline-db-press-2.jpg"
-          ],
           "focus": "上胸 · 前束",
           "equipment": "哑铃 + 上斜凳（30°）",
           "sets": "3 组 × 10–12 次",
