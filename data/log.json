@@ -1,2553 +1,2571 @@
 {
-  "settings": {
-    "sex": "m",
-    "age": 23,
-    "height": 179,
-    "start": 93,
-    "goal": 87.5,
-    "act": 1.2,
-    "deficit": 700,
-    "protK": 1.6,
-    "goalDate": "2027-01-18",
-    "fatK": 0.57
+ "settings": {
+  "sex": "m",
+  "age": 23,
+  "height": 179,
+  "start": 93,
+  "goal": 87.5,
+  "act": 1.2,
+  "deficit": 700,
+  "protK": 1.6,
+  "goalDate": "2027-01-18",
+  "fatK": 0.57
+ },
+ "foods": [
+  {
+   "name": "鸡胸肉（熟）",
+   "per": 100,
+   "unit": "g",
+   "kcal": 165,
+   "protein": 31,
+   "fat": 3.6,
+   "carbs": 0.0
   },
-  "foods": [
-    {
-      "name": "鸡胸肉（熟）",
-      "per": 100,
-      "unit": "g",
-      "kcal": 165,
-      "protein": 31,
-      "fat": 3.6,
-      "carbs": 0.0
-    },
-    {
-      "name": "牛肉（熟，带点肥）",
-      "per": 100,
-      "unit": "g",
-      "kcal": 220,
-      "protein": 27,
-      "fat": 12.0,
-      "carbs": 0.0
-    },
-    {
-      "name": "米饭（熟）",
-      "per": 100,
-      "unit": "g",
-      "kcal": 130,
-      "protein": 2.7,
-      "fat": 0.3,
-      "carbs": 28.7
-    },
-    {
-      "name": "西兰花",
-      "per": 100,
-      "unit": "g",
-      "kcal": 34,
-      "protein": 2.8,
-      "fat": 0.4,
-      "carbs": 7.0
-    },
-    {
-      "name": "鸡蛋",
-      "per": 1,
-      "unit": "个",
-      "kcal": 70,
-      "protein": 6.3,
-      "fat": 4.8,
-      "carbs": 0.4
-    },
-    {
-      "name": "全脂奶",
-      "per": 100,
-      "unit": "ml",
-      "kcal": 65,
-      "protein": 3.4,
-      "fat": 3.4,
-      "carbs": 4.8
-    },
-    {
-      "name": "低脂奶",
-      "per": 100,
-      "unit": "ml",
-      "kcal": 45,
-      "protein": 3.6,
-      "fat": 1.2,
-      "carbs": 5.0
-    },
-    {
-      "name": "Just Right 麦片",
-      "per": 100,
-      "unit": "g",
-      "kcal": 363,
-      "protein": 8.1,
-      "fat": 2.5,
-      "carbs": 74.0
-    },
-    {
-      "name": "腰果 / 混合坚果",
-      "per": 100,
-      "unit": "g",
-      "kcal": 580,
-      "protein": 18,
-      "fat": 48.0,
-      "carbs": 20.0
-    },
-    {
-      "name": "草莓",
-      "per": 100,
-      "unit": "g",
-      "kcal": 32,
-      "protein": 0.7,
-      "fat": 0.3,
-      "carbs": 7.0
-    },
-    {
-      "name": "Lean Cuisine 鸡肉意面",
-      "per": 1,
-      "unit": "份",
-      "kcal": 340,
-      "protein": 20,
-      "fat": 8.0,
-      "carbs": 45.0
-    },
-    {
-      "name": "无糖希腊酸奶",
-      "per": 100,
-      "unit": "g",
-      "kcal": 95,
-      "protein": 9,
-      "fat": 5.0,
-      "carbs": 3.5
-    },
-    {
-      "name": "燕麦片（rolled oats）",
-      "per": 100,
-      "unit": "g",
-      "kcal": 375,
-      "protein": 12,
-      "fat": 7.0,
-      "carbs": 62.0
-    },
-    {
-      "name": "Market Lane 果干坚果",
-      "per": 100,
-      "unit": "g",
-      "kcal": 499,
-      "protein": 8.2,
-      "fat": 25.0,
-      "carbs": 58.0
-    },
-    {
-      "name": "GYG 牛腩 burrito（去芝士、糙米）",
-      "per": 1,
-      "unit": "份",
-      "kcal": 690,
-      "protein": 40,
-      "fat": 25.0,
-      "carbs": 75.0
-    },
-    {
-      "name": "Super Nature Wellness Bowl 沙爹鸡 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 392.0,
-      "protein": 20.0,
-      "fat": 18.0,
-      "carbs": 36.0
-    },
-    {
-      "name": "Monster Ultra 无糖 500ml",
-      "per": 1.0,
-      "unit": "罐",
-      "kcal": 14.0,
-      "protein": 0.0,
-      "fat": 0.0,
-      "carbs": 3.5
-    },
-    {
-      "name": "鸡腿肉（熟，去皮）",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 200.0,
-      "protein": 26.0,
-      "fat": 10.5,
-      "carbs": 0.0
-    },
-    {
-      "name": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 337.0,
-      "protein": 28.4,
-      "fat": 8.1,
-      "carbs": 37.8
-    },
-    {
-      "name": "Lean Cuisine 姜汁鸡肉野米饭 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 306.0,
-      "protein": 20.6,
-      "fat": 6.3,
-      "carbs": 39.2
-    },
-    {
-      "name": "西瓜",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 30.0,
-      "protein": 0.6,
-      "fat": 0.2,
-      "carbs": 7.6
-    },
-    {
-      "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 260.0,
-      "protein": 12.6,
-      "fat": 9.5,
-      "carbs": 29.1
-    },
-    {
-      "name": "five:am 高蛋白原味酸奶",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 73.0,
-      "protein": 9.6,
-      "fat": 2.2,
-      "carbs": 3.6
-    },
-    {
-      "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 308.0,
-      "protein": 14.8,
-      "fat": 6.1,
-      "carbs": 46.3
-    },
-    {
-      "name": "Super Nature 牛肉南瓜全麦千层面 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 307.0,
-      "protein": 15.4,
-      "fat": 7.7,
-      "carbs": 44.5
-    },
-    {
-      "name": "Core Tuscan Chicken Bake 350g",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 507.0,
-      "protein": 45.6,
-      "fat": 11.2,
-      "carbs": 53.1
-    },
-    {
-      "name": "Woolworths Asian Style Salad Kit",
-      "per": 1.0,
-      "unit": "份",
-      "kcal": 90.0,
-      "protein": 2.0,
-      "fat": 3.7,
-      "carbs": 11.4,
-      "fiber": 1.8
-    },
-    {
-      "name": "Birch & Waite Yoghurt Ranch 酱",
-      "per": 25.0,
-      "unit": "ml",
-      "kcal": 69.0,
-      "protein": 0.8,
-      "fat": 6.5,
-      "carbs": 1.9,
-      "fiber": 0.0
-    },
-    {
-      "name": "Coles Hot Roast Beef",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 209.0,
-      "protein": 20.6,
-      "fat": 13.2,
-      "carbs": 1.7,
-      "fiber": 0.0
-    },
-    {
-      "name": "Coles Kitchen American BBQ Salad Kit",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 84.4,
-      "protein": 1.9,
-      "fat": 5.7,
-      "carbs": 5.0,
-      "fiber": 3.1
-    },
-    {
-      "name": "Coles Kitchen Kaleslaw Salad Kit",
-      "per": 100.0,
-      "unit": "g",
-      "kcal": 125.0,
-      "protein": 3.0,
-      "fat": 10.3,
-      "carbs": 3.7,
-      "fiber": 3.5
-    }
-  ],
-  "days": {
-    "2026-11-13": {
-      "foods": [
-        {
-          "name": "米饭（熟）",
-          "label": "米饭（熟） 200g",
-          "kcal": 260.0,
-          "protein": 5.4,
-          "fat": 0.6,
-          "carbs": 57.4
-        },
-        {
-          "name": "鸡胸肉（熟）",
-          "label": "鸡胸肉（熟） 150g",
-          "kcal": 247.5,
-          "protein": 46.5,
-          "fat": 5.4,
-          "carbs": 0.0
-        },
-        {
-          "name": "西兰花",
-          "label": "西兰花 150g",
-          "kcal": 51.0,
-          "protein": 4.2,
-          "fat": 0.6,
-          "carbs": 10.5
-        },
-        {
-          "name": "牛肉（熟，带点肥）",
-          "label": "牛肉（熟，带点肥） 150g",
-          "kcal": 330.0,
-          "protein": 40.5,
-          "fat": 18.0,
-          "carbs": 0.0
-        },
-        {
-          "name": "腰果 / 混合坚果",
-          "label": "腰果 / 混合坚果 20g",
-          "kcal": 116.0,
-          "protein": 3.6,
-          "fat": 9.6,
-          "carbs": 4.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 250g",
-          "kcal": 80.0,
-          "protein": 1.8,
-          "fat": 0.8,
-          "carbs": 17.5
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-14": {
-      "foods": [
-        {
-          "name": "Just Right 麦片",
-          "label": "Just Right 麦片 40g",
-          "kcal": 145.2,
-          "protein": 3.2,
-          "fat": 1.0,
-          "carbs": 29.6
-        },
-        {
-          "name": "腰果 / 混合坚果",
-          "label": "腰果 / 混合坚果 10g",
-          "kcal": 58.0,
-          "protein": 1.8,
-          "fat": 4.8,
-          "carbs": 2.0
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 300ml",
-          "kcal": 195.0,
-          "protein": 10.2,
-          "fat": 10.2,
-          "carbs": 14.4
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "Lean Cuisine 鸡肉意面",
-          "label": "Lean Cuisine 鸡肉意面 1份",
-          "kcal": 340.0,
-          "protein": 20.0,
-          "fat": 8.0,
-          "carbs": 45.0
-        },
-        {
-          "name": "牛肉（熟，带点肥）",
-          "label": "牛肉（熟，带点肥） 150g",
-          "kcal": 330.0,
-          "protein": 40.5,
-          "fat": 18.0,
-          "carbs": 0.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 250g",
-          "kcal": 80.0,
-          "protein": 1.8,
-          "fat": 0.8,
-          "carbs": 17.5
-        },
-        {
-          "name": "牛肉（熟，带点肥）",
-          "label": "牛肉（熟，带点肥） 150g",
-          "kcal": 330.0,
-          "protein": 40.5,
-          "fat": 18.0,
-          "carbs": 0.0
-        }
-      ],
-      "ex": [
-        {
-          "type": "快走",
-          "min": 53,
-          "kcal": 230
-        }
-      ]
-    },
-    "2026-11-15": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 300ml",
-          "kcal": 195.0,
-          "protein": 10.2,
-          "fat": 10.2,
-          "carbs": 14.4
-        },
-        {
-          "name": "Market Lane 果干坚果",
-          "label": "Market Lane 果干坚果 30g",
-          "kcal": 149.7,
-          "protein": 2.5,
-          "fat": 7.5,
-          "carbs": 17.4
-        },
-        {
-          "name": "牛肉（熟，带点肥）",
-          "label": "牛肉（熟，带点肥） 200g",
-          "kcal": 440.0,
-          "protein": 54.0,
-          "fat": 24.0,
-          "carbs": 0.0
-        },
-        {
-          "name": "Healthy 千层面（估，待看营养表）",
-          "label": "Healthy 包装千层面一盒（估）",
-          "kcal": 400,
-          "protein": 18,
-          "fat": 12.0,
-          "carbs": 54.0
-        },
-        {
-          "name": "GYG 牛腩 burrito（去芝士、糙米）",
-          "label": "GYG 牛腩 burrito（去芝士、糙米） 1份",
-          "kcal": 690.0,
-          "protein": 40.0,
-          "fat": 25.0,
-          "carbs": 75.0
-        }
-      ],
-      "ex": [
-        {
-          "type": "快走",
-          "min": 55,
-          "kcal": 226
-        }
-      ]
-    },
-    "2026-11-16": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "牛肉（熟，带点肥）",
-          "label": "牛肉（熟，带点肥） 160g",
-          "kcal": 352.0,
-          "protein": 43.2,
-          "fat": 19.2,
-          "carbs": 0.0
-        },
-        {
-          "name": "Healthy 千层面（估，待看营养表）",
-          "label": "Healthy 包装千层面一盒（估）",
-          "kcal": 400,
-          "protein": 18,
-          "fat": 12.0,
-          "carbs": 54.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 250g",
-          "kcal": 80.0,
-          "protein": 1.8,
-          "fat": 0.8,
-          "carbs": 17.5
-        },
-        {
-          "name": "Super Nature Wellness Bowl 墨西哥鸡肉 350g（蛋白估）",
-          "label": "Super Nature Wellness Bowl 墨西哥鸡肉 350g（蛋白估）",
-          "kcal": 277.0,
-          "protein": 20.0,
-          "fat": 8.0,
-          "carbs": 30.0
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-17": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "Super Nature Wellness Bowl 沙爹鸡 350g",
-          "label": "Super Nature Wellness Bowl 沙爹鸡 350g 1份",
-          "kcal": 392,
-          "protein": 20,
-          "fat": 18.0,
-          "carbs": 36.0
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 2个",
-          "kcal": 140.0,
-          "protein": 12.6,
-          "fat": 9.6,
-          "carbs": 0.8
-        },
-        {
-          "name": "腰果 / 混合坚果",
-          "label": "腰果 / 混合坚果 15g",
-          "kcal": 87.0,
-          "protein": 2.7,
-          "fat": 7.2,
-          "carbs": 3.0
-        },
-        {
-          "name": "兰州牛肉拌面 大碗（估：面约 350g + 牛肉约 120g + 油和酱）",
-          "label": "兰州牛肉拌面 大碗（估：面约 350g + 牛肉约 120g + 油和酱）",
-          "kcal": 1000.0,
-          "protein": 48.0,
-          "fat": 35.0,
-          "carbs": 120.0
-        },
-        {
-          "name": "Monster Ultra 无糖 500ml",
-          "label": "Monster Ultra 无糖 500ml 1罐",
-          "kcal": 14.0,
-          "protein": 0.0,
-          "fat": 0.0,
-          "carbs": 3.5
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-18": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
-          "label": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g 1份",
-          "kcal": 260.0,
-          "protein": 12.6,
-          "fat": 6.0,
-          "carbs": 37.0
-        },
-        {
-          "name": "炒鸡腿肉 + 蔬菜 一盒 221g（估：鸡腿约 180g + 蔬菜 + 油）",
-          "label": "炒鸡腿肉 + 蔬菜 一盒 221g（估：鸡腿约 180g + 蔬菜 + 油）",
-          "kcal": 435.0,
-          "protein": 48.0,
-          "fat": 23.4,
-          "carbs": 8.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 200g",
-          "kcal": 64.0,
-          "protein": 1.4,
-          "fat": 0.6,
-          "carbs": 14.0
-        },
-        {
-          "name": "晚饭：炒鸡腿肉 + 蔬菜 第二盒 216g（估：鸡腿约 175g + 蔬菜 + 油）",
-          "label": "晚饭：炒鸡腿肉 + 蔬菜 第二盒 216g（估：鸡腿约 175g + 蔬菜 + 油）",
-          "kcal": 425.0,
-          "protein": 47.0,
-          "fat": 22.8,
-          "carbs": 8.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-19": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 264g（约 256ml）",
-          "kcal": 166.0,
-          "protein": 8.7,
-          "fat": 8.7,
-          "carbs": 12.3
-        },
-        {
-          "name": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g",
-          "label": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g 1份",
-          "kcal": 337.0,
-          "protein": 28.4,
-          "fat": 8.1,
-          "carbs": 37.8
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "炒鸡腿肉 + 蔬菜 一盒 223g（估：鸡腿约 180g + 蔬菜 + 油）",
-          "label": "炒鸡腿肉 + 蔬菜 一盒 223g（估：鸡腿约 180g + 蔬菜 + 油）",
-          "kcal": 440.0,
-          "protein": 48.0,
-          "fat": 24.0,
-          "carbs": 8.0
-        },
-        {
-          "name": "烤南瓜 178g（估，含少量油）",
-          "label": "烤南瓜 178g（估，含少量油）",
-          "kcal": 110.0,
-          "protein": 2.0,
-          "fat": 3.0,
-          "carbs": 18.0
-        },
-        {
-          "name": "烤鸡（外卖半只里的一块）230g 带皮带骨（估：可吃约 170g）",
-          "label": "烤鸡（外卖半只里的一块）230g 带皮带骨（估：可吃约 170g）",
-          "kcal": 400.0,
-          "protein": 45.0,
-          "fat": 24.0,
-          "carbs": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-20": {
-      "foods": [
-        {
-          "name": "Lean Cuisine 姜汁鸡肉野米饭 350g",
-          "label": "Lean Cuisine 姜汁鸡肉野米饭 350g 1份",
-          "kcal": 306.0,
-          "protein": 20.6,
-          "fat": 6.3,
-          "carbs": 39.2
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "1915 兰州卤面 三细 一碗（估：面约 350g + 卤汁 + 少量肉和蛋）",
-          "label": "1915 兰州卤面 三细 一碗（估：面约 350g + 卤汁 + 少量肉和蛋）",
-          "kcal": 900.0,
-          "protein": 32.0,
-          "fat": 28.0,
-          "carbs": 130.0
-        },
-        {
-          "name": "1915 兰州卤面 加面一份（估：熟面约 200g）",
-          "label": "1915 兰州卤面 加面一份（估：熟面约 200g）",
-          "kcal": 300.0,
-          "protein": 9.0,
-          "fat": 1.0,
-          "carbs": 63.0
-        },
-        {
-          "name": "晚饭：昨天剩的烤鸡 174g，大部分鸡胸（估，带少量皮）",
-          "label": "晚饭：昨天剩的烤鸡 174g，大部分鸡胸（估，带少量皮）",
-          "kcal": 335.0,
-          "protein": 50.0,
-          "fat": 15.0,
-          "carbs": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-21": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "烤土豆 一个（前两天剩的，估约 110g）",
-          "label": "烤土豆 一个（前两天剩的，估约 110g）",
-          "kcal": 150.0,
-          "protein": 3.0,
-          "fat": 5.0,
-          "carbs": 23.0
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "鸡腿肉（熟，去皮）",
-          "label": "鸡腿肉（熟，去皮） 200g",
-          "kcal": 400.0,
-          "protein": 52.0,
-          "fat": 21.0,
-          "carbs": 0.0
-        },
-        {
-          "name": "西兰花",
-          "label": "西兰花 100g",
-          "kcal": 34.0,
-          "protein": 2.8,
-          "fat": 0.4,
-          "carbs": 7.0
-        },
-        {
-          "name": "炒菜用油（估约 1 勺）",
-          "label": "炒菜用油（估约 1 勺）",
-          "kcal": 90.0,
-          "protein": 0.0,
-          "fat": 10.0,
-          "carbs": 0.0
-        },
-        {
-          "name": "西瓜",
-          "label": "西瓜 209g",
-          "kcal": 62.7,
-          "protein": 1.3,
-          "fat": 0.4,
-          "carbs": 15.9
-        },
-        {
-          "name": "晚饭：Coles 烤鸡 150g 带骨带鸡翅皮（估：可吃约 110g）",
-          "label": "晚饭：Coles 烤鸡 150g 带骨带鸡翅皮（估：可吃约 110g）",
-          "kcal": 255.0,
-          "protein": 30.0,
-          "fat": 14.5,
-          "carbs": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-22": {
-      "foods": [
-        {
-          "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
-          "label": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g 1份",
-          "kcal": 260.0,
-          "protein": 12.6,
-          "fat": 9.5,
-          "carbs": 29.1
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "水煮玉米 250g 带芯（估：可吃约 160g）",
-          "label": "水煮玉米 250g 带芯（估：可吃约 160g）",
-          "kcal": 160.0,
-          "protein": 5.5,
-          "fat": 2.0,
-          "carbs": 32.0
-        },
-        {
-          "name": "西瓜",
-          "label": "西瓜 100g",
-          "kcal": 30.0,
-          "protein": 0.6,
-          "fat": 0.2,
-          "carbs": 7.6
-        },
-        {
-          "name": "Coles 烤鸡 193g 带骨带皮（鸡腿、鸡翅、鸡胸带少量馅；估：可吃约 145g）",
-          "label": "Coles 烤鸡 193g 带骨带皮（鸡腿、鸡翅、鸡胸带少量馅；估：可吃约 145g）",
-          "kcal": 320.0,
-          "protein": 38.0,
-          "fat": 17.0,
-          "carbs": 4.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 250g",
-          "kcal": 80.0,
-          "protein": 1.8,
-          "fat": 0.8,
-          "carbs": 17.5
-        },
-        {
-          "name": "five:am 高蛋白原味酸奶",
-          "label": "five:am 高蛋白原味酸奶 200g",
-          "kcal": 146.0,
-          "protein": 19.2,
-          "fat": 4.4,
-          "carbs": 7.2
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-23": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "水煮玉米 1 根带芯（估：可吃约 160g）",
-          "label": "水煮玉米 1 根带芯（估：可吃约 160g）",
-          "kcal": 160.0,
-          "protein": 5.5,
-          "fat": 2.0,
-          "carbs": 32.0
-        },
-        {
-          "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
-          "label": "Ruffie 墨西哥鸡肉 burrito bowl 350g 1份",
-          "kcal": 308.0,
-          "protein": 14.8,
-          "fat": 6.1,
-          "carbs": 46.3
-        },
-        {
-          "name": "Coles 烤鸡 150g，主要鸡胸，带少量皮和馅（估）",
-          "label": "Coles 烤鸡 150g，主要鸡胸，带少量皮和馅（估）",
-          "kcal": 250.0,
-          "protein": 36.0,
-          "fat": 9.0,
-          "carbs": 6.0
-        },
-        {
-          "name": "five:am 高蛋白原味酸奶",
-          "label": "five:am 高蛋白原味酸奶 200g",
-          "kcal": 146.0,
-          "protein": 19.2,
-          "fat": 4.4,
-          "carbs": 7.2
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 150g",
-          "kcal": 48.0,
-          "protein": 1.1,
-          "fat": 0.5,
-          "carbs": 10.5
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-24": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "烤土豆 167g（估）",
-          "label": "烤土豆 167g（估）",
-          "kcal": 158.0,
-          "protein": 4.2,
-          "fat": 0.2,
-          "carbs": 35.0
-        },
-        {
-          "name": "烤鸡 200g（估：鸡胸为主，带少量皮和骨）",
-          "label": "烤鸡 200g（估：鸡胸为主，带少量皮和骨）",
-          "kcal": 340.0,
-          "protein": 46.0,
-          "fat": 17.0,
-          "carbs": 1.0
-        },
-        {
-          "name": "西瓜",
-          "label": "西瓜 150g",
-          "kcal": 45.0,
-          "protein": 0.9,
-          "fat": 0.3,
-          "carbs": 11.4
-        },
-        {
-          "name": "five:am 高蛋白原味酸奶",
-          "label": "five:am 高蛋白原味酸奶 200g",
-          "kcal": 146.0,
-          "protein": 19.2,
-          "fat": 4.4,
-          "carbs": 7.2
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-25": {
-      "foods": [
-        {
-          "name": "烤鸡 169g（估：鸡胸为主，带少量皮和骨）",
-          "label": "烤鸡 169g（估：鸡胸为主，带少量皮和骨）",
-          "kcal": 287.0,
-          "protein": 39.0,
-          "fat": 14.0,
-          "carbs": 1.0
-        },
-        {
-          "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
-          "label": "Ruffie 墨西哥鸡肉 burrito bowl 350g 1份",
-          "kcal": 308.0,
-          "protein": 14.8,
-          "fat": 6.1,
-          "carbs": 46.3
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 1个",
-          "kcal": 70.0,
-          "protein": 6.3,
-          "fat": 4.8,
-          "carbs": 0.4
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "红烧牛肉面 + 加一份面（估：面约 550g 熟重、牛肉约 80g、汤里的油）",
-          "label": "红烧牛肉面 + 加一份面（估：面约 550g 熟重、牛肉约 80g、汤里的油）",
-          "kcal": 1000.0,
-          "protein": 45.0,
-          "fat": 30.0,
-          "carbs": 140.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-26": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "小碗牛肉炒拉条（估：约 180g，带几片牛肉）",
-          "label": "小碗牛肉炒拉条（估：约 180g，带几片牛肉）",
-          "kcal": 330.0,
-          "protein": 12.0,
-          "fat": 11.0,
-          "carbs": 46.0
-        },
-        {
-          "name": "猪肚鸡块菌菇米粉汤（My Aunt's；没吃加的那份粉；估：米粉约 250g 熟重、猪肚 + 带骨鸡块、汤油）",
-          "label": "猪肚鸡块菌菇米粉汤（My Aunt's；没吃加的那份粉；估：米粉约 250g 熟重、猪肚 + 带骨鸡块、汤油）",
-          "kcal": 670.0,
-          "protein": 41.0,
-          "fat": 27.0,
-          "carbs": 66.0
-        },
-        {
-          "name": "five:am 高蛋白原味酸奶",
-          "label": "five:am 高蛋白原味酸奶 50g",
-          "kcal": 36.5,
-          "protein": 4.8,
-          "fat": 1.1,
-          "carbs": 1.8
-        },
-        {
-          "name": "西瓜",
-          "label": "西瓜 100g",
-          "kcal": 30.0,
-          "protein": 0.6,
-          "fat": 0.2,
-          "carbs": 7.6
-        },
-        {
-          "name": "Super Nature 牛肉南瓜全麦千层面 350g",
-          "label": "Super Nature 牛肉南瓜全麦千层面 350g 1份",
-          "kcal": 307.0,
-          "protein": 15.4,
-          "fat": 7.7,
-          "carbs": 44.5
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-27": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "Core Tuscan Chicken Bake 350g",
-          "label": "Core Tuscan Chicken Bake 350g 1份",
-          "kcal": 507.0,
-          "protein": 45.6,
-          "fat": 11.2,
-          "carbs": 53.1
-        },
-        {
-          "name": "烤土豆 150g（估，带少量油）",
-          "label": "烤土豆 150g（估，带少量油）",
-          "kcal": 180.0,
-          "protein": 3.0,
-          "fat": 5.0,
-          "carbs": 30.0
-        },
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 150g",
-          "kcal": 313.5,
-          "protein": 30.9,
-          "fat": 19.8,
-          "carbs": 0.8
-        },
-        {
-          "name": "混合坚果 15g（估）",
-          "label": "混合坚果 15g（估）",
-          "kcal": 95.0,
-          "protein": 3.0,
-          "fat": 8.0,
-          "carbs": 3.0
-        },
-        {
-          "name": "西瓜",
-          "label": "西瓜 147g",
-          "kcal": 44.1,
-          "protein": 0.9,
-          "fat": 0.3,
-          "carbs": 11.2
-        },
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 114g",
-          "kcal": 238.3,
-          "protein": 23.5,
-          "fat": 15.0,
-          "carbs": 0.6
-        }
-      ],
-      "ex": []
-    },
-    "2026-11-28": {
-      "foods": [
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 105g",
-          "kcal": 219.4,
-          "protein": 21.6,
-          "fat": 13.9,
-          "carbs": 0.5
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8
-        },
-        {
-          "name": "烤蔬菜一盒 644g（估：西葫芦、胡萝卜、花菜、西兰花、红椒 + 少量土豆，带点油；708g 扣盒子 64g）",
-          "label": "烤蔬菜一盒 644g（估：西葫芦、胡萝卜、花菜、西兰花、红椒 + 少量土豆，带点油；708g 扣盒子 64g）",
-          "kcal": 357.0,
-          "protein": 11.0,
-          "fat": 11.0,
-          "carbs": 53.0
-        },
-        {
-          "name": "烤土豆 1 个约 108g（估，带少量油）",
-          "label": "烤土豆 1 个约 108g（估，带少量油）",
-          "kcal": 130.0,
-          "protein": 2.5,
-          "fat": 3.5,
-          "carbs": 21.5
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 2个",
-          "kcal": 140.0,
-          "protein": 12.6,
-          "fat": 9.6,
-          "carbs": 0.8
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 2个",
-          "kcal": 140.0,
-          "protein": 12.6,
-          "fat": 9.6,
-          "carbs": 0.8
-        },
-        {
-          "name": "烤鸡 150g（估：鸡胸为主，带少量皮和骨）",
-          "label": "烤鸡 150g（估：鸡胸为主，带少量皮和骨）",
-          "kcal": 255.0,
-          "protein": 34.5,
-          "fat": 12.0,
-          "carbs": 1.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-12-22": {
-      "foods": [
-        {
-          "name": "烤鸡肉 191g（估：带少量皮）",
-          "label": "烤鸡肉 191g（估：带少量皮）",
-          "kcal": 325.0,
-          "protein": 44.0,
-          "fat": 15.5,
-          "carbs": 1.5,
-          "fiber": 0.0
-        },
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2,
-          "fiber": 0.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 285g",
-          "kcal": 91.2,
-          "protein": 2.0,
-          "fat": 0.9,
-          "carbs": 19.9,
-          "fiber": 5.7
-        },
-        {
-          "name": "sizzle 牛肉 170g（估，含少量煎油）",
-          "label": "sizzle 牛肉 170g（估，含少量煎油）",
-          "kcal": 295.0,
-          "protein": 36.0,
-          "fat": 16.5,
-          "carbs": 0.0,
-          "fiber": 0.0
-        },
-        {
-          "name": "白萝卜 1 根约 350g（估）",
-          "label": "白萝卜 1 根约 350g（估）",
-          "kcal": 65.0,
-          "protein": 2.1,
-          "fat": 0.4,
-          "carbs": 13.5,
-          "fiber": 5.6
-        },
-        {
-          "name": "口蘑 3 个约 60g（估）",
-          "label": "口蘑 3 个约 60g（估）",
-          "kcal": 15.0,
-          "protein": 1.9,
-          "fat": 0.2,
-          "carbs": 2.0,
-          "fiber": 0.6
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "上海青 1 把约 200g（估）",
-          "label": "上海青 1 把约 200g（估）",
-          "kcal": 30.0,
-          "protein": 3.0,
-          "fat": 0.4,
-          "carbs": 4.4,
-          "fiber": 2.0
-        },
-        {
-          "name": "玉米 2 根（估：中等大小，水煮）",
-          "label": "玉米 2 根（估：中等大小，水煮）",
-          "kcal": 240.0,
-          "protein": 8.0,
-          "fat": 3.0,
-          "carbs": 45.0,
-          "fiber": 6.0
-        },
-        {
-          "name": "烤鸡 100g（估：带少量皮）",
-          "label": "烤鸡 100g（估：带少量皮）",
-          "kcal": 170.0,
-          "protein": 23.0,
-          "fat": 8.0,
-          "carbs": 0.8,
-          "fiber": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-12-23": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "玉米 1 根（估：中等大小，水煮）",
-          "label": "玉米 1 根（估：中等大小，水煮）",
-          "kcal": 120.0,
-          "protein": 4.0,
-          "fat": 1.5,
-          "carbs": 22.5,
-          "fiber": 3.0
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 280g",
-          "kcal": 89.6,
-          "protein": 2.0,
-          "fat": 0.8,
-          "carbs": 19.6
-        },
-        {
-          "name": "上海青 1 把约 200g（估）",
-          "label": "上海青 1 把约 200g（估）",
-          "kcal": 30.0,
-          "protein": 3.0,
-          "fat": 0.4,
-          "carbs": 4.4,
-          "fiber": 2.0
-        },
-        {
-          "name": "口蘑 2 个约 40g（估）",
-          "label": "口蘑 2 个约 40g（估）",
-          "kcal": 10.0,
-          "protein": 1.3,
-          "fat": 0.1,
-          "carbs": 1.3,
-          "fiber": 0.4
-        },
-        {
-          "name": "白萝卜 1 根约 350g（估）",
-          "label": "白萝卜 1 根约 350g（估）",
-          "kcal": 65.0,
-          "protein": 2.1,
-          "fat": 0.4,
-          "carbs": 13.5,
-          "fiber": 5.6
-        },
-        {
-          "name": "烤鸡 200g（估：带少量皮）",
-          "label": "烤鸡 200g（估：带少量皮）",
-          "kcal": 340.0,
-          "protein": 46.0,
-          "fat": 16.0,
-          "carbs": 1.6,
-          "fiber": 0.0
-        },
-        {
-          "name": "baked 土豆 1 个（估：约 200g，原味）",
-          "label": "baked 土豆 1 个（估：约 200g，原味）",
-          "kcal": 180.0,
-          "protein": 4.5,
-          "fat": 0.3,
-          "carbs": 40.0,
-          "fiber": 3.6
-        },
-        {
-          "name": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
-          "label": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
-          "kcal": 235.0,
-          "protein": 7.0,
-          "fat": 8.9,
-          "carbs": 32.0,
-          "fiber": 7.2
-        },
-        {
-          "name": "Birch & Waite Yoghurt Ranch 酱",
-          "label": "Birch & Waite Yoghurt Ranch 酱 50ml",
-          "kcal": 138.0,
-          "protein": 1.6,
-          "fat": 13.0,
-          "carbs": 3.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "牛肉卷 250g（估：常规肥牛卷）",
-          "label": "牛肉卷 250g（估：常规肥牛卷）",
-          "kcal": 600.0,
-          "protein": 45.0,
-          "fat": 46.0,
-          "carbs": 0.0,
-          "fiber": 0.0
-        },
-        {
-          "name": "橙子 1 个（带皮 350g，去皮约 245g）",
-          "label": "橙子 1 个（带皮 350g，去皮约 245g）",
-          "kcal": 115.0,
-          "protein": 2.2,
-          "fat": 0.3,
-          "carbs": 28.9,
-          "fiber": 5.9
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8,
-          "fiber": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-12-24": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "玉米 1 根（估：中等大小，水煮）",
-          "label": "玉米 1 根（估：中等大小，水煮）",
-          "kcal": 120.0,
-          "protein": 4.0,
-          "fat": 1.5,
-          "carbs": 22.5,
-          "fiber": 3.0
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "baked 土豆 1 个（估：约 200g，原味）",
-          "label": "baked 土豆 1 个（估：约 200g，原味）",
-          "kcal": 180.0,
-          "protein": 4.5,
-          "fat": 0.3,
-          "carbs": 40.0,
-          "fiber": 3.6
-        },
-        {
-          "name": "草莓",
-          "label": "草莓 250g",
-          "kcal": 80.0,
-          "protein": 1.8,
-          "fat": 0.8,
-          "carbs": 17.5
-        },
-        {
-          "name": "烤鸡肉 100g（估：带少量皮）",
-          "label": "烤鸡肉 100g（估：带少量皮）",
-          "kcal": 170.0,
-          "protein": 23.0,
-          "fat": 8.0,
-          "carbs": 0.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 100g",
-          "kcal": 209.0,
-          "protein": 20.6,
-          "fat": 13.2,
-          "carbs": 1.7,
-          "fiber": 0.0
-        },
-        {
-          "name": "烤鸡胸 100g（估）",
-          "label": "烤鸡胸 100g（估）",
-          "kcal": 165.0,
-          "protein": 31.0,
-          "fat": 3.6,
-          "carbs": 0.0,
-          "fiber": 0.0
-        },
-        {
-          "name": "橙子 1 个（带皮 350g，去皮约 245g）",
-          "label": "橙子 1 个（带皮 350g，去皮约 245g）",
-          "kcal": 115.0,
-          "protein": 2.2,
-          "fat": 0.3,
-          "carbs": 28.9,
-          "fiber": 5.9
-        },
-        {
-          "name": "Coles Kitchen American BBQ Salad Kit",
-          "label": "Coles Kitchen American BBQ Salad Kit 400g",
-          "kcal": 337.6,
-          "protein": 7.6,
-          "fat": 22.8,
-          "carbs": 20.0,
-          "fiber": 12.4
-        }
-      ],
-      "ex": []
-    },
-    "2026-12-25": {
-      "foods": [
-        {
-          "name": "鸡蛋",
-          "label": "鸡蛋 3个",
-          "kcal": 210.0,
-          "protein": 18.9,
-          "fat": 14.4,
-          "carbs": 1.2
-        },
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "腰果 / 混合坚果",
-          "label": "腰果 / 混合坚果 15g",
-          "kcal": 87.0,
-          "protein": 2.7,
-          "fat": 7.2,
-          "carbs": 3.0
-        },
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 200g",
-          "kcal": 418.0,
-          "protein": 41.2,
-          "fat": 26.4,
-          "carbs": 3.4,
-          "fiber": 0.0
-        },
-        {
-          "name": "玉米 1 根（估：中等大小，水煮）",
-          "label": "玉米 1 根（估：中等大小，水煮）",
-          "kcal": 120.0,
-          "protein": 4.0,
-          "fat": 1.5,
-          "carbs": 22.5,
-          "fiber": 3.0
-        },
-        {
-          "name": "生菜约 100g（估）",
-          "label": "生菜约 100g（估）",
-          "kcal": 15.0,
-          "protein": 1.3,
-          "fat": 0.2,
-          "carbs": 2.9,
-          "fiber": 1.3
-        },
-        {
-          "name": "Coles Kitchen Kaleslaw Salad Kit",
-          "label": "Coles Kitchen Kaleslaw Salad Kit 350g",
-          "kcal": 437.5,
-          "protein": 10.5,
-          "fat": 36.1,
-          "carbs": 12.9,
-          "fiber": 12.2
-        },
-        {
-          "name": "Coles Hot Roast Beef",
-          "label": "Coles Hot Roast Beef 150g",
-          "kcal": 313.5,
-          "protein": 30.9,
-          "fat": 19.8,
-          "carbs": 2.5,
-          "fiber": 0.0
-        },
-        {
-          "name": "生菜 100g（估）",
-          "label": "生菜 100g（估）",
-          "kcal": 15.0,
-          "protein": 1.3,
-          "fat": 0.2,
-          "carbs": 2.9,
-          "fiber": 1.3
-        },
-        {
-          "name": "烤鸡胸肉 100g（估）",
-          "label": "烤鸡胸肉 100g（估）",
-          "kcal": 165.0,
-          "protein": 31.0,
-          "fat": 3.6,
-          "carbs": 0.0,
-          "fiber": 0.0
-        }
-      ],
-      "ex": []
-    },
-    "2026-12-26": {
-      "foods": [
-        {
-          "name": "全脂奶",
-          "label": "全脂奶 468g（约 454ml）",
-          "kcal": 295.0,
-          "protein": 15.4,
-          "fat": 15.4,
-          "carbs": 21.8,
-          "fiber": 0.0
-        },
-        {
-          "name": "香蕉 1 根（估：中等约 118g 果肉）",
-          "label": "香蕉 1 根（估：中等约 118g 果肉）",
-          "kcal": 105.0,
-          "protein": 1.3,
-          "fat": 0.4,
-          "carbs": 27.0,
-          "fiber": 3.1
-        },
-        {
-          "name": "Starbucks Venti Gingerbread Iced Shaken Espresso（591ml，澳官网表）",
-          "label": "Starbucks Venti Gingerbread Iced Shaken Espresso（591ml，澳官网表）",
-          "kcal": 217.0,
-          "protein": 6.0,
-          "fat": 5.0,
-          "carbs": 37.0,
-          "fiber": 0.0
-        },
-        {
-          "name": "THISBOWL Golden Hour 牛肉碗 Regular（糙米+寿司米，澳官网表换算）",
-          "label": "THISBOWL Golden Hour 牛肉碗 Regular（糙米+寿司米，澳官网表换算）",
-          "kcal": 677.0,
-          "protein": 34.8,
-          "fat": 30.9,
-          "carbs": 58.7,
-          "fiber": 6.5
-        }
-      ],
-      "ex": []
-    }
+  {
+   "name": "牛肉（熟，带点肥）",
+   "per": 100,
+   "unit": "g",
+   "kcal": 220,
+   "protein": 27,
+   "fat": 12.0,
+   "carbs": 0.0
   },
-  "weights": {
-    "2026-11-14": 88.5,
-    "2026-11-15": 88.5,
-    "2026-11-16": 88.5,
-    "2026-11-17": 88.8,
-    "2026-11-18": 88.8,
-    "2026-11-19": 88.8,
-    "2026-11-20": 88.5,
-    "2026-11-21": 88.8,
-    "2026-11-22": 88.1,
-    "2026-11-23": 87.6,
-    "2026-11-24": 87.2,
-    "2026-11-25": 87.0,
-    "2026-11-26": 88.5,
-    "2026-11-28": 87.0,
-    "2026-12-21": 93.0,
-    "2026-12-22": 92.1,
-    "2026-12-23": 90.3,
-    "2026-12-24": 88.9,
-    "2026-12-25": 90.3,
-    "2026-12-26": 90.3
+  {
+   "name": "米饭（熟）",
+   "per": 100,
+   "unit": "g",
+   "kcal": 130,
+   "protein": 2.7,
+   "fat": 0.3,
+   "carbs": 28.7
   },
-  "setupDone": true,
-  "coach": {
-    "updated": "2026-12-25T13:23+11:00",
-    "text": "12-25：称 90.3 kg（没排便 + 前两天储水，7 天均重 90.9 kg 仍在往下走）。目前记了 1145 / 1594 kcal（剩 449），蛋白 84 / 144 g（差 60 g），脂肪 65 / 51 g 已略超。晚饭优先低脂高蛋白 + 蔬菜（比如 200g 熟鸡胸肉 + 青菜/白萝卜 + 半个 baked 土豆），顺便多喝水。"
+  {
+   "name": "西兰花",
+   "per": 100,
+   "unit": "g",
+   "kcal": 34,
+   "protein": 2.8,
+   "fat": 0.4,
+   "carbs": 7.0
   },
-  "body": {
-    "2026-11-22": {
-      "weight": 88.1,
-      "bodyFat": 25.4,
-      "fatMass": 22.38,
-      "leanMass": 65.72,
-      "muscle": 51.63,
-      "water": 54.6,
-      "bone": 3.2,
-      "bmr": 1808.0,
-      "protein": 15.9,
-      "visceral": 8.0,
-      "subFat": 22.7,
-      "time": "11:27"
-    },
-    "2026-11-23": {
-      "weight": 87.6,
-      "bodyFat": 25.2,
-      "fatMass": 22.08,
-      "leanMass": 65.52,
-      "muscle": 51.16,
-      "water": 54.7,
-      "bone": 3.2,
-      "bmr": 1803.0,
-      "protein": 15.9,
-      "visceral": 8.0,
-      "subFat": 22.6,
-      "time": "14:00"
-    }
+  {
+   "name": "鸡蛋",
+   "per": 1,
+   "unit": "个",
+   "kcal": 70,
+   "protein": 6.3,
+   "fat": 4.8,
+   "carbs": 0.4
   },
-  "recipes": [
+  {
+   "name": "全脂奶",
+   "per": 100,
+   "unit": "ml",
+   "kcal": 65,
+   "protein": 3.4,
+   "fat": 3.4,
+   "carbs": 4.8
+  },
+  {
+   "name": "低脂奶",
+   "per": 100,
+   "unit": "ml",
+   "kcal": 45,
+   "protein": 3.6,
+   "fat": 1.2,
+   "carbs": 5.0
+  },
+  {
+   "name": "Just Right 麦片",
+   "per": 100,
+   "unit": "g",
+   "kcal": 363,
+   "protein": 8.1,
+   "fat": 2.5,
+   "carbs": 74.0
+  },
+  {
+   "name": "腰果 / 混合坚果",
+   "per": 100,
+   "unit": "g",
+   "kcal": 580,
+   "protein": 18,
+   "fat": 48.0,
+   "carbs": 20.0
+  },
+  {
+   "name": "草莓",
+   "per": 100,
+   "unit": "g",
+   "kcal": 32,
+   "protein": 0.7,
+   "fat": 0.3,
+   "carbs": 7.0
+  },
+  {
+   "name": "Lean Cuisine 鸡肉意面",
+   "per": 1,
+   "unit": "份",
+   "kcal": 340,
+   "protein": 20,
+   "fat": 8.0,
+   "carbs": 45.0
+  },
+  {
+   "name": "无糖希腊酸奶",
+   "per": 100,
+   "unit": "g",
+   "kcal": 95,
+   "protein": 9,
+   "fat": 5.0,
+   "carbs": 3.5
+  },
+  {
+   "name": "燕麦片（rolled oats）",
+   "per": 100,
+   "unit": "g",
+   "kcal": 375,
+   "protein": 12,
+   "fat": 7.0,
+   "carbs": 62.0
+  },
+  {
+   "name": "Market Lane 果干坚果",
+   "per": 100,
+   "unit": "g",
+   "kcal": 499,
+   "protein": 8.2,
+   "fat": 25.0,
+   "carbs": 58.0
+  },
+  {
+   "name": "GYG 牛腩 burrito（去芝士、糙米）",
+   "per": 1,
+   "unit": "份",
+   "kcal": 690,
+   "protein": 40,
+   "fat": 25.0,
+   "carbs": 75.0
+  },
+  {
+   "name": "Super Nature Wellness Bowl 沙爹鸡 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 392.0,
+   "protein": 20.0,
+   "fat": 18.0,
+   "carbs": 36.0
+  },
+  {
+   "name": "Monster Ultra 无糖 500ml",
+   "per": 1.0,
+   "unit": "罐",
+   "kcal": 14.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "carbs": 3.5
+  },
+  {
+   "name": "鸡腿肉（熟，去皮）",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 200.0,
+   "protein": 26.0,
+   "fat": 10.5,
+   "carbs": 0.0
+  },
+  {
+   "name": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 337.0,
+   "protein": 28.4,
+   "fat": 8.1,
+   "carbs": 37.8
+  },
+  {
+   "name": "Lean Cuisine 姜汁鸡肉野米饭 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 306.0,
+   "protein": 20.6,
+   "fat": 6.3,
+   "carbs": 39.2
+  },
+  {
+   "name": "西瓜",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 30.0,
+   "protein": 0.6,
+   "fat": 0.2,
+   "carbs": 7.6
+  },
+  {
+   "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 260.0,
+   "protein": 12.6,
+   "fat": 9.5,
+   "carbs": 29.1
+  },
+  {
+   "name": "five:am 高蛋白原味酸奶",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 73.0,
+   "protein": 9.6,
+   "fat": 2.2,
+   "carbs": 3.6
+  },
+  {
+   "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 308.0,
+   "protein": 14.8,
+   "fat": 6.1,
+   "carbs": 46.3
+  },
+  {
+   "name": "Super Nature 牛肉南瓜全麦千层面 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 307.0,
+   "protein": 15.4,
+   "fat": 7.7,
+   "carbs": 44.5
+  },
+  {
+   "name": "Core Tuscan Chicken Bake 350g",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 507.0,
+   "protein": 45.6,
+   "fat": 11.2,
+   "carbs": 53.1
+  },
+  {
+   "name": "Woolworths Asian Style Salad Kit",
+   "per": 1.0,
+   "unit": "份",
+   "kcal": 90.0,
+   "protein": 2.0,
+   "fat": 3.7,
+   "carbs": 11.4,
+   "fiber": 1.8
+  },
+  {
+   "name": "Birch & Waite Yoghurt Ranch 酱",
+   "per": 25.0,
+   "unit": "ml",
+   "kcal": 69.0,
+   "protein": 0.8,
+   "fat": 6.5,
+   "carbs": 1.9,
+   "fiber": 0.0
+  },
+  {
+   "name": "Coles Hot Roast Beef",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 209.0,
+   "protein": 20.6,
+   "fat": 13.2,
+   "carbs": 1.7,
+   "fiber": 0.0
+  },
+  {
+   "name": "Coles Kitchen American BBQ Salad Kit",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 84.4,
+   "protein": 1.9,
+   "fat": 5.7,
+   "carbs": 5.0,
+   "fiber": 3.1
+  },
+  {
+   "name": "Coles Kitchen Kaleslaw Salad Kit",
+   "per": 100.0,
+   "unit": "g",
+   "kcal": 125.0,
+   "protein": 3.0,
+   "fat": 10.3,
+   "carbs": 3.7,
+   "fiber": 3.5
+  }
+ ],
+ "days": {
+  "2026-11-13": {
+   "foods": [
     {
-      "id": "beef-radish-soup",
-      "title": "鲜美牛肉丸白萝卜汤",
-      "subtitle": "清甜暖胃、0 失败率减脂汤，一锅够吃好几餐",
-      "image": "recipes/beef-radish-soup.jpg",
-      "source": "小红书 · 张子拿不稳手机",
-      "tags": [
-        "低脂",
-        "汤羹",
-        "简单快手",
-        "减脂餐"
-      ],
-      "time": "约 30 分钟",
-      "servings": "按餐分装",
-      "ingredients": [
-        {
-          "name": "白萝卜",
-          "amount": "1 根"
-        },
-        {
-          "name": "牛肉丸",
-          "amount": "10 粒"
-        },
-        {
-          "name": "肥牛卷 / 牛肉",
-          "amount": "自定"
-        },
-        {
-          "name": "香菇",
-          "amount": "6 个"
-        },
-        {
-          "name": "大蒜粒",
-          "amount": "3 瓣"
-        },
-        {
-          "name": "姜片",
-          "amount": "1 片"
-        },
-        {
-          "name": "芹菜",
-          "amount": "2 根"
-        },
-        {
-          "name": "香菜",
-          "amount": "2 根"
-        }
-      ],
-      "seasonings": [
-        {
-          "name": "橄榄油",
-          "amount": "浸透锅底"
-        },
-        {
-          "name": "盐",
-          "amount": "3 勺（调料勺）"
-        },
-        {
-          "name": "鸡精",
-          "amount": "2 勺（调料勺）"
-        },
-        {
-          "name": "松茸鲜",
-          "amount": "2 勺（调料勺）"
-        }
-      ],
-      "steps": [
-        "大蒜粒剁成蒜末，姜片切小，白萝卜、香菇切小块备用。",
-        "橄榄油烧热，蒜末和姜下锅小火翻炒至蒜末金黄；加入白萝卜块不停翻炒至表面带点棕黄色；加水没过白萝卜块并高出 1–2 cm，放入 3 勺盐、2 勺鸡精，盖锅盖焖煮 10 分钟。",
-        "加入一碗冷水、香菇块和 2 勺松茸鲜，继续焖煮 5 分钟；可以挖一勺汤试味道，觉得有点咸是对的。",
-        "加入牛肉丸，加冷水没过锅中食材，盖锅盖继续焖煮 10 分钟（不要煮太久，牛肉丸会变老）；快出锅时加入牛肉烫至变色即可。",
-        "盛出本餐要吃的份量，撒上芹菜碎和香菜碎（不吃可不加，但会少一点鲜味）。"
-      ],
-      "tips": [
-        "调料勺都是调料盒配的小勺子；怕咸可以先少放一点盐，后面再微调。",
-        "原作者特别讨厌蒜味，但这种炒法煮完完全吃不到蒜味和姜味，可以放心。",
-        "整道菜里唯一可以多煮一会儿的就是第 2 步焖白萝卜的时候。"
-      ]
+     "name": "米饭（熟）",
+     "label": "米饭（熟） 200g",
+     "kcal": 260.0,
+     "protein": 5.4,
+     "fat": 0.6,
+     "carbs": 57.4
     },
     {
-      "id": "air-fryer-chicken-breast",
-      "title": "空气炸锅嫩鸡胸（一周备餐）",
-      "subtitle": "不用小苏打、不用锡纸烘焙纸，片薄 + 底盆加水防干，多汁不柴",
-      "tags": [
-        "高蛋白",
-        "低脂",
-        "空气炸锅",
-        "备餐",
-        "减脂餐"
-      ],
-      "time": "约 15 分钟（单锅）",
-      "servings": "每 500g 生肉约 2–3 餐",
-      "ingredients": [
-        {
-          "name": "鸡胸肉（片成 1.5–2cm 薄片）",
-          "amount": "500g（备一周可按比例 ×3–4）"
-        },
-        {
-          "name": "清水（嫩肉打水或淡盐水泡用）",
-          "amount": "2–3 勺 / 泡盐水 500ml"
-        },
-        {
-          "name": "玉米淀粉（可选，与淡盐水二选一）",
-          "amount": "1 勺"
-        },
-        {
-          "name": "食用油",
-          "amount": "1 茶匙（约 5g）"
-        }
-      ],
-      "seasonings": [
-        {
-          "name": "【黑椒蒜香】生抽",
-          "amount": "1.5 勺"
-        },
-        {
-          "name": "【黑椒蒜香】蚝油 + 料酒",
-          "amount": "各 1 勺"
-        },
-        {
-          "name": "【黑椒蒜香】蒜末/蒜粉 + 黑胡椒碎",
-          "amount": "适量"
-        },
-        {
-          "name": "【干香奥尔良】Smoked Paprika + 蒜粉",
-          "amount": "各 1 茶匙"
-        },
-        {
-          "name": "【干香奥尔良】孜然粉 + 盐 + 辣椒粉",
-          "amount": "各半茶匙 / 少许"
-        }
-      ],
-      "steps": [
-        "整块鸡胸肉横片成 1.5–2 cm 厚的均匀薄片（受热均匀、不会外老里生）。",
-        "嫩肉二选一（不用小苏打）：① 500ml 清水 + 1 勺盐搅化，鸡胸泡 20–30 分钟后捞出擦干；② 加 2–3 勺清水/料酒抓到吸干水分，再加 1 勺玉米淀粉抓匀锁水。",
-        "加入选好口味的调料和 1 茶匙食用油抓匀，腌制 20 分钟（也可前一天晚上放冷藏腌）。",
-        "空气炸锅 180℃ 预热 3 分钟；往烤架最底下的接油盆倒 2–3 勺清水防干防冒烟，烤架表面稍微抹/喷一点点油防粘。",
-        "直接把鸡胸平铺在烤架上（单层留缝别重叠），180℃ 烤 6 分钟；拉出来翻面（表面干可刷剩余腌料或喷水），再 180℃ 烤 4–5 分钟。",
-        "拿筷子戳最厚处，能轻松戳透、流出清澈肉汁即可出锅；静置 3 分钟让肉汁回流再切。"
-      ],
-      "tips": [
-        "前 3 天整片放冷藏（0–4℃ 密封盒），吃前再切更锁水；后 4 天按顿分装密封袋压平冷冻，前一天晚上移到冷藏慢解冻。",
-        "微波炉复热时在肉上洒 1 勺水、盖盖留缝（或盖湿厨房纸），中高火叮 60–90 秒，别叮过头就不柴。",
-        "想换平底锅煎也同理：中火每面煎 1.5–2 分钟上色后，加 2 勺热水盖盖小火焖 2–3 分钟，关火再焖 2 分钟。"
-      ]
+     "name": "鸡胸肉（熟）",
+     "label": "鸡胸肉（熟） 150g",
+     "kcal": 247.5,
+     "protein": 46.5,
+     "fat": 5.4,
+     "carbs": 0.0
+    },
+    {
+     "name": "西兰花",
+     "label": "西兰花 150g",
+     "kcal": 51.0,
+     "protein": 4.2,
+     "fat": 0.6,
+     "carbs": 10.5
+    },
+    {
+     "name": "牛肉（熟，带点肥）",
+     "label": "牛肉（熟，带点肥） 150g",
+     "kcal": 330.0,
+     "protein": 40.5,
+     "fat": 18.0,
+     "carbs": 0.0
+    },
+    {
+     "name": "腰果 / 混合坚果",
+     "label": "腰果 / 混合坚果 20g",
+     "kcal": 116.0,
+     "protein": 3.6,
+     "fat": 9.6,
+     "carbs": 4.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 250g",
+     "kcal": 80.0,
+     "protein": 1.8,
+     "fat": 0.8,
+     "carbs": 17.5
     }
-  ],
-  "workouts": [
+   ],
+   "ex": []
+  },
+  "2026-11-14": {
+   "foods": [
     {
-      "id": "waist-core",
-      "title": "练腰与核心稳定",
-      "subtitle": "覆盖下背竖脊肌 + 深层核心 + 侧腰抗旋转，安全不伤腰椎",
-      "tags": [
-        "下背",
-        "核心稳定",
-        "侧腰",
-        "护腰"
-      ],
-      "duration": "每次任选 4–5 个 · 约 25–30 分钟",
-      "notes": [
-        "实话提醒：练腰不能局部减腰围脂肪，瘦腰还是靠热量缺口；这些动作的作用是强化下背和核心、让腰更稳更挺拔。",
-        "全程慢放、收紧腹部，宁可轻重量做标准，绝对不要借力猛甩或过度反弓腰椎。",
-        "练前先做 2–3 分钟猫牛式或快走热身；如果有急性腰痛或腰突，先只做死虫子和鸟狗式。"
-      ],
-      "exercises": [
-        {
-          "id": "back-extension",
-          "name": "罗马椅山羊挺身",
-          "en": "Back Extension / Hyperextension",
-          "focus": "下背 · 竖脊肌 · 臀部",
-          "equipment": "罗马椅（45°）",
-          "sets": "3 组 × 12–15 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调节靠垫高度到大腿根（髋部折痕）略下方，确保能自然弯腰、不会顶到肚子。",
-            "双手抱胸或轻贴耳侧，保持背部平直，慢速下放至身体约 90°。",
-            "臀部和下背一起发力起身，到身体成一条直线就停，顶峰停顿 1 秒。"
-          ],
-          "avoid": "起身时不要过度往后仰成“反弓”，也不要甩着上；新手先徒手，熟练后再抱小杠铃片。",
-          "image": "workouts/back-extension.jpg",
-          "frames": [
-            "workouts/back-extension.jpg",
-            "workouts/back-extension-2.jpg"
-          ]
-        },
-        {
-          "id": "dead-bug",
-          "name": "死虫子",
-          "en": "Dead Bug",
-          "focus": "深层核心 · 护腰抗伸展",
-          "equipment": "瑜伽垫",
-          "sets": "3 组 × 每侧 8–10 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "平躺屈膝 90°、双臂竖直举起，先呼气把下背部轻轻贴紧地面（消灭腰和垫子之间的空隙）。",
-            "缓慢同时伸直对侧的手和脚，接近地面但不落地。",
-            "吐气收腹把对侧手脚收回起始位置，再换另一侧。"
-          ],
-          "avoid": "如果下背部离开垫子拱起来了，说明腿放太低，缩小动作幅度就好。",
-          "image": "workouts/dead-bug.jpg",
-          "frames": [
-            "workouts/dead-bug.jpg",
-            "workouts/dead-bug-2.jpg"
-          ]
-        },
-        {
-          "id": "bird-dog",
-          "name": "鸟狗式",
-          "en": "Bird-Dog",
-          "focus": "下背深层稳定 · 臀肌",
-          "equipment": "瑜伽垫",
-          "sets": "3 组 × 每侧 8–10 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "双手在肩膀正下方、双膝在髋部正下方，脊柱保持中立平直。",
-            "缓慢同时向前伸出一只手、向后蹬直对侧腿，到身体成一条直线。",
-            "顶峰停顿 2 秒，感受核心收紧稳住骨盆不晃动，再慢慢收回换边。"
-          ],
-          "avoid": "腿不用蹬太高，别塌腰、别歪胯，想象背上放着一杯水不能洒。",
-          "image": "workouts/bird-dog.jpg",
-          "frames": [
-            "workouts/bird-dog.jpg",
-            "workouts/bird-dog-2.jpg"
-          ]
-        },
-        {
-          "id": "pallof-press",
-          "name": "绳索抗旋转推举",
-          "en": "Cable Pallof Press",
-          "focus": "侧腰（腹内外斜肌）· 核心抗旋转",
-          "equipment": "龙门架 / 绳索",
-          "sets": "3 组 × 每侧 10–12 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "滑轮调到胸口高度，装 D 型把手，侧身站立离器械一步左右，让绳索有横向拉力。",
-            "双手紧握把手放在胸前，微屈膝收紧臀腹，呼气缓慢将双手笔直推出去。",
-            "手臂伸直停顿 2 秒抵抗绳索把你拉向一侧的力，再慢速收回胸前；做完换边。"
-          ],
-          "avoid": "重量不要选太重，推出去时身体不能歪斜或跟着绳索拧转。",
-          "image": "workouts/pallof-press.jpg",
-          "frames": [
-            "workouts/pallof-press.jpg",
-            "workouts/pallof-press-2.jpg"
-          ]
-        },
-        {
-          "id": "farmer-carry",
-          "name": "农夫行走（单手/双手）",
-          "en": "Suitcase / Farmer's Carry",
-          "focus": "全腰腹核心 · 侧腰 · 握力",
-          "equipment": "哑铃 / 壶铃",
-          "sets": "3 组 × 每侧 30–40 秒",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "单手拎一只较重的哑铃（Suitcase Carry）练侧腰更明显；双手拎同样重哑铃则整体稳核心。",
-            "挺胸沉肩、收紧腹部，保持两侧肩膀水平，迈小步匀速走。",
-            "每组走 25–30 米或计时 30–40 秒，换手再来一次。"
-          ],
-          "avoid": "千万别向拎重物那侧塌肩歪腰，也别耸肩缩脖子。",
-          "image": "workouts/farmer-carry.jpg"
-        },
-        {
-          "id": "side-plank",
-          "name": "侧平板支撑",
-          "en": "Side Plank",
-          "image": "workouts/side-plank.jpg",
-          "focus": "侧腰（腰方肌 · 腹斜肌）",
-          "equipment": "瑜伽垫",
-          "sets": "3 组 × 每侧 30–45 秒",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "侧卧，下方手肘撑在肩膀正下方，双脚叠放或前后错开（错开更稳）。",
-            "核心和臀部发力把髋部抬离地面，让头、肩、髋、踝成一条直线。",
-            "保持均匀呼吸，感受贴近地面那一侧的腰腹绷紧，到时间换边。"
-          ],
-          "avoid": "髋部不要往下掉，也不要含胸驼背或憋气；撑不住可以先屈膝降难度。"
-        },
-        {
-          "id": "glute-bridge",
-          "name": "臀桥",
-          "en": "Glute Bridge",
-          "image": "workouts/glute-bridge.jpg",
-          "focus": "臀大肌 · 下背减压",
-          "equipment": "瑜伽垫 / 杠铃片",
-          "sets": "3 组 × 15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "仰卧屈膝，双脚与髋同宽、脚跟靠近臀部，双手平放身体两侧。",
-            "呼气用脚跟蹬地、夹紧臀部把髋部顶起，直到肩、髋、膝成一条斜直线。",
-            "顶峰用力夹臀停顿 1–2 秒，再慢速下放，进阶可在髋部放一块杠铃片。"
-          ],
-          "avoid": "不要靠顶腰、挺肚子发力，如果下背发酸说明顶太高或没收腹。"
-        },
-        {
-          "id": "cable-woodchopper",
-          "name": "高位绳索伐木",
-          "en": "Cable Woodchopper",
-          "image": "workouts/cable-woodchopper.jpg",
-          "focus": "侧腰旋转 · 核心控制",
-          "equipment": "龙门架 / 绳索",
-          "sets": "3 组 × 每侧 10–12 次",
-          "rest": "45 秒",
-          "difficulty": "进阶",
-          "cues": [
-            "滑轮调到高于头部的位置，侧身站立、双脚略宽于肩，双手共握一个 D 型把手。",
-            "核心收紧，手臂保持微伸，靠躯干转动把把手斜向下拉向对侧膝盖外侧。",
-            "下放回程要慢，抵抗配重拉回去的惯性，做完一侧换边。"
-          ],
-          "avoid": "不要只用手臂硬拽，也不要甩腰借力，重量选能全程稳住控制的轻中重量。"
-        }
-      ],
-      "group": "腰部"
+     "name": "Just Right 麦片",
+     "label": "Just Right 麦片 40g",
+     "kcal": 145.2,
+     "protein": 3.2,
+     "fat": 1.0,
+     "carbs": 29.6
     },
     {
-      "id": "back",
-      "group": "背部",
-      "title": "背部塑形与挺拔",
-      "subtitle": "改善久坐圆肩驼背，练厚上背与背阔肌，动作稳、好上手",
-      "tags": [
-        "背阔肌",
-        "上背",
-        "改善体态"
-      ],
-      "duration": "每次任选 4–5 个 · 约 25–35 分钟",
-      "notes": [
-        "练背的核心是“先沉肩、再用肘部往后/往下带”，不要只用手臂硬拉。",
-        "每组顶峰夹紧肩胛骨停顿 1 秒，放回时控制速度、别让配重哐当砸下去。"
-      ],
-      "exercises": [
-        {
-          "id": "lat-pulldown",
-          "name": "宽握高位下拉",
-          "en": "Wide-Grip Lat Pulldown",
-          "image": "workouts/lat-pulldown.jpg",
-          "focus": "背阔肌 · 上背宽度",
-          "equipment": "高位下拉机",
-          "sets": "4 组 × 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调整腿部挡板压紧大腿，双手略宽于肩正握横杆。",
-            "微微后倾（约 10–15°），先沉肩，再用双肘向下把横杆拉到锁骨附近。",
-            "顶峰停顿 1 秒感受背部夹紧，再慢速控制还原至双臂伸直。"
-          ],
-          "avoid": "不要借惯性大幅度后仰甩身体，也不要耸肩用斜方肌代偿。"
-        },
-        {
-          "id": "seated-cable-row",
-          "name": "坐姿绳索划船",
-          "en": "Seated Cable Row",
-          "image": "workouts/seated-cable-row.jpg",
-          "focus": "中背 · 菱形肌 · 背阔肌",
-          "equipment": "坐姿划船机",
-          "sets": "4 组 × 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "双脚踩稳踏板、膝盖微屈，腰背挺直坐稳，双手握紧 V 型把手。",
-            "保持躯干稳定，双肘贴近身体向后拉，把把手拉向肚脐/下腹位置。",
-            "肩胛骨向中间收紧停顿 1 秒，再缓慢前送还原。"
-          ],
-          "avoid": "全程不要弓腰驼背，也不要前后大幅度晃动借力。"
-        },
-        {
-          "id": "one-arm-db-row",
-          "name": "单臂哑铃划船",
-          "en": "One-Arm Dumbbell Row",
-          "image": "workouts/one-arm-db-row.jpg",
-          "focus": "背阔肌单侧 · 修正左右不平衡",
-          "equipment": "哑铃 + 平凳",
-          "sets": "3 组 × 每侧 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "一手一膝支撑在平凳上，背部保持水平不塌腰，另一手自然下垂抓哑铃。",
-            "想像用肘部向斜后方（髋部方向）提拉哑铃，而不是垂直往上甩。",
-            "拉到哑铃接近腰侧停顿 1 秒，慢速下放拉长背阔肌。"
-          ],
-          "avoid": "拉起时躯干不要跟着大幅度扭转翻身。"
-        },
-        {
-          "id": "face-pull",
-          "name": "绳索面拉",
-          "en": "Face Pull",
-          "image": "workouts/face-pull.jpg",
-          "focus": "三角肌后束 · 上背护肩",
-          "equipment": "龙门架 + 双头绳",
-          "sets": "3 组 × 12–15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "滑轮调到脸部或略高位置，双手抓住双头绳两端，后退一步拉紧绳索。",
-            "肘部抬高向后拉向眉心/耳朵两侧，同时双手顺势往外分开做外旋。",
-            "顶峰停顿 1 秒感受后肩和上背收紧，缓慢放回。"
-          ],
-          "avoid": "重量宁轻勿重，不要靠身体后仰借力硬拽。"
-        },
-        {
-          "id": "straight-arm-pulldown",
-          "name": "绳索直臂下压",
-          "en": "Straight-Arm Pulldown",
-          "image": "workouts/straight-arm-pulldown.jpg",
-          "focus": "背阔肌孤立 · 找背部发力感",
-          "equipment": "龙门架高位滑轮",
-          "sets": "3 组 × 12–15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "滑轮调至最高，双手与肩同宽抓直杆或双头绳，后退一步微微俯身。",
-            "手肘微屈锁死角度，沉肩，用背阔肌发力把横杆弧线压向大腿前侧。",
-            "底部停顿 1 秒挤压背阔肌，再慢速控制抬回至手臂与地面略高于水平。"
-          ],
-          "avoid": "不要靠屈伸手肘变成三头下压，也不要耸肩。"
-        },
-        {
-          "id": "assisted-pullup",
-          "name": "助力引体向上",
-          "en": "Assisted Pull-Up",
-          "image": "workouts/assisted-pullup.jpg",
-          "focus": "背阔肌 · 上背整体 · 二头肌",
-          "equipment": "引体助力机 / 弹力带",
-          "sets": "3 组 × 8–10 次",
-          "rest": "75 秒",
-          "difficulty": "入门",
-          "cues": [
-            "选一个能稳稳拉起 8–10 次的助力配重（配重越大越轻松），宽握把手。",
-            "先沉肩把胸挺向横杆，双肘向下拉起至下巴过杆。",
-            "下放要慢（2–3 秒），拉长背阔肌后再拉下一次。"
-          ],
-          "avoid": "不要借惯性蹬腿弹起，也不要下巴前伸耸肩凑数。"
-        }
-      ]
+     "name": "腰果 / 混合坚果",
+     "label": "腰果 / 混合坚果 10g",
+     "kcal": 58.0,
+     "protein": 1.8,
+     "fat": 4.8,
+     "carbs": 2.0
     },
     {
-      "id": "legs",
-      "group": "练腿",
-      "title": "下肢力量与燃脂",
-      "subtitle": "大肌群消耗高、保护膝盖和腰椎，器械 + 哑铃稳步提升",
-      "tags": [
-        "股四头肌",
-        "臀腿",
-        "高消耗"
-      ],
-      "duration": "每次任选 4–5 个 · 约 25–35 分钟",
-      "notes": [
-        "练腿消耗热量很高，练前 5 分钟快走/空手蹲热身，膝盖顺着脚尖方向走、不要内扣。",
-        "动作幅度以“腰背不弓、膝盖不痛”为准，循序渐进加重量。"
-      ],
-      "exercises": [
-        {
-          "id": "leg-press",
-          "name": "倒蹬机",
-          "en": "Leg Press",
-          "image": "workouts/leg-press.jpg",
-          "focus": "股四头肌 · 臀大肌",
-          "equipment": "倒蹬机",
-          "sets": "4 组 × 10–12 次",
-          "rest": "90 秒",
-          "difficulty": "入门",
-          "cues": [
-            "整个背部和臀部紧贴靠垫，双脚与肩同宽踩在踏板中上部。",
-            "打开安全锁，吸气慢速屈膝下放至大腿接近胸口（确保屁股不离垫）。",
-            "呼气用全脚掌（偏脚跟）蹬起，膝盖留一点微屈不要完全锁死。"
-          ],
-          "avoid": "绝对不要把膝盖完全伸直“锁死”，下放时下背部和屁股不能卷起离开靠垫。"
-        },
-        {
-          "id": "goblet-squat",
-          "name": "高脚杯深蹲",
-          "en": "Goblet Squat",
-          "image": "workouts/goblet-squat.jpg",
-          "focus": "大腿前侧 · 臀部 · 核心",
-          "equipment": "哑铃 / 壶铃",
-          "sets": "3 组 × 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "双手捧一只哑铃贴在胸前，双脚略宽于肩、脚尖微向外展约 15–30°。",
-            "挺胸收腹，屈髋屈膝往下蹲到大腿接近平行地面，双肘顺势落在大腿内侧。",
-            "脚掌踩稳发力站起，顶峰夹紧臀部。"
-          ],
-          "avoid": "不要脚跟离地，也不要膝盖往里扣（内扣）。"
-        },
-        {
-          "id": "romanian-deadlift",
-          "name": "罗马尼亚硬拉",
-          "en": "Romanian Deadlift",
-          "image": "workouts/romanian-deadlift.jpg",
-          "focus": "大腿后侧（腘绳肌）· 臀部 · 下背",
-          "equipment": "杠铃 / 哑铃",
-          "sets": "3 组 × 10–12 次",
-          "rest": "75 秒",
-          "difficulty": "进阶",
-          "cues": [
-            "双脚与髋同宽，膝盖微屈锁住角度，杠铃或哑铃紧贴大腿前侧。",
-            "想象屁股往后推去碰墙，保持背部笔直，沿小腿缓慢下放至大腿后侧有明显拉伸感。",
-            "臀部和腿后侧发力把髋部往前顶回直立。"
-          ],
-          "avoid": "不是弯腰够地！全程不能弓背，杠铃不要离开腿往前飘。"
-        },
-        {
-          "id": "seated-leg-curl",
-          "name": "坐姿腿弯举",
-          "en": "Seated Leg Curl",
-          "image": "workouts/seated-leg-curl.jpg",
-          "focus": "大腿后侧（腘绳肌）",
-          "equipment": "坐姿腿弯举机",
-          "sets": "3 组 × 12–15 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调好靠背让膝关节对准器械转轴，滚垫压在脚踝上方、压腿垫卡紧大腿。",
-            "呼气发力把小腿向后下方弯举到底，停顿 1 秒感受大腿后侧收紧。",
-            "吸气慢速还原，不要让配重直接砸回去。"
-          ],
-          "avoid": "不要借臀部抬起或甩腿借力。"
-        },
-        {
-          "id": "split-squat",
-          "name": "哑铃分腿蹲",
-          "en": "Dumbbell Split Squat",
-          "image": "workouts/split-squat.jpg",
-          "focus": "臀大肌 · 股四头肌 · 单腿稳定",
-          "equipment": "哑铃（可进阶后脚垫凳）",
-          "sets": "3 组 × 每侧 10 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "前后大跨步站稳，双手各拎一只哑铃自然垂于体侧，上身略微前倾。",
-            "垂直向下蹲至后膝接近地面（不砸地），前脚全脚掌踩稳发力蹬起。",
-            "做完一侧全部次数再换腿。"
-          ],
-          "avoid": "前膝不要往内扣，步伐不要太窄以免重心不稳。"
-        },
-        {
-          "id": "leg-extension",
-          "name": "坐姿腿屈伸",
-          "en": "Leg Extension",
-          "image": "workouts/leg-extension.jpg",
-          "focus": "股四头肌孤立（大腿前侧）",
-          "equipment": "腿屈伸机",
-          "sets": "3 组 × 12–15 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调靠背让膝盖窝贴住座垫前缘、膝关节对齐转轴，滚垫压在脚背上方。",
-            "呼气平稳把小腿向前抬起至接近伸直，顶峰停顿 1 秒感受大腿前侧收紧。",
-            "吸气慢速下放，不让配重直接相撞。"
-          ],
-          "avoid": "不要用爆发力猛踢腿，也不要选过重导致膝盖不舒服。"
-        }
-      ]
+     "name": "全脂奶",
+     "label": "全脂奶 300ml",
+     "kcal": 195.0,
+     "protein": 10.2,
+     "fat": 10.2,
+     "carbs": 14.4
     },
     {
-      "id": "chest",
-      "group": "胸部",
-      "title": "胸部推举与夹胸",
-      "subtitle": "以固定器械和哑铃为主，推胸更安全、不压肩",
-      "tags": [
-        "胸大肌",
-        "上胸",
-        "安全推举"
-      ],
-      "duration": "每次任选 4–5 个 · 约 25–35 分钟",
-      "notes": [
-        "推胸前先“沉肩 + 肩胛骨微微后收夹紧靠垫”，把胸挺起来，这样发力全在胸上、不会肩膀前侧疼。"
-      ],
-      "exercises": [
-        {
-          "id": "chest-press",
-          "name": "器械坐姿推胸",
-          "en": "Machine Chest Press",
-          "image": "workouts/chest-press.jpg",
-          "focus": "胸大肌中束 · 三头肌",
-          "equipment": "坐姿推胸机",
-          "sets": "4 组 × 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调节座椅高度，让把手大概对齐胸口中下部（乳头连线附近）。",
-            "挺胸沉肩贴紧靠背，呼气平稳向前推出至手臂接近伸直（肘部留一点微屈）。",
-            "吸气慢速控制还原，感受胸部拉伸。"
-          ],
-          "avoid": "推出去时不要把肩膀往前顶（圆肩），不要耸肩。"
-        },
-        {
-          "id": "incline-db-press",
-          "name": "上斜哑铃卧推",
-          "en": "Incline Dumbbell Press",
-          "image": "workouts/incline-db-press.jpg",
-          "focus": "上胸 · 前束",
-          "equipment": "哑铃 + 上斜凳（30°）",
-          "sets": "3 组 × 10–12 次",
-          "rest": "75 秒",
-          "difficulty": "入门",
-          "cues": [
-            "靠背调到约 30°（别太陡，不然变成练肩），双脚踩实地面、肩胛骨夹紧贴凳。",
-            "大臂与身体夹角约 45°，呼气向上推起至哑铃靠近但不相撞。",
-            "吸气慢速下放至上胸两侧。"
-          ],
-          "avoid": "大臂不要打开成 90° T 字形，容易挤压肩关节。"
-        },
-        {
-          "id": "pec-deck",
-          "name": "蝴蝶机夹胸",
-          "en": "Pec Deck / Butterfly",
-          "image": "workouts/pec-deck.jpg",
-          "frames": [
-            "workouts/pec-deck.jpg",
-            "workouts/pec-deck-2.jpg"
-          ],
-          "focus": "胸肌中缝 · 孤立泵感",
-          "equipment": "蝴蝶机",
-          "sets": "3 组 × 12–15 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "调好座椅使把手与胸口同高，手肘微屈固定角度，想象用双臂抱一棵大树。",
-            "呼气发力把双臂向中间夹拢，顶峰用力夹胸停顿 1 秒。",
-            "慢速打开到胸部有充分拉伸感即可，不要向后甩过头。"
-          ],
-          "avoid": "肘部角度不要来回弯曲变成“推”，也不要耸肩。"
-        },
-        {
-          "id": "pushups",
-          "name": "标准俯卧撑",
-          "en": "Push-Ups",
-          "image": "workouts/pushups.jpg",
-          "frames": [
-            "workouts/pushups.jpg",
-            "workouts/pushups-2.jpg"
-          ],
-          "focus": "胸肌 · 核心 · 三头肌",
-          "equipment": "自重 / 瑜伽垫",
-          "sets": "3 组 × 力竭前 2 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "双手略宽于肩撑地，收紧臀腹让头到脚跟成一条直线。",
-            "手肘斜向后约 45° 弯曲，慢速下放至胸口接近地面，再推起。",
-            "做不了标准款可以把双手撑在史密斯杆或平凳上做上斜俯卧撑。"
-          ],
-          "avoid": "不要塌腰掉屁股，也不要屁股撅太高。"
-        },
-        {
-          "id": "cable-crossover",
-          "name": "高位绳索夹胸",
-          "en": "Cable Crossover",
-          "image": "workouts/cable-crossover.jpg",
-          "frames": [
-            "workouts/cable-crossover.jpg",
-            "workouts/cable-crossover-2.jpg"
-          ],
-          "focus": "胸肌下沿 · 中缝雕刻",
-          "equipment": "龙门架双侧高位",
-          "sets": "3 组 × 12–15 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "两侧滑轮调高，抓 D 型把手向前迈一步、前后脚站稳，上身微前倾。",
-            "手肘微屈固定，双臂沿弧线向斜下方（小腹前）夹拢，顶峰夹紧胸肌停顿 1 秒。",
-            "慢速展开至手肘与肩齐平，感受胸部拉伸。"
-          ],
-          "avoid": "不要借身体往前压的惯性，手臂不要往后甩过头伤肩。"
-        },
-        {
-          "id": "db-bench-press",
-          "name": "平凳哑铃卧推",
-          "en": "Dumbbell Bench Press",
-          "image": "workouts/db-bench-press.jpg",
-          "frames": [
-            "workouts/db-bench-press.jpg",
-            "workouts/db-bench-press-2.jpg"
-          ],
-          "focus": "胸大肌整体 · 核心稳定",
-          "equipment": "哑铃 + 平凳",
-          "sets": "4 组 × 8–12 次",
-          "rest": "75 秒",
-          "difficulty": "入门",
-          "cues": [
-            "平躺凳上双脚踩实，肩胛骨微收沉肩贴凳，腰部留自然微拱。",
-            "大臂与躯干呈约 45° 角，吸气下放哑铃至胸口两侧，呼气垂直推起。",
-            "顶峰不要用力把两只哑铃撞在一起，保持胸肌持续发力。"
-          ],
-          "avoid": "不要耸肩、不要手腕过度后折，新手别贪重。"
-        }
-      ]
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
     },
     {
-      "id": "shoulders-arms",
-      "group": "肩臂",
-      "title": "肩部线条与手臂",
-      "subtitle": "把肩拉宽、视觉显腰细，顺带强化二头三头",
-      "tags": [
-        "肩中束",
-        "显腰细",
-        "二头三头"
-      ],
-      "duration": "每次任选 4–5 个 · 约 25–35 分钟",
-      "notes": [
-        "练肩最怕重量太大导致耸肩借力；侧平举用 4–8 kg 小哑铃做标准比甩大重量有效得多。"
-      ],
-      "exercises": [
-        {
-          "id": "db-shoulder-press",
-          "name": "坐姿哑铃推举",
-          "en": "Dumbbell Shoulder Press",
-          "image": "workouts/db-shoulder-press.jpg",
-          "frames": [
-            "workouts/db-shoulder-press.jpg",
-            "workouts/db-shoulder-press-2.jpg"
-          ],
-          "focus": "三角肌前束 · 中束",
-          "equipment": "哑铃 + 靠背凳",
-          "sets": "3 组 × 10–12 次",
-          "rest": "60 秒",
-          "difficulty": "入门",
-          "cues": [
-            "座椅调到接近垂直（约 75–80°），背部贴紧靠垫，哑铃举在耳朵两侧。",
-            "肘部微微向前收约 20–30°（不在身体纯两侧），呼气垂直向上推起。",
-            "缓慢下放回到耳侧。"
-          ],
-          "avoid": "推起时不要猛挺腰离开靠背。"
-        },
-        {
-          "id": "lateral-raise",
-          "name": "哑铃侧平举",
-          "en": "Side Lateral Raise",
-          "image": "workouts/lateral-raise.jpg",
-          "frames": [
-            "workouts/lateral-raise.jpg",
-            "workouts/lateral-raise-2.jpg"
-          ],
-          "focus": "三角肌中束（拉宽肩线）",
-          "equipment": "轻哑铃",
-          "sets": "4 组 × 12–15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "选轻重量哑铃，身体微微前倾，手肘微屈固定。",
-            "想象用肘部往两侧远处抬起，抬到与肩同高停顿 1 秒，再慢速下放。"
-          ],
-          "avoid": "不要耸肩，不要甩身体借惯性把哑铃荡起来。"
-        },
-        {
-          "id": "tricep-pushdown",
-          "name": "绳索下压",
-          "en": "Triceps Pushdown",
-          "image": "workouts/tricep-pushdown.jpg",
-          "frames": [
-            "workouts/tricep-pushdown.jpg",
-            "workouts/tricep-pushdown-2.jpg"
-          ],
-          "focus": "肱三头肌（手臂后侧）",
-          "equipment": "龙门架高位滑轮",
-          "sets": "3 组 × 12–15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "大臂紧贴身体两侧锁住不动，只动小臂。",
-            "呼气向下压直手臂，到底停顿 1 秒感受手臂后侧发力，慢速放回至小臂略高于水平。"
-          ],
-          "avoid": "大臂不要跟着前后晃动，也不要靠上半身往下压。"
-        },
-        {
-          "id": "db-bicep-curl",
-          "name": "哑铃弯举",
-          "en": "Dumbbell Bicep Curl",
-          "image": "workouts/db-bicep-curl.jpg",
-          "frames": [
-            "workouts/db-bicep-curl.jpg",
-            "workouts/db-bicep-curl-2.jpg"
-          ],
-          "focus": "肱二头肌（手臂前侧）",
-          "equipment": "哑铃",
-          "sets": "3 组 × 10–12 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "挺胸站稳，双肘贴近腰侧固定不动，掌心朝前握哑铃。",
-            "呼气弯举至哑铃接近肩部，顶峰夹紧二头 1 秒，再慢速控制下放。"
-          ],
-          "avoid": "不要借晃腰甩起来，下放时别直接自由落体。"
-        },
-        {
-          "id": "hammer-curl",
-          "name": "哑铃锤式弯举",
-          "en": "Hammer Curl",
-          "image": "workouts/hammer-curl.jpg",
-          "frames": [
-            "workouts/hammer-curl.jpg",
-            "workouts/hammer-curl-2.jpg"
-          ],
-          "focus": "肱肌 · 二头外侧 · 前臂",
-          "equipment": "哑铃",
-          "sets": "3 组 × 10–12 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "双手对握哑铃（掌心相对，像拿锤子一样），大臂贴紧身体两侧不动。",
-            "呼气将哑铃向上弯举至肩前，顶峰停顿 1 秒再慢速控制下放。"
-          ],
-          "avoid": "不要晃腰借力，手腕保持中立别乱翻。"
-        },
-        {
-          "id": "overhead-tricep-ext",
-          "name": "过头绳索臂屈伸",
-          "en": "Overhead Cable Tricep Extension",
-          "image": "workouts/overhead-tricep-ext.jpg",
-          "frames": [
-            "workouts/overhead-tricep-ext.jpg",
-            "workouts/overhead-tricep-ext-2.jpg"
-          ],
-          "focus": "肱三头肌长头（手臂围度核心）",
-          "equipment": "龙门架 + 双头绳",
-          "sets": "3 组 × 12–15 次",
-          "rest": "45 秒",
-          "difficulty": "入门",
-          "cues": [
-            "背对龙门架，抓双头绳举过头顶、前后脚站稳微前倾，大臂尽量固定在耳侧。",
-            "呼气向前上方伸直小臂，顶峰把绳头微微向两侧分开挤压三头。",
-            "吸气慢速屈肘放回脑后，充分拉伸三头肌长头。"
-          ],
-          "avoid": "大臂不要外展太开或上下乱晃，核心收紧别塌腰。"
-        }
-      ]
+     "name": "Lean Cuisine 鸡肉意面",
+     "label": "Lean Cuisine 鸡肉意面 1份",
+     "kcal": 340.0,
+     "protein": 20.0,
+     "fat": 8.0,
+     "carbs": 45.0
+    },
+    {
+     "name": "牛肉（熟，带点肥）",
+     "label": "牛肉（熟，带点肥） 150g",
+     "kcal": 330.0,
+     "protein": 40.5,
+     "fat": 18.0,
+     "carbs": 0.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 250g",
+     "kcal": 80.0,
+     "protein": 1.8,
+     "fat": 0.8,
+     "carbs": 17.5
+    },
+    {
+     "name": "牛肉（熟，带点肥）",
+     "label": "牛肉（熟，带点肥） 150g",
+     "kcal": 330.0,
+     "protein": 40.5,
+     "fat": 18.0,
+     "carbs": 0.0
     }
-  ]
+   ],
+   "ex": [
+    {
+     "type": "快走",
+     "min": 53,
+     "kcal": 230
+    }
+   ]
+  },
+  "2026-11-15": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 300ml",
+     "kcal": 195.0,
+     "protein": 10.2,
+     "fat": 10.2,
+     "carbs": 14.4
+    },
+    {
+     "name": "Market Lane 果干坚果",
+     "label": "Market Lane 果干坚果 30g",
+     "kcal": 149.7,
+     "protein": 2.5,
+     "fat": 7.5,
+     "carbs": 17.4
+    },
+    {
+     "name": "牛肉（熟，带点肥）",
+     "label": "牛肉（熟，带点肥） 200g",
+     "kcal": 440.0,
+     "protein": 54.0,
+     "fat": 24.0,
+     "carbs": 0.0
+    },
+    {
+     "name": "Healthy 千层面（估，待看营养表）",
+     "label": "Healthy 包装千层面一盒（估）",
+     "kcal": 400,
+     "protein": 18,
+     "fat": 12.0,
+     "carbs": 54.0
+    },
+    {
+     "name": "GYG 牛腩 burrito（去芝士、糙米）",
+     "label": "GYG 牛腩 burrito（去芝士、糙米） 1份",
+     "kcal": 690.0,
+     "protein": 40.0,
+     "fat": 25.0,
+     "carbs": 75.0
+    }
+   ],
+   "ex": [
+    {
+     "type": "快走",
+     "min": 55,
+     "kcal": 226
+    }
+   ]
+  },
+  "2026-11-16": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "牛肉（熟，带点肥）",
+     "label": "牛肉（熟，带点肥） 160g",
+     "kcal": 352.0,
+     "protein": 43.2,
+     "fat": 19.2,
+     "carbs": 0.0
+    },
+    {
+     "name": "Healthy 千层面（估，待看营养表）",
+     "label": "Healthy 包装千层面一盒（估）",
+     "kcal": 400,
+     "protein": 18,
+     "fat": 12.0,
+     "carbs": 54.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 250g",
+     "kcal": 80.0,
+     "protein": 1.8,
+     "fat": 0.8,
+     "carbs": 17.5
+    },
+    {
+     "name": "Super Nature Wellness Bowl 墨西哥鸡肉 350g（蛋白估）",
+     "label": "Super Nature Wellness Bowl 墨西哥鸡肉 350g（蛋白估）",
+     "kcal": 277.0,
+     "protein": 20.0,
+     "fat": 8.0,
+     "carbs": 30.0
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-17": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "Super Nature Wellness Bowl 沙爹鸡 350g",
+     "label": "Super Nature Wellness Bowl 沙爹鸡 350g 1份",
+     "kcal": 392,
+     "protein": 20,
+     "fat": 18.0,
+     "carbs": 36.0
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 2个",
+     "kcal": 140.0,
+     "protein": 12.6,
+     "fat": 9.6,
+     "carbs": 0.8
+    },
+    {
+     "name": "腰果 / 混合坚果",
+     "label": "腰果 / 混合坚果 15g",
+     "kcal": 87.0,
+     "protein": 2.7,
+     "fat": 7.2,
+     "carbs": 3.0
+    },
+    {
+     "name": "兰州牛肉拌面 大碗（估：面约 350g + 牛肉约 120g + 油和酱）",
+     "label": "兰州牛肉拌面 大碗（估：面约 350g + 牛肉约 120g + 油和酱）",
+     "kcal": 1000.0,
+     "protein": 48.0,
+     "fat": 35.0,
+     "carbs": 120.0
+    },
+    {
+     "name": "Monster Ultra 无糖 500ml",
+     "label": "Monster Ultra 无糖 500ml 1罐",
+     "kcal": 14.0,
+     "protein": 0.0,
+     "fat": 0.0,
+     "carbs": 3.5
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-18": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
+     "label": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g 1份",
+     "kcal": 260.0,
+     "protein": 12.6,
+     "fat": 6.0,
+     "carbs": 37.0
+    },
+    {
+     "name": "炒鸡腿肉 + 蔬菜 一盒 221g（估：鸡腿约 180g + 蔬菜 + 油）",
+     "label": "炒鸡腿肉 + 蔬菜 一盒 221g（估：鸡腿约 180g + 蔬菜 + 油）",
+     "kcal": 435.0,
+     "protein": 48.0,
+     "fat": 23.4,
+     "carbs": 8.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 200g",
+     "kcal": 64.0,
+     "protein": 1.4,
+     "fat": 0.6,
+     "carbs": 14.0
+    },
+    {
+     "name": "晚饭：炒鸡腿肉 + 蔬菜 第二盒 216g（估：鸡腿约 175g + 蔬菜 + 油）",
+     "label": "晚饭：炒鸡腿肉 + 蔬菜 第二盒 216g（估：鸡腿约 175g + 蔬菜 + 油）",
+     "kcal": 425.0,
+     "protein": 47.0,
+     "fat": 22.8,
+     "carbs": 8.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-19": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 264g（约 256ml）",
+     "kcal": 166.0,
+     "protein": 8.7,
+     "fat": 8.7,
+     "carbs": 12.3
+    },
+    {
+     "name": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g",
+     "label": "Fitness Outcomes 是拉差鸡肉西兰花饭 350g 1份",
+     "kcal": 337.0,
+     "protein": 28.4,
+     "fat": 8.1,
+     "carbs": 37.8
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "炒鸡腿肉 + 蔬菜 一盒 223g（估：鸡腿约 180g + 蔬菜 + 油）",
+     "label": "炒鸡腿肉 + 蔬菜 一盒 223g（估：鸡腿约 180g + 蔬菜 + 油）",
+     "kcal": 440.0,
+     "protein": 48.0,
+     "fat": 24.0,
+     "carbs": 8.0
+    },
+    {
+     "name": "烤南瓜 178g（估，含少量油）",
+     "label": "烤南瓜 178g（估，含少量油）",
+     "kcal": 110.0,
+     "protein": 2.0,
+     "fat": 3.0,
+     "carbs": 18.0
+    },
+    {
+     "name": "烤鸡（外卖半只里的一块）230g 带皮带骨（估：可吃约 170g）",
+     "label": "烤鸡（外卖半只里的一块）230g 带皮带骨（估：可吃约 170g）",
+     "kcal": 400.0,
+     "protein": 45.0,
+     "fat": 24.0,
+     "carbs": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-20": {
+   "foods": [
+    {
+     "name": "Lean Cuisine 姜汁鸡肉野米饭 350g",
+     "label": "Lean Cuisine 姜汁鸡肉野米饭 350g 1份",
+     "kcal": 306.0,
+     "protein": 20.6,
+     "fat": 6.3,
+     "carbs": 39.2
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "1915 兰州卤面 三细 一碗（估：面约 350g + 卤汁 + 少量肉和蛋）",
+     "label": "1915 兰州卤面 三细 一碗（估：面约 350g + 卤汁 + 少量肉和蛋）",
+     "kcal": 900.0,
+     "protein": 32.0,
+     "fat": 28.0,
+     "carbs": 130.0
+    },
+    {
+     "name": "1915 兰州卤面 加面一份（估：熟面约 200g）",
+     "label": "1915 兰州卤面 加面一份（估：熟面约 200g）",
+     "kcal": 300.0,
+     "protein": 9.0,
+     "fat": 1.0,
+     "carbs": 63.0
+    },
+    {
+     "name": "晚饭：昨天剩的烤鸡 174g，大部分鸡胸（估，带少量皮）",
+     "label": "晚饭：昨天剩的烤鸡 174g，大部分鸡胸（估，带少量皮）",
+     "kcal": 335.0,
+     "protein": 50.0,
+     "fat": 15.0,
+     "carbs": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-21": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "烤土豆 一个（前两天剩的，估约 110g）",
+     "label": "烤土豆 一个（前两天剩的，估约 110g）",
+     "kcal": 150.0,
+     "protein": 3.0,
+     "fat": 5.0,
+     "carbs": 23.0
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "鸡腿肉（熟，去皮）",
+     "label": "鸡腿肉（熟，去皮） 200g",
+     "kcal": 400.0,
+     "protein": 52.0,
+     "fat": 21.0,
+     "carbs": 0.0
+    },
+    {
+     "name": "西兰花",
+     "label": "西兰花 100g",
+     "kcal": 34.0,
+     "protein": 2.8,
+     "fat": 0.4,
+     "carbs": 7.0
+    },
+    {
+     "name": "炒菜用油（估约 1 勺）",
+     "label": "炒菜用油（估约 1 勺）",
+     "kcal": 90.0,
+     "protein": 0.0,
+     "fat": 10.0,
+     "carbs": 0.0
+    },
+    {
+     "name": "西瓜",
+     "label": "西瓜 209g",
+     "kcal": 62.7,
+     "protein": 1.3,
+     "fat": 0.4,
+     "carbs": 15.9
+    },
+    {
+     "name": "晚饭：Coles 烤鸡 150g 带骨带鸡翅皮（估：可吃约 110g）",
+     "label": "晚饭：Coles 烤鸡 150g 带骨带鸡翅皮（估：可吃约 110g）",
+     "kcal": 255.0,
+     "protein": 30.0,
+     "fat": 14.5,
+     "carbs": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-22": {
+   "foods": [
+    {
+     "name": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g",
+     "label": "Super Nature Wellness Bowl 鸡肉 Pad Thai 350g 1份",
+     "kcal": 260.0,
+     "protein": 12.6,
+     "fat": 9.5,
+     "carbs": 29.1
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "水煮玉米 250g 带芯（估：可吃约 160g）",
+     "label": "水煮玉米 250g 带芯（估：可吃约 160g）",
+     "kcal": 160.0,
+     "protein": 5.5,
+     "fat": 2.0,
+     "carbs": 32.0
+    },
+    {
+     "name": "西瓜",
+     "label": "西瓜 100g",
+     "kcal": 30.0,
+     "protein": 0.6,
+     "fat": 0.2,
+     "carbs": 7.6
+    },
+    {
+     "name": "Coles 烤鸡 193g 带骨带皮（鸡腿、鸡翅、鸡胸带少量馅；估：可吃约 145g）",
+     "label": "Coles 烤鸡 193g 带骨带皮（鸡腿、鸡翅、鸡胸带少量馅；估：可吃约 145g）",
+     "kcal": 320.0,
+     "protein": 38.0,
+     "fat": 17.0,
+     "carbs": 4.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 250g",
+     "kcal": 80.0,
+     "protein": 1.8,
+     "fat": 0.8,
+     "carbs": 17.5
+    },
+    {
+     "name": "five:am 高蛋白原味酸奶",
+     "label": "five:am 高蛋白原味酸奶 200g",
+     "kcal": 146.0,
+     "protein": 19.2,
+     "fat": 4.4,
+     "carbs": 7.2
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-23": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "水煮玉米 1 根带芯（估：可吃约 160g）",
+     "label": "水煮玉米 1 根带芯（估：可吃约 160g）",
+     "kcal": 160.0,
+     "protein": 5.5,
+     "fat": 2.0,
+     "carbs": 32.0
+    },
+    {
+     "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
+     "label": "Ruffie 墨西哥鸡肉 burrito bowl 350g 1份",
+     "kcal": 308.0,
+     "protein": 14.8,
+     "fat": 6.1,
+     "carbs": 46.3
+    },
+    {
+     "name": "Coles 烤鸡 150g，主要鸡胸，带少量皮和馅（估）",
+     "label": "Coles 烤鸡 150g，主要鸡胸，带少量皮和馅（估）",
+     "kcal": 250.0,
+     "protein": 36.0,
+     "fat": 9.0,
+     "carbs": 6.0
+    },
+    {
+     "name": "five:am 高蛋白原味酸奶",
+     "label": "five:am 高蛋白原味酸奶 200g",
+     "kcal": 146.0,
+     "protein": 19.2,
+     "fat": 4.4,
+     "carbs": 7.2
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 150g",
+     "kcal": 48.0,
+     "protein": 1.1,
+     "fat": 0.5,
+     "carbs": 10.5
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-24": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "烤土豆 167g（估）",
+     "label": "烤土豆 167g（估）",
+     "kcal": 158.0,
+     "protein": 4.2,
+     "fat": 0.2,
+     "carbs": 35.0
+    },
+    {
+     "name": "烤鸡 200g（估：鸡胸为主，带少量皮和骨）",
+     "label": "烤鸡 200g（估：鸡胸为主，带少量皮和骨）",
+     "kcal": 340.0,
+     "protein": 46.0,
+     "fat": 17.0,
+     "carbs": 1.0
+    },
+    {
+     "name": "西瓜",
+     "label": "西瓜 150g",
+     "kcal": 45.0,
+     "protein": 0.9,
+     "fat": 0.3,
+     "carbs": 11.4
+    },
+    {
+     "name": "five:am 高蛋白原味酸奶",
+     "label": "five:am 高蛋白原味酸奶 200g",
+     "kcal": 146.0,
+     "protein": 19.2,
+     "fat": 4.4,
+     "carbs": 7.2
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-25": {
+   "foods": [
+    {
+     "name": "烤鸡 169g（估：鸡胸为主，带少量皮和骨）",
+     "label": "烤鸡 169g（估：鸡胸为主，带少量皮和骨）",
+     "kcal": 287.0,
+     "protein": 39.0,
+     "fat": 14.0,
+     "carbs": 1.0
+    },
+    {
+     "name": "Ruffie 墨西哥鸡肉 burrito bowl 350g",
+     "label": "Ruffie 墨西哥鸡肉 burrito bowl 350g 1份",
+     "kcal": 308.0,
+     "protein": 14.8,
+     "fat": 6.1,
+     "carbs": 46.3
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 1个",
+     "kcal": 70.0,
+     "protein": 6.3,
+     "fat": 4.8,
+     "carbs": 0.4
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "红烧牛肉面 + 加一份面（估：面约 550g 熟重、牛肉约 80g、汤里的油）",
+     "label": "红烧牛肉面 + 加一份面（估：面约 550g 熟重、牛肉约 80g、汤里的油）",
+     "kcal": 1000.0,
+     "protein": 45.0,
+     "fat": 30.0,
+     "carbs": 140.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-26": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "小碗牛肉炒拉条（估：约 180g，带几片牛肉）",
+     "label": "小碗牛肉炒拉条（估：约 180g，带几片牛肉）",
+     "kcal": 330.0,
+     "protein": 12.0,
+     "fat": 11.0,
+     "carbs": 46.0
+    },
+    {
+     "name": "猪肚鸡块菌菇米粉汤（My Aunt's；没吃加的那份粉；估：米粉约 250g 熟重、猪肚 + 带骨鸡块、汤油）",
+     "label": "猪肚鸡块菌菇米粉汤（My Aunt's；没吃加的那份粉；估：米粉约 250g 熟重、猪肚 + 带骨鸡块、汤油）",
+     "kcal": 670.0,
+     "protein": 41.0,
+     "fat": 27.0,
+     "carbs": 66.0
+    },
+    {
+     "name": "five:am 高蛋白原味酸奶",
+     "label": "five:am 高蛋白原味酸奶 50g",
+     "kcal": 36.5,
+     "protein": 4.8,
+     "fat": 1.1,
+     "carbs": 1.8
+    },
+    {
+     "name": "西瓜",
+     "label": "西瓜 100g",
+     "kcal": 30.0,
+     "protein": 0.6,
+     "fat": 0.2,
+     "carbs": 7.6
+    },
+    {
+     "name": "Super Nature 牛肉南瓜全麦千层面 350g",
+     "label": "Super Nature 牛肉南瓜全麦千层面 350g 1份",
+     "kcal": 307.0,
+     "protein": 15.4,
+     "fat": 7.7,
+     "carbs": 44.5
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-27": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "Core Tuscan Chicken Bake 350g",
+     "label": "Core Tuscan Chicken Bake 350g 1份",
+     "kcal": 507.0,
+     "protein": 45.6,
+     "fat": 11.2,
+     "carbs": 53.1
+    },
+    {
+     "name": "烤土豆 150g（估，带少量油）",
+     "label": "烤土豆 150g（估，带少量油）",
+     "kcal": 180.0,
+     "protein": 3.0,
+     "fat": 5.0,
+     "carbs": 30.0
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 150g",
+     "kcal": 313.5,
+     "protein": 30.9,
+     "fat": 19.8,
+     "carbs": 0.8
+    },
+    {
+     "name": "混合坚果 15g（估）",
+     "label": "混合坚果 15g（估）",
+     "kcal": 95.0,
+     "protein": 3.0,
+     "fat": 8.0,
+     "carbs": 3.0
+    },
+    {
+     "name": "西瓜",
+     "label": "西瓜 147g",
+     "kcal": 44.1,
+     "protein": 0.9,
+     "fat": 0.3,
+     "carbs": 11.2
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 114g",
+     "kcal": 238.3,
+     "protein": 23.5,
+     "fat": 15.0,
+     "carbs": 0.6
+    }
+   ],
+   "ex": []
+  },
+  "2026-11-28": {
+   "foods": [
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 105g",
+     "kcal": 219.4,
+     "protein": 21.6,
+     "fat": 13.9,
+     "carbs": 0.5
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8
+    },
+    {
+     "name": "烤蔬菜一盒 644g（估：西葫芦、胡萝卜、花菜、西兰花、红椒 + 少量土豆，带点油；708g 扣盒子 64g）",
+     "label": "烤蔬菜一盒 644g（估：西葫芦、胡萝卜、花菜、西兰花、红椒 + 少量土豆，带点油；708g 扣盒子 64g）",
+     "kcal": 357.0,
+     "protein": 11.0,
+     "fat": 11.0,
+     "carbs": 53.0
+    },
+    {
+     "name": "烤土豆 1 个约 108g（估，带少量油）",
+     "label": "烤土豆 1 个约 108g（估，带少量油）",
+     "kcal": 130.0,
+     "protein": 2.5,
+     "fat": 3.5,
+     "carbs": 21.5
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 2个",
+     "kcal": 140.0,
+     "protein": 12.6,
+     "fat": 9.6,
+     "carbs": 0.8
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 2个",
+     "kcal": 140.0,
+     "protein": 12.6,
+     "fat": 9.6,
+     "carbs": 0.8
+    },
+    {
+     "name": "烤鸡 150g（估：鸡胸为主，带少量皮和骨）",
+     "label": "烤鸡 150g（估：鸡胸为主，带少量皮和骨）",
+     "kcal": 255.0,
+     "protein": 34.5,
+     "fat": 12.0,
+     "carbs": 1.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-12-22": {
+   "foods": [
+    {
+     "name": "烤鸡肉 191g（估：带少量皮）",
+     "label": "烤鸡肉 191g（估：带少量皮）",
+     "kcal": 325.0,
+     "protein": 44.0,
+     "fat": 15.5,
+     "carbs": 1.5,
+     "fiber": 0.0
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2,
+     "fiber": 0.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 285g",
+     "kcal": 91.2,
+     "protein": 2.0,
+     "fat": 0.9,
+     "carbs": 19.9,
+     "fiber": 5.7
+    },
+    {
+     "name": "sizzle 牛肉 170g（估，含少量煎油）",
+     "label": "sizzle 牛肉 170g（估，含少量煎油）",
+     "kcal": 295.0,
+     "protein": 36.0,
+     "fat": 16.5,
+     "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "白萝卜 1 根约 350g（估）",
+     "label": "白萝卜 1 根约 350g（估）",
+     "kcal": 65.0,
+     "protein": 2.1,
+     "fat": 0.4,
+     "carbs": 13.5,
+     "fiber": 5.6
+    },
+    {
+     "name": "口蘑 3 个约 60g（估）",
+     "label": "口蘑 3 个约 60g（估）",
+     "kcal": 15.0,
+     "protein": 1.9,
+     "fat": 0.2,
+     "carbs": 2.0,
+     "fiber": 0.6
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "上海青 1 把约 200g（估）",
+     "label": "上海青 1 把约 200g（估）",
+     "kcal": 30.0,
+     "protein": 3.0,
+     "fat": 0.4,
+     "carbs": 4.4,
+     "fiber": 2.0
+    },
+    {
+     "name": "玉米 2 根（估：中等大小，水煮）",
+     "label": "玉米 2 根（估：中等大小，水煮）",
+     "kcal": 240.0,
+     "protein": 8.0,
+     "fat": 3.0,
+     "carbs": 45.0,
+     "fiber": 6.0
+    },
+    {
+     "name": "烤鸡 100g（估：带少量皮）",
+     "label": "烤鸡 100g（估：带少量皮）",
+     "kcal": 170.0,
+     "protein": 23.0,
+     "fat": 8.0,
+     "carbs": 0.8,
+     "fiber": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-12-23": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "玉米 1 根（估：中等大小，水煮）",
+     "label": "玉米 1 根（估：中等大小，水煮）",
+     "kcal": 120.0,
+     "protein": 4.0,
+     "fat": 1.5,
+     "carbs": 22.5,
+     "fiber": 3.0
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 280g",
+     "kcal": 89.6,
+     "protein": 2.0,
+     "fat": 0.8,
+     "carbs": 19.6
+    },
+    {
+     "name": "上海青 1 把约 200g（估）",
+     "label": "上海青 1 把约 200g（估）",
+     "kcal": 30.0,
+     "protein": 3.0,
+     "fat": 0.4,
+     "carbs": 4.4,
+     "fiber": 2.0
+    },
+    {
+     "name": "口蘑 2 个约 40g（估）",
+     "label": "口蘑 2 个约 40g（估）",
+     "kcal": 10.0,
+     "protein": 1.3,
+     "fat": 0.1,
+     "carbs": 1.3,
+     "fiber": 0.4
+    },
+    {
+     "name": "白萝卜 1 根约 350g（估）",
+     "label": "白萝卜 1 根约 350g（估）",
+     "kcal": 65.0,
+     "protein": 2.1,
+     "fat": 0.4,
+     "carbs": 13.5,
+     "fiber": 5.6
+    },
+    {
+     "name": "烤鸡 200g（估：带少量皮）",
+     "label": "烤鸡 200g（估：带少量皮）",
+     "kcal": 340.0,
+     "protein": 46.0,
+     "fat": 16.0,
+     "carbs": 1.6,
+     "fiber": 0.0
+    },
+    {
+     "name": "baked 土豆 1 个（估：约 200g，原味）",
+     "label": "baked 土豆 1 个（估：约 200g，原味）",
+     "kcal": 180.0,
+     "protein": 4.5,
+     "fat": 0.3,
+     "carbs": 40.0,
+     "fiber": 3.6
+    },
+    {
+     "name": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
+     "label": "Woolworths Asian Style Salad Kit 350g（去原酱，含脆面）（估）",
+     "kcal": 235.0,
+     "protein": 7.0,
+     "fat": 8.9,
+     "carbs": 32.0,
+     "fiber": 7.2
+    },
+    {
+     "name": "Birch & Waite Yoghurt Ranch 酱",
+     "label": "Birch & Waite Yoghurt Ranch 酱 50ml",
+     "kcal": 138.0,
+     "protein": 1.6,
+     "fat": 13.0,
+     "carbs": 3.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "牛肉卷 250g（估：常规肥牛卷）",
+     "label": "牛肉卷 250g（估：常规肥牛卷）",
+     "kcal": 600.0,
+     "protein": 45.0,
+     "fat": 46.0,
+     "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "label": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "kcal": 115.0,
+     "protein": 2.2,
+     "fat": 0.3,
+     "carbs": 28.9,
+     "fiber": 5.9
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-12-24": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "玉米 1 根（估：中等大小，水煮）",
+     "label": "玉米 1 根（估：中等大小，水煮）",
+     "kcal": 120.0,
+     "protein": 4.0,
+     "fat": 1.5,
+     "carbs": 22.5,
+     "fiber": 3.0
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "baked 土豆 1 个（估：约 200g，原味）",
+     "label": "baked 土豆 1 个（估：约 200g，原味）",
+     "kcal": 180.0,
+     "protein": 4.5,
+     "fat": 0.3,
+     "carbs": 40.0,
+     "fiber": 3.6
+    },
+    {
+     "name": "草莓",
+     "label": "草莓 250g",
+     "kcal": 80.0,
+     "protein": 1.8,
+     "fat": 0.8,
+     "carbs": 17.5
+    },
+    {
+     "name": "烤鸡肉 100g（估：带少量皮）",
+     "label": "烤鸡肉 100g（估：带少量皮）",
+     "kcal": 170.0,
+     "protein": 23.0,
+     "fat": 8.0,
+     "carbs": 0.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 100g",
+     "kcal": 209.0,
+     "protein": 20.6,
+     "fat": 13.2,
+     "carbs": 1.7,
+     "fiber": 0.0
+    },
+    {
+     "name": "烤鸡胸 100g（估）",
+     "label": "烤鸡胸 100g（估）",
+     "kcal": 165.0,
+     "protein": 31.0,
+     "fat": 3.6,
+     "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "label": "橙子 1 个（带皮 350g，去皮约 245g）",
+     "kcal": 115.0,
+     "protein": 2.2,
+     "fat": 0.3,
+     "carbs": 28.9,
+     "fiber": 5.9
+    },
+    {
+     "name": "Coles Kitchen American BBQ Salad Kit",
+     "label": "Coles Kitchen American BBQ Salad Kit 400g",
+     "kcal": 337.6,
+     "protein": 7.6,
+     "fat": 22.8,
+     "carbs": 20.0,
+     "fiber": 12.4
+    }
+   ],
+   "ex": []
+  },
+  "2026-12-25": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "腰果 / 混合坚果",
+     "label": "腰果 / 混合坚果 15g",
+     "kcal": 87.0,
+     "protein": 2.7,
+     "fat": 7.2,
+     "carbs": 3.0
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 200g",
+     "kcal": 418.0,
+     "protein": 41.2,
+     "fat": 26.4,
+     "carbs": 3.4,
+     "fiber": 0.0
+    },
+    {
+     "name": "玉米 1 根（估：中等大小，水煮）",
+     "label": "玉米 1 根（估：中等大小，水煮）",
+     "kcal": 120.0,
+     "protein": 4.0,
+     "fat": 1.5,
+     "carbs": 22.5,
+     "fiber": 3.0
+    },
+    {
+     "name": "生菜约 100g（估）",
+     "label": "生菜约 100g（估）",
+     "kcal": 15.0,
+     "protein": 1.3,
+     "fat": 0.2,
+     "carbs": 2.9,
+     "fiber": 1.3
+    },
+    {
+     "name": "Coles Kitchen Kaleslaw Salad Kit",
+     "label": "Coles Kitchen Kaleslaw Salad Kit 350g",
+     "kcal": 437.5,
+     "protein": 10.5,
+     "fat": 36.1,
+     "carbs": 12.9,
+     "fiber": 12.2
+    },
+    {
+     "name": "Coles Hot Roast Beef",
+     "label": "Coles Hot Roast Beef 150g",
+     "kcal": 313.5,
+     "protein": 30.9,
+     "fat": 19.8,
+     "carbs": 2.5,
+     "fiber": 0.0
+    },
+    {
+     "name": "生菜 100g（估）",
+     "label": "生菜 100g（估）",
+     "kcal": 15.0,
+     "protein": 1.3,
+     "fat": 0.2,
+     "carbs": 2.9,
+     "fiber": 1.3
+    },
+    {
+     "name": "烤鸡胸肉 100g（估）",
+     "label": "烤鸡胸肉 100g（估）",
+     "kcal": 165.0,
+     "protein": 31.0,
+     "fat": 3.6,
+     "carbs": 0.0,
+     "fiber": 0.0
+    }
+   ],
+   "ex": []
+  },
+  "2026-12-26": {
+   "foods": [
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "香蕉 1 根（估：中等约 118g 果肉）",
+     "label": "香蕉 1 根（估：中等约 118g 果肉）",
+     "kcal": 105.0,
+     "protein": 1.3,
+     "fat": 0.4,
+     "carbs": 27.0,
+     "fiber": 3.1
+    },
+    {
+     "name": "Starbucks Venti Gingerbread Iced Shaken Espresso（591ml，澳官网表）",
+     "label": "Starbucks Venti Gingerbread Iced Shaken Espresso（591ml，澳官网表）",
+     "kcal": 217.0,
+     "protein": 6.0,
+     "fat": 5.0,
+     "carbs": 37.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "THISBOWL Golden Hour 牛肉碗 Regular（糙米+寿司米，澳官网表换算）",
+     "label": "THISBOWL Golden Hour 牛肉碗 Regular（糙米+寿司米，澳官网表换算）",
+     "kcal": 677.0,
+     "protein": 34.8,
+     "fat": 30.9,
+     "carbs": 58.7,
+     "fiber": 6.5
+    },
+    {
+     "name": "烤鸡胸 150g（估）",
+     "label": "烤鸡胸 150g（估）",
+     "kcal": 248.0,
+     "protein": 46.5,
+     "fat": 5.4,
+     "carbs": 0.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "生菜 100g（估）",
+     "label": "生菜 100g（估）",
+     "kcal": 15.0,
+     "protein": 1.3,
+     "fat": 0.2,
+     "carbs": 2.9,
+     "fiber": 1.3
+    }
+   ],
+   "ex": []
+  }
+ },
+ "weights": {
+  "2026-11-14": 88.5,
+  "2026-11-15": 88.5,
+  "2026-11-16": 88.5,
+  "2026-11-17": 88.8,
+  "2026-11-18": 88.8,
+  "2026-11-19": 88.8,
+  "2026-11-20": 88.5,
+  "2026-11-21": 88.8,
+  "2026-11-22": 88.1,
+  "2026-11-23": 87.6,
+  "2026-11-24": 87.2,
+  "2026-11-25": 87.0,
+  "2026-11-26": 88.5,
+  "2026-11-28": 87.0,
+  "2026-12-21": 93.0,
+  "2026-12-22": 92.1,
+  "2026-12-23": 90.3,
+  "2026-12-24": 88.9,
+  "2026-12-25": 90.3,
+  "2026-12-26": 90.3
+ },
+ "setupDone": true,
+ "coach": {
+  "updated": "2026-12-25T13:23+11:00",
+  "text": "12-25：称 90.3 kg（没排便 + 前两天储水，7 天均重 90.9 kg 仍在往下走）。目前记了 1145 / 1594 kcal（剩 449），蛋白 84 / 144 g（差 60 g），脂肪 65 / 51 g 已略超。晚饭优先低脂高蛋白 + 蔬菜（比如 200g 熟鸡胸肉 + 青菜/白萝卜 + 半个 baked 土豆），顺便多喝水。"
+ },
+ "body": {
+  "2026-11-22": {
+   "weight": 88.1,
+   "bodyFat": 25.4,
+   "fatMass": 22.38,
+   "leanMass": 65.72,
+   "muscle": 51.63,
+   "water": 54.6,
+   "bone": 3.2,
+   "bmr": 1808.0,
+   "protein": 15.9,
+   "visceral": 8.0,
+   "subFat": 22.7,
+   "time": "11:27"
+  },
+  "2026-11-23": {
+   "weight": 87.6,
+   "bodyFat": 25.2,
+   "fatMass": 22.08,
+   "leanMass": 65.52,
+   "muscle": 51.16,
+   "water": 54.7,
+   "bone": 3.2,
+   "bmr": 1803.0,
+   "protein": 15.9,
+   "visceral": 8.0,
+   "subFat": 22.6,
+   "time": "14:00"
+  }
+ },
+ "recipes": [
+  {
+   "id": "beef-radish-soup",
+   "title": "鲜美牛肉丸白萝卜汤",
+   "subtitle": "清甜暖胃、0 失败率减脂汤，一锅够吃好几餐",
+   "image": "recipes/beef-radish-soup.jpg",
+   "source": "小红书 · 张子拿不稳手机",
+   "tags": [
+    "低脂",
+    "汤羹",
+    "简单快手",
+    "减脂餐"
+   ],
+   "time": "约 30 分钟",
+   "servings": "按餐分装",
+   "ingredients": [
+    {
+     "name": "白萝卜",
+     "amount": "1 根"
+    },
+    {
+     "name": "牛肉丸",
+     "amount": "10 粒"
+    },
+    {
+     "name": "肥牛卷 / 牛肉",
+     "amount": "自定"
+    },
+    {
+     "name": "香菇",
+     "amount": "6 个"
+    },
+    {
+     "name": "大蒜粒",
+     "amount": "3 瓣"
+    },
+    {
+     "name": "姜片",
+     "amount": "1 片"
+    },
+    {
+     "name": "芹菜",
+     "amount": "2 根"
+    },
+    {
+     "name": "香菜",
+     "amount": "2 根"
+    }
+   ],
+   "seasonings": [
+    {
+     "name": "橄榄油",
+     "amount": "浸透锅底"
+    },
+    {
+     "name": "盐",
+     "amount": "3 勺（调料勺）"
+    },
+    {
+     "name": "鸡精",
+     "amount": "2 勺（调料勺）"
+    },
+    {
+     "name": "松茸鲜",
+     "amount": "2 勺（调料勺）"
+    }
+   ],
+   "steps": [
+    "大蒜粒剁成蒜末，姜片切小，白萝卜、香菇切小块备用。",
+    "橄榄油烧热，蒜末和姜下锅小火翻炒至蒜末金黄；加入白萝卜块不停翻炒至表面带点棕黄色；加水没过白萝卜块并高出 1–2 cm，放入 3 勺盐、2 勺鸡精，盖锅盖焖煮 10 分钟。",
+    "加入一碗冷水、香菇块和 2 勺松茸鲜，继续焖煮 5 分钟；可以挖一勺汤试味道，觉得有点咸是对的。",
+    "加入牛肉丸，加冷水没过锅中食材，盖锅盖继续焖煮 10 分钟（不要煮太久，牛肉丸会变老）；快出锅时加入牛肉烫至变色即可。",
+    "盛出本餐要吃的份量，撒上芹菜碎和香菜碎（不吃可不加，但会少一点鲜味）。"
+   ],
+   "tips": [
+    "调料勺都是调料盒配的小勺子；怕咸可以先少放一点盐，后面再微调。",
+    "原作者特别讨厌蒜味，但这种炒法煮完完全吃不到蒜味和姜味，可以放心。",
+    "整道菜里唯一可以多煮一会儿的就是第 2 步焖白萝卜的时候。"
+   ]
+  },
+  {
+   "id": "air-fryer-chicken-breast",
+   "title": "空气炸锅嫩鸡胸（一周备餐）",
+   "subtitle": "不用小苏打、不用锡纸烘焙纸，片薄 + 底盆加水防干，多汁不柴",
+   "tags": [
+    "高蛋白",
+    "低脂",
+    "空气炸锅",
+    "备餐",
+    "减脂餐"
+   ],
+   "time": "约 15 分钟（单锅）",
+   "servings": "每 500g 生肉约 2–3 餐",
+   "ingredients": [
+    {
+     "name": "鸡胸肉（片成 1.5–2cm 薄片）",
+     "amount": "500g（备一周可按比例 ×3–4）"
+    },
+    {
+     "name": "清水（嫩肉打水或淡盐水泡用）",
+     "amount": "2–3 勺 / 泡盐水 500ml"
+    },
+    {
+     "name": "玉米淀粉（可选，与淡盐水二选一）",
+     "amount": "1 勺"
+    },
+    {
+     "name": "食用油",
+     "amount": "1 茶匙（约 5g）"
+    }
+   ],
+   "seasonings": [
+    {
+     "name": "【黑椒蒜香】生抽",
+     "amount": "1.5 勺"
+    },
+    {
+     "name": "【黑椒蒜香】蚝油 + 料酒",
+     "amount": "各 1 勺"
+    },
+    {
+     "name": "【黑椒蒜香】蒜末/蒜粉 + 黑胡椒碎",
+     "amount": "适量"
+    },
+    {
+     "name": "【干香奥尔良】Smoked Paprika + 蒜粉",
+     "amount": "各 1 茶匙"
+    },
+    {
+     "name": "【干香奥尔良】孜然粉 + 盐 + 辣椒粉",
+     "amount": "各半茶匙 / 少许"
+    }
+   ],
+   "steps": [
+    "整块鸡胸肉横片成 1.5–2 cm 厚的均匀薄片（受热均匀、不会外老里生）。",
+    "嫩肉二选一（不用小苏打）：① 500ml 清水 + 1 勺盐搅化，鸡胸泡 20–30 分钟后捞出擦干；② 加 2–3 勺清水/料酒抓到吸干水分，再加 1 勺玉米淀粉抓匀锁水。",
+    "加入选好口味的调料和 1 茶匙食用油抓匀，腌制 20 分钟（也可前一天晚上放冷藏腌）。",
+    "空气炸锅 180℃ 预热 3 分钟；往烤架最底下的接油盆倒 2–3 勺清水防干防冒烟，烤架表面稍微抹/喷一点点油防粘。",
+    "直接把鸡胸平铺在烤架上（单层留缝别重叠），180℃ 烤 6 分钟；拉出来翻面（表面干可刷剩余腌料或喷水），再 180℃ 烤 4–5 分钟。",
+    "拿筷子戳最厚处，能轻松戳透、流出清澈肉汁即可出锅；静置 3 分钟让肉汁回流再切。"
+   ],
+   "tips": [
+    "前 3 天整片放冷藏（0–4℃ 密封盒），吃前再切更锁水；后 4 天按顿分装密封袋压平冷冻，前一天晚上移到冷藏慢解冻。",
+    "微波炉复热时在肉上洒 1 勺水、盖盖留缝（或盖湿厨房纸），中高火叮 60–90 秒，别叮过头就不柴。",
+    "想换平底锅煎也同理：中火每面煎 1.5–2 分钟上色后，加 2 勺热水盖盖小火焖 2–3 分钟，关火再焖 2 分钟。"
+   ]
+  }
+ ],
+ "workouts": [
+  {
+   "id": "waist-core",
+   "title": "练腰与核心稳定",
+   "subtitle": "覆盖下背竖脊肌 + 深层核心 + 侧腰抗旋转，安全不伤腰椎",
+   "tags": [
+    "下背",
+    "核心稳定",
+    "侧腰",
+    "护腰"
+   ],
+   "duration": "每次任选 4–5 个 · 约 25–30 分钟",
+   "notes": [
+    "实话提醒：练腰不能局部减腰围脂肪，瘦腰还是靠热量缺口；这些动作的作用是强化下背和核心、让腰更稳更挺拔。",
+    "全程慢放、收紧腹部，宁可轻重量做标准，绝对不要借力猛甩或过度反弓腰椎。",
+    "练前先做 2–3 分钟猫牛式或快走热身；如果有急性腰痛或腰突，先只做死虫子和鸟狗式。"
+   ],
+   "exercises": [
+    {
+     "id": "back-extension",
+     "name": "罗马椅山羊挺身",
+     "en": "Back Extension / Hyperextension",
+     "focus": "下背 · 竖脊肌 · 臀部",
+     "equipment": "罗马椅（45°）",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调节靠垫高度到大腿根（髋部折痕）略下方，确保能自然弯腰、不会顶到肚子。",
+      "双手抱胸或轻贴耳侧，保持背部平直，慢速下放至身体约 90°。",
+      "臀部和下背一起发力起身，到身体成一条直线就停，顶峰停顿 1 秒。"
+     ],
+     "avoid": "起身时不要过度往后仰成“反弓”，也不要甩着上；新手先徒手，熟练后再抱小杠铃片。",
+     "image": "workouts/back-extension.jpg",
+     "frames": [
+      "workouts/back-extension.jpg",
+      "workouts/back-extension-2.jpg"
+     ]
+    },
+    {
+     "id": "dead-bug",
+     "name": "死虫子",
+     "en": "Dead Bug",
+     "focus": "深层核心 · 护腰抗伸展",
+     "equipment": "瑜伽垫",
+     "sets": "3 组 × 每侧 8–10 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "平躺屈膝 90°、双臂竖直举起，先呼气把下背部轻轻贴紧地面（消灭腰和垫子之间的空隙）。",
+      "缓慢同时伸直对侧的手和脚，接近地面但不落地。",
+      "吐气收腹把对侧手脚收回起始位置，再换另一侧。"
+     ],
+     "avoid": "如果下背部离开垫子拱起来了，说明腿放太低，缩小动作幅度就好。",
+     "image": "workouts/dead-bug.jpg",
+     "frames": [
+      "workouts/dead-bug.jpg",
+      "workouts/dead-bug-2.jpg"
+     ]
+    },
+    {
+     "id": "bird-dog",
+     "name": "鸟狗式",
+     "en": "Bird-Dog",
+     "focus": "下背深层稳定 · 臀肌",
+     "equipment": "瑜伽垫",
+     "sets": "3 组 × 每侧 8–10 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双手在肩膀正下方、双膝在髋部正下方，脊柱保持中立平直。",
+      "缓慢同时向前伸出一只手、向后蹬直对侧腿，到身体成一条直线。",
+      "顶峰停顿 2 秒，感受核心收紧稳住骨盆不晃动，再慢慢收回换边。"
+     ],
+     "avoid": "腿不用蹬太高，别塌腰、别歪胯，想象背上放着一杯水不能洒。",
+     "image": "workouts/bird-dog.jpg",
+     "frames": [
+      "workouts/bird-dog.jpg",
+      "workouts/bird-dog-2.jpg"
+     ]
+    },
+    {
+     "id": "pallof-press",
+     "name": "绳索抗旋转推举",
+     "en": "Cable Pallof Press",
+     "focus": "侧腰（腹内外斜肌）· 核心抗旋转",
+     "equipment": "龙门架 / 绳索",
+     "sets": "3 组 × 每侧 10–12 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "滑轮调到胸口高度，装 D 型把手，侧身站立离器械一步左右，让绳索有横向拉力。",
+      "双手紧握把手放在胸前，微屈膝收紧臀腹，呼气缓慢将双手笔直推出去。",
+      "手臂伸直停顿 2 秒抵抗绳索把你拉向一侧的力，再慢速收回胸前；做完换边。"
+     ],
+     "avoid": "重量不要选太重，推出去时身体不能歪斜或跟着绳索拧转。",
+     "image": "workouts/pallof-press.jpg",
+     "frames": [
+      "workouts/pallof-press.jpg",
+      "workouts/pallof-press-2.jpg"
+     ]
+    },
+    {
+     "id": "farmer-carry",
+     "name": "农夫行走（单手/双手）",
+     "en": "Suitcase / Farmer's Carry",
+     "focus": "全腰腹核心 · 侧腰 · 握力",
+     "equipment": "哑铃 / 壶铃",
+     "sets": "3 组 × 每侧 30–40 秒",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "单手拎一只较重的哑铃（Suitcase Carry）练侧腰更明显；双手拎同样重哑铃则整体稳核心。",
+      "挺胸沉肩、收紧腹部，保持两侧肩膀水平，迈小步匀速走。",
+      "每组走 25–30 米或计时 30–40 秒，换手再来一次。"
+     ],
+     "avoid": "千万别向拎重物那侧塌肩歪腰，也别耸肩缩脖子。",
+     "image": "workouts/farmer-carry.jpg"
+    },
+    {
+     "id": "side-plank",
+     "name": "侧平板支撑",
+     "en": "Side Plank",
+     "image": "workouts/side-plank.jpg",
+     "focus": "侧腰（腰方肌 · 腹斜肌）",
+     "equipment": "瑜伽垫",
+     "sets": "3 组 × 每侧 30–45 秒",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "侧卧，下方手肘撑在肩膀正下方，双脚叠放或前后错开（错开更稳）。",
+      "核心和臀部发力把髋部抬离地面，让头、肩、髋、踝成一条直线。",
+      "保持均匀呼吸，感受贴近地面那一侧的腰腹绷紧，到时间换边。"
+     ],
+     "avoid": "髋部不要往下掉，也不要含胸驼背或憋气；撑不住可以先屈膝降难度。"
+    },
+    {
+     "id": "glute-bridge",
+     "name": "臀桥",
+     "en": "Glute Bridge",
+     "image": "workouts/glute-bridge.jpg",
+     "focus": "臀大肌 · 下背减压",
+     "equipment": "瑜伽垫 / 杠铃片",
+     "sets": "3 组 × 15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "仰卧屈膝，双脚与髋同宽、脚跟靠近臀部，双手平放身体两侧。",
+      "呼气用脚跟蹬地、夹紧臀部把髋部顶起，直到肩、髋、膝成一条斜直线。",
+      "顶峰用力夹臀停顿 1–2 秒，再慢速下放，进阶可在髋部放一块杠铃片。"
+     ],
+     "avoid": "不要靠顶腰、挺肚子发力，如果下背发酸说明顶太高或没收腹。"
+    },
+    {
+     "id": "cable-woodchopper",
+     "name": "高位绳索伐木",
+     "en": "Cable Woodchopper",
+     "image": "workouts/cable-woodchopper.jpg",
+     "focus": "侧腰旋转 · 核心控制",
+     "equipment": "龙门架 / 绳索",
+     "sets": "3 组 × 每侧 10–12 次",
+     "rest": "45 秒",
+     "difficulty": "进阶",
+     "cues": [
+      "滑轮调到高于头部的位置，侧身站立、双脚略宽于肩，双手共握一个 D 型把手。",
+      "核心收紧，手臂保持微伸，靠躯干转动把把手斜向下拉向对侧膝盖外侧。",
+      "下放回程要慢，抵抗配重拉回去的惯性，做完一侧换边。"
+     ],
+     "avoid": "不要只用手臂硬拽，也不要甩腰借力，重量选能全程稳住控制的轻中重量。"
+    }
+   ],
+   "group": "腰部"
+  },
+  {
+   "id": "back",
+   "group": "背部",
+   "title": "背部塑形与挺拔",
+   "subtitle": "改善久坐圆肩驼背，练厚上背与背阔肌，动作稳、好上手",
+   "tags": [
+    "背阔肌",
+    "上背",
+    "改善体态"
+   ],
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
+   "notes": [
+    "练背的核心是“先沉肩、再用肘部往后/往下带”，不要只用手臂硬拉。",
+    "每组顶峰夹紧肩胛骨停顿 1 秒，放回时控制速度、别让配重哐当砸下去。"
+   ],
+   "exercises": [
+    {
+     "id": "lat-pulldown",
+     "name": "宽握高位下拉",
+     "en": "Wide-Grip Lat Pulldown",
+     "image": "workouts/lat-pulldown.jpg",
+     "focus": "背阔肌 · 上背宽度",
+     "equipment": "高位下拉机",
+     "sets": "4 组 × 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调整腿部挡板压紧大腿，双手略宽于肩正握横杆。",
+      "微微后倾（约 10–15°），先沉肩，再用双肘向下把横杆拉到锁骨附近。",
+      "顶峰停顿 1 秒感受背部夹紧，再慢速控制还原至双臂伸直。"
+     ],
+     "avoid": "不要借惯性大幅度后仰甩身体，也不要耸肩用斜方肌代偿。"
+    },
+    {
+     "id": "seated-cable-row",
+     "name": "坐姿绳索划船",
+     "en": "Seated Cable Row",
+     "image": "workouts/seated-cable-row.jpg",
+     "focus": "中背 · 菱形肌 · 背阔肌",
+     "equipment": "坐姿划船机",
+     "sets": "4 组 × 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双脚踩稳踏板、膝盖微屈，腰背挺直坐稳，双手握紧 V 型把手。",
+      "保持躯干稳定，双肘贴近身体向后拉，把把手拉向肚脐/下腹位置。",
+      "肩胛骨向中间收紧停顿 1 秒，再缓慢前送还原。"
+     ],
+     "avoid": "全程不要弓腰驼背，也不要前后大幅度晃动借力。"
+    },
+    {
+     "id": "one-arm-db-row",
+     "name": "单臂哑铃划船",
+     "en": "One-Arm Dumbbell Row",
+     "image": "workouts/one-arm-db-row.jpg",
+     "focus": "背阔肌单侧 · 修正左右不平衡",
+     "equipment": "哑铃 + 平凳",
+     "sets": "3 组 × 每侧 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "一手一膝支撑在平凳上，背部保持水平不塌腰，另一手自然下垂抓哑铃。",
+      "想像用肘部向斜后方（髋部方向）提拉哑铃，而不是垂直往上甩。",
+      "拉到哑铃接近腰侧停顿 1 秒，慢速下放拉长背阔肌。"
+     ],
+     "avoid": "拉起时躯干不要跟着大幅度扭转翻身。"
+    },
+    {
+     "id": "face-pull",
+     "name": "绳索面拉",
+     "en": "Face Pull",
+     "image": "workouts/face-pull.jpg",
+     "focus": "三角肌后束 · 上背护肩",
+     "equipment": "龙门架 + 双头绳",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "滑轮调到脸部或略高位置，双手抓住双头绳两端，后退一步拉紧绳索。",
+      "肘部抬高向后拉向眉心/耳朵两侧，同时双手顺势往外分开做外旋。",
+      "顶峰停顿 1 秒感受后肩和上背收紧，缓慢放回。"
+     ],
+     "avoid": "重量宁轻勿重，不要靠身体后仰借力硬拽。"
+    },
+    {
+     "id": "straight-arm-pulldown",
+     "name": "绳索直臂下压",
+     "en": "Straight-Arm Pulldown",
+     "image": "workouts/straight-arm-pulldown.jpg",
+     "focus": "背阔肌孤立 · 找背部发力感",
+     "equipment": "龙门架高位滑轮",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "滑轮调至最高，双手与肩同宽抓直杆或双头绳，后退一步微微俯身。",
+      "手肘微屈锁死角度，沉肩，用背阔肌发力把横杆弧线压向大腿前侧。",
+      "底部停顿 1 秒挤压背阔肌，再慢速控制抬回至手臂与地面略高于水平。"
+     ],
+     "avoid": "不要靠屈伸手肘变成三头下压，也不要耸肩。"
+    },
+    {
+     "id": "assisted-pullup",
+     "name": "助力引体向上",
+     "en": "Assisted Pull-Up",
+     "image": "workouts/assisted-pullup.jpg",
+     "focus": "背阔肌 · 上背整体 · 二头肌",
+     "equipment": "引体助力机 / 弹力带",
+     "sets": "3 组 × 8–10 次",
+     "rest": "75 秒",
+     "difficulty": "入门",
+     "cues": [
+      "选一个能稳稳拉起 8–10 次的助力配重（配重越大越轻松），宽握把手。",
+      "先沉肩把胸挺向横杆，双肘向下拉起至下巴过杆。",
+      "下放要慢（2–3 秒），拉长背阔肌后再拉下一次。"
+     ],
+     "avoid": "不要借惯性蹬腿弹起，也不要下巴前伸耸肩凑数。"
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "group": "练腿",
+   "title": "下肢力量与燃脂",
+   "subtitle": "大肌群消耗高、保护膝盖和腰椎，器械 + 哑铃稳步提升",
+   "tags": [
+    "股四头肌",
+    "臀腿",
+    "高消耗"
+   ],
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
+   "notes": [
+    "练腿消耗热量很高，练前 5 分钟快走/空手蹲热身，膝盖顺着脚尖方向走、不要内扣。",
+    "动作幅度以“腰背不弓、膝盖不痛”为准，循序渐进加重量。"
+   ],
+   "exercises": [
+    {
+     "id": "leg-press",
+     "name": "倒蹬机",
+     "en": "Leg Press",
+     "image": "workouts/leg-press.jpg",
+     "focus": "股四头肌 · 臀大肌",
+     "equipment": "倒蹬机",
+     "sets": "4 组 × 10–12 次",
+     "rest": "90 秒",
+     "difficulty": "入门",
+     "cues": [
+      "整个背部和臀部紧贴靠垫，双脚与肩同宽踩在踏板中上部。",
+      "打开安全锁，吸气慢速屈膝下放至大腿接近胸口（确保屁股不离垫）。",
+      "呼气用全脚掌（偏脚跟）蹬起，膝盖留一点微屈不要完全锁死。"
+     ],
+     "avoid": "绝对不要把膝盖完全伸直“锁死”，下放时下背部和屁股不能卷起离开靠垫。"
+    },
+    {
+     "id": "goblet-squat",
+     "name": "高脚杯深蹲",
+     "en": "Goblet Squat",
+     "image": "workouts/goblet-squat.jpg",
+     "focus": "大腿前侧 · 臀部 · 核心",
+     "equipment": "哑铃 / 壶铃",
+     "sets": "3 组 × 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双手捧一只哑铃贴在胸前，双脚略宽于肩、脚尖微向外展约 15–30°。",
+      "挺胸收腹，屈髋屈膝往下蹲到大腿接近平行地面，双肘顺势落在大腿内侧。",
+      "脚掌踩稳发力站起，顶峰夹紧臀部。"
+     ],
+     "avoid": "不要脚跟离地，也不要膝盖往里扣（内扣）。"
+    },
+    {
+     "id": "romanian-deadlift",
+     "name": "罗马尼亚硬拉",
+     "en": "Romanian Deadlift",
+     "image": "workouts/romanian-deadlift.jpg",
+     "focus": "大腿后侧（腘绳肌）· 臀部 · 下背",
+     "equipment": "杠铃 / 哑铃",
+     "sets": "3 组 × 10–12 次",
+     "rest": "75 秒",
+     "difficulty": "进阶",
+     "cues": [
+      "双脚与髋同宽，膝盖微屈锁住角度，杠铃或哑铃紧贴大腿前侧。",
+      "想象屁股往后推去碰墙，保持背部笔直，沿小腿缓慢下放至大腿后侧有明显拉伸感。",
+      "臀部和腿后侧发力把髋部往前顶回直立。"
+     ],
+     "avoid": "不是弯腰够地！全程不能弓背，杠铃不要离开腿往前飘。"
+    },
+    {
+     "id": "seated-leg-curl",
+     "name": "坐姿腿弯举",
+     "en": "Seated Leg Curl",
+     "image": "workouts/seated-leg-curl.jpg",
+     "focus": "大腿后侧（腘绳肌）",
+     "equipment": "坐姿腿弯举机",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调好靠背让膝关节对准器械转轴，滚垫压在脚踝上方、压腿垫卡紧大腿。",
+      "呼气发力把小腿向后下方弯举到底，停顿 1 秒感受大腿后侧收紧。",
+      "吸气慢速还原，不要让配重直接砸回去。"
+     ],
+     "avoid": "不要借臀部抬起或甩腿借力。"
+    },
+    {
+     "id": "split-squat",
+     "name": "哑铃分腿蹲",
+     "en": "Dumbbell Split Squat",
+     "image": "workouts/split-squat.jpg",
+     "focus": "臀大肌 · 股四头肌 · 单腿稳定",
+     "equipment": "哑铃（可进阶后脚垫凳）",
+     "sets": "3 组 × 每侧 10 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "前后大跨步站稳，双手各拎一只哑铃自然垂于体侧，上身略微前倾。",
+      "垂直向下蹲至后膝接近地面（不砸地），前脚全脚掌踩稳发力蹬起。",
+      "做完一侧全部次数再换腿。"
+     ],
+     "avoid": "前膝不要往内扣，步伐不要太窄以免重心不稳。"
+    },
+    {
+     "id": "leg-extension",
+     "name": "坐姿腿屈伸",
+     "en": "Leg Extension",
+     "image": "workouts/leg-extension.jpg",
+     "focus": "股四头肌孤立（大腿前侧）",
+     "equipment": "腿屈伸机",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调靠背让膝盖窝贴住座垫前缘、膝关节对齐转轴，滚垫压在脚背上方。",
+      "呼气平稳把小腿向前抬起至接近伸直，顶峰停顿 1 秒感受大腿前侧收紧。",
+      "吸气慢速下放，不让配重直接相撞。"
+     ],
+     "avoid": "不要用爆发力猛踢腿，也不要选过重导致膝盖不舒服。"
+    }
+   ]
+  },
+  {
+   "id": "chest",
+   "group": "胸部",
+   "title": "胸部推举与夹胸",
+   "subtitle": "以固定器械和哑铃为主，推胸更安全、不压肩",
+   "tags": [
+    "胸大肌",
+    "上胸",
+    "安全推举"
+   ],
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
+   "notes": [
+    "推胸前先“沉肩 + 肩胛骨微微后收夹紧靠垫”，把胸挺起来，这样发力全在胸上、不会肩膀前侧疼。"
+   ],
+   "exercises": [
+    {
+     "id": "chest-press",
+     "name": "器械坐姿推胸",
+     "en": "Machine Chest Press",
+     "image": "workouts/chest-press.jpg",
+     "focus": "胸大肌中束 · 三头肌",
+     "equipment": "坐姿推胸机",
+     "sets": "4 组 × 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调节座椅高度，让把手大概对齐胸口中下部（乳头连线附近）。",
+      "挺胸沉肩贴紧靠背，呼气平稳向前推出至手臂接近伸直（肘部留一点微屈）。",
+      "吸气慢速控制还原，感受胸部拉伸。"
+     ],
+     "avoid": "推出去时不要把肩膀往前顶（圆肩），不要耸肩。"
+    },
+    {
+     "id": "incline-db-press",
+     "name": "上斜哑铃卧推",
+     "en": "Incline Dumbbell Press",
+     "image": "workouts/incline-db-press.jpg",
+     "focus": "上胸 · 前束",
+     "equipment": "哑铃 + 上斜凳（30°）",
+     "sets": "3 组 × 10–12 次",
+     "rest": "75 秒",
+     "difficulty": "入门",
+     "cues": [
+      "靠背调到约 30°（别太陡，不然变成练肩），双脚踩实地面、肩胛骨夹紧贴凳。",
+      "大臂与身体夹角约 45°，呼气向上推起至哑铃靠近但不相撞。",
+      "吸气慢速下放至上胸两侧。"
+     ],
+     "avoid": "大臂不要打开成 90° T 字形，容易挤压肩关节。"
+    },
+    {
+     "id": "pec-deck",
+     "name": "蝴蝶机夹胸",
+     "en": "Pec Deck / Butterfly",
+     "image": "workouts/pec-deck.jpg",
+     "frames": [
+      "workouts/pec-deck.jpg",
+      "workouts/pec-deck-2.jpg"
+     ],
+     "focus": "胸肌中缝 · 孤立泵感",
+     "equipment": "蝴蝶机",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "调好座椅使把手与胸口同高，手肘微屈固定角度，想象用双臂抱一棵大树。",
+      "呼气发力把双臂向中间夹拢，顶峰用力夹胸停顿 1 秒。",
+      "慢速打开到胸部有充分拉伸感即可，不要向后甩过头。"
+     ],
+     "avoid": "肘部角度不要来回弯曲变成“推”，也不要耸肩。"
+    },
+    {
+     "id": "pushups",
+     "name": "标准俯卧撑",
+     "en": "Push-Ups",
+     "image": "workouts/pushups.jpg",
+     "frames": [
+      "workouts/pushups.jpg",
+      "workouts/pushups-2.jpg"
+     ],
+     "focus": "胸肌 · 核心 · 三头肌",
+     "equipment": "自重 / 瑜伽垫",
+     "sets": "3 组 × 力竭前 2 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双手略宽于肩撑地，收紧臀腹让头到脚跟成一条直线。",
+      "手肘斜向后约 45° 弯曲，慢速下放至胸口接近地面，再推起。",
+      "做不了标准款可以把双手撑在史密斯杆或平凳上做上斜俯卧撑。"
+     ],
+     "avoid": "不要塌腰掉屁股，也不要屁股撅太高。"
+    },
+    {
+     "id": "cable-crossover",
+     "name": "高位绳索夹胸",
+     "en": "Cable Crossover",
+     "image": "workouts/cable-crossover.jpg",
+     "frames": [
+      "workouts/cable-crossover.jpg",
+      "workouts/cable-crossover-2.jpg"
+     ],
+     "focus": "胸肌下沿 · 中缝雕刻",
+     "equipment": "龙门架双侧高位",
+     "sets": "3 组 × 12–15 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "两侧滑轮调高，抓 D 型把手向前迈一步、前后脚站稳，上身微前倾。",
+      "手肘微屈固定，双臂沿弧线向斜下方（小腹前）夹拢，顶峰夹紧胸肌停顿 1 秒。",
+      "慢速展开至手肘与肩齐平，感受胸部拉伸。"
+     ],
+     "avoid": "不要借身体往前压的惯性，手臂不要往后甩过头伤肩。"
+    },
+    {
+     "id": "db-bench-press",
+     "name": "平凳哑铃卧推",
+     "en": "Dumbbell Bench Press",
+     "image": "workouts/db-bench-press.jpg",
+     "frames": [
+      "workouts/db-bench-press.jpg",
+      "workouts/db-bench-press-2.jpg"
+     ],
+     "focus": "胸大肌整体 · 核心稳定",
+     "equipment": "哑铃 + 平凳",
+     "sets": "4 组 × 8–12 次",
+     "rest": "75 秒",
+     "difficulty": "入门",
+     "cues": [
+      "平躺凳上双脚踩实，肩胛骨微收沉肩贴凳，腰部留自然微拱。",
+      "大臂与躯干呈约 45° 角，吸气下放哑铃至胸口两侧，呼气垂直推起。",
+      "顶峰不要用力把两只哑铃撞在一起，保持胸肌持续发力。"
+     ],
+     "avoid": "不要耸肩、不要手腕过度后折，新手别贪重。"
+    }
+   ]
+  },
+  {
+   "id": "shoulders-arms",
+   "group": "肩臂",
+   "title": "肩部线条与手臂",
+   "subtitle": "把肩拉宽、视觉显腰细，顺带强化二头三头",
+   "tags": [
+    "肩中束",
+    "显腰细",
+    "二头三头"
+   ],
+   "duration": "每次任选 4–5 个 · 约 25–35 分钟",
+   "notes": [
+    "练肩最怕重量太大导致耸肩借力；侧平举用 4–8 kg 小哑铃做标准比甩大重量有效得多。"
+   ],
+   "exercises": [
+    {
+     "id": "db-shoulder-press",
+     "name": "坐姿哑铃推举",
+     "en": "Dumbbell Shoulder Press",
+     "image": "workouts/db-shoulder-press.jpg",
+     "frames": [
+      "workouts/db-shoulder-press.jpg",
+      "workouts/db-shoulder-press-2.jpg"
+     ],
+     "focus": "三角肌前束 · 中束",
+     "equipment": "哑铃 + 靠背凳",
+     "sets": "3 组 × 10–12 次",
+     "rest": "60 秒",
+     "difficulty": "入门",
+     "cues": [
+      "座椅调到接近垂直（约 75–80°），背部贴紧靠垫，哑铃举在耳朵两侧。",
+      "肘部微微向前收约 20–30°（不在身体纯两侧），呼气垂直向上推起。",
+      "缓慢下放回到耳侧。"
+     ],
+     "avoid": "推起时不要猛挺腰离开靠背。"
+    },
+    {
+     "id": "lateral-raise",
+     "name": "哑铃侧平举",
+     "en": "Side Lateral Raise",
+     "image": "workouts/lateral-raise.jpg",
+     "frames": [
+      "workouts/lateral-raise.jpg",
+      "workouts/lateral-raise-2.jpg"
+     ],
+     "focus": "三角肌中束（拉宽肩线）",
+     "equipment": "轻哑铃",
+     "sets": "4 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "选轻重量哑铃，身体微微前倾，手肘微屈固定。",
+      "想象用肘部往两侧远处抬起，抬到与肩同高停顿 1 秒，再慢速下放。"
+     ],
+     "avoid": "不要耸肩，不要甩身体借惯性把哑铃荡起来。"
+    },
+    {
+     "id": "tricep-pushdown",
+     "name": "绳索下压",
+     "en": "Triceps Pushdown",
+     "image": "workouts/tricep-pushdown.jpg",
+     "frames": [
+      "workouts/tricep-pushdown.jpg",
+      "workouts/tricep-pushdown-2.jpg"
+     ],
+     "focus": "肱三头肌（手臂后侧）",
+     "equipment": "龙门架高位滑轮",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "大臂紧贴身体两侧锁住不动，只动小臂。",
+      "呼气向下压直手臂，到底停顿 1 秒感受手臂后侧发力，慢速放回至小臂略高于水平。"
+     ],
+     "avoid": "大臂不要跟着前后晃动，也不要靠上半身往下压。"
+    },
+    {
+     "id": "db-bicep-curl",
+     "name": "哑铃弯举",
+     "en": "Dumbbell Bicep Curl",
+     "image": "workouts/db-bicep-curl.jpg",
+     "frames": [
+      "workouts/db-bicep-curl.jpg",
+      "workouts/db-bicep-curl-2.jpg"
+     ],
+     "focus": "肱二头肌（手臂前侧）",
+     "equipment": "哑铃",
+     "sets": "3 组 × 10–12 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "挺胸站稳，双肘贴近腰侧固定不动，掌心朝前握哑铃。",
+      "呼气弯举至哑铃接近肩部，顶峰夹紧二头 1 秒，再慢速控制下放。"
+     ],
+     "avoid": "不要借晃腰甩起来，下放时别直接自由落体。"
+    },
+    {
+     "id": "hammer-curl",
+     "name": "哑铃锤式弯举",
+     "en": "Hammer Curl",
+     "image": "workouts/hammer-curl.jpg",
+     "frames": [
+      "workouts/hammer-curl.jpg",
+      "workouts/hammer-curl-2.jpg"
+     ],
+     "focus": "肱肌 · 二头外侧 · 前臂",
+     "equipment": "哑铃",
+     "sets": "3 组 × 10–12 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "双手对握哑铃（掌心相对，像拿锤子一样），大臂贴紧身体两侧不动。",
+      "呼气将哑铃向上弯举至肩前，顶峰停顿 1 秒再慢速控制下放。"
+     ],
+     "avoid": "不要晃腰借力，手腕保持中立别乱翻。"
+    },
+    {
+     "id": "overhead-tricep-ext",
+     "name": "过头绳索臂屈伸",
+     "en": "Overhead Cable Tricep Extension",
+     "image": "workouts/overhead-tricep-ext.jpg",
+     "frames": [
+      "workouts/overhead-tricep-ext.jpg",
+      "workouts/overhead-tricep-ext-2.jpg"
+     ],
+     "focus": "肱三头肌长头（手臂围度核心）",
+     "equipment": "龙门架 + 双头绳",
+     "sets": "3 组 × 12–15 次",
+     "rest": "45 秒",
+     "difficulty": "入门",
+     "cues": [
+      "背对龙门架，抓双头绳举过头顶、前后脚站稳微前倾，大臂尽量固定在耳侧。",
+      "呼气向前上方伸直小臂，顶峰把绳头微微向两侧分开挤压三头。",
+      "吸气慢速屈肘放回脑后，充分拉伸三头肌长头。"
+     ],
+     "avoid": "大臂不要外展太开或上下乱晃，核心收紧别塌腰。"
+    }
+   ]
+  }
+ ]
 }
