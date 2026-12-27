@@ -7,9 +7,9 @@
     "goal": 87.5,
     "act": 1.5,
     "deficit": 850,
-    "protK": 1.6,
+    "protK": 2.0,
     "goalDate": "2027-01-18",
-    "fatK": 0.57
+    "fatK": 0.9
   },
   "foods": [
     {
