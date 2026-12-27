@@ -49,7 +49,7 @@ GitHub 上会出现红叉：马上用 `tools/log.py` 修好再推，网页在修
 ## 部署
 
 - GitHub Pages：`.github/workflows/pages.yml` 在每次推到 `main` 时打包 `dist/` 并发布（Settings → Pages → Source 要是「GitHub Actions」）。
-- Vercel：按 `vercel.json` 跑 `npm run build`、发布 `dist/`；`main` 是正式环境，其他分支是预览。
+- Vercel：按 `vercel.json` 跑 `npm run build`、发布 `dist/`；`main` 是正式环境，其他分支是预览。**Joey 以后日常默认使用 Vercel 正式站 https://cut-tracker-sable.vercel.app**（发链接或检查线上页面时优先用这个）。
 - 打包用相对路径（`base: './'`），同一份产物在 `/cut-tracker/` 子路径和根路径都能用。不要改成绝对路径。
 
 ## 之后
