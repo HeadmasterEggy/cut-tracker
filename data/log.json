@@ -1899,6 +1899,45 @@
     }
    ],
    "ex": []
+  },
+  "2026-12-29": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "鸡胸肉（熟）",
+     "label": "鸡胸肉（熟） 200g",
+     "kcal": 330.0,
+     "protein": 62.0,
+     "fat": 7.2,
+     "carbs": 0.0
+    },
+    {
+     "name": "Lankan Curry House 黄米饭 Yellow Rice（估）",
+     "label": "Lankan Curry House 黄米饭 Yellow Rice（估） 200g",
+     "kcal": 320.0,
+     "protein": 6.0,
+     "fat": 8.0,
+     "carbs": 56.0,
+     "fiber": 1.2
+    }
+   ],
+   "ex": []
   }
  },
  "weights": {
