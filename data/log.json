@@ -1946,14 +1946,6 @@
      "fiber": 7.3
     },
     {
-     "name": "鸡胸肉（熟）",
-     "label": "鸡胸肉（熟） 200g",
-     "kcal": 330.0,
-     "protein": 62.0,
-     "fat": 7.2,
-     "carbs": 0.0
-    },
-    {
      "name": "Lankan Curry House 红米饭 Red Rice（估）",
      "label": "Lankan Curry House 红米饭 Red Rice（估） 200g",
      "kcal": 236.0,
@@ -1961,6 +1953,14 @@
      "fat": 1.8,
      "carbs": 48.0,
      "fiber": 4.0
+    },
+    {
+     "name": "鸡胸肉（熟）",
+     "label": "鸡胸肉（熟） 150g",
+     "kcal": 247.5,
+     "protein": 46.5,
+     "fat": 5.4,
+     "carbs": 0.0
     }
    ],
    "ex": []
