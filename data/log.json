@@ -2710,7 +2710,11 @@
             "肘部微微向前收约 20–30°（不在身体纯两侧），呼气垂直向上推起。",
             "缓慢下放回到耳侧。"
           ],
-          "avoid": "推起时不要猛挺腰离开靠背。"
+          "avoid": "推起时不要猛挺腰离开靠背。",
+          "frames": [
+            "workouts/db-shoulder-press-2.jpg",
+            "workouts/db-shoulder-press.jpg"
+          ]
         },
         {
           "id": "lateral-raise",
@@ -2726,7 +2730,11 @@
             "选轻重量哑铃，身体微微前倾，手肘微屈固定。",
             "想象用肘部往两侧远处抬起，抬到与肩同高停顿 1 秒，再慢速下放。"
           ],
-          "avoid": "不要耸肩，不要甩身体借惯性把哑铃荡起来。"
+          "avoid": "不要耸肩，不要甩身体借惯性把哑铃荡起来。",
+          "frames": [
+            "workouts/lateral-raise-2.jpg",
+            "workouts/lateral-raise.jpg"
+          ]
         },
         {
           "id": "tricep-pushdown",
@@ -2742,7 +2750,11 @@
             "大臂紧贴身体两侧锁住不动，只动小臂。",
             "呼气向下压直手臂，到底停顿 1 秒感受手臂后侧发力，慢速放回至小臂略高于水平。"
           ],
-          "avoid": "大臂不要跟着前后晃动，也不要靠上半身往下压。"
+          "avoid": "大臂不要跟着前后晃动，也不要靠上半身往下压。",
+          "frames": [
+            "workouts/tricep-pushdown-2.jpg",
+            "workouts/tricep-pushdown.jpg"
+          ]
         },
         {
           "id": "db-bicep-curl",
