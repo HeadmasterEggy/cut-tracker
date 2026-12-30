@@ -1982,6 +1982,96 @@
     }
    ],
    "ex": []
+  },
+  "2026-12-30": {
+   "foods": [
+    {
+     "name": "Lankan Curry House 红米饭 Red Rice（估）",
+     "label": "Lankan Curry House 红米饭 Red Rice（估） 120g",
+     "kcal": 141.6,
+     "protein": 3.2,
+     "fat": 1.1,
+     "carbs": 28.8,
+     "fiber": 2.4
+    },
+    {
+     "name": "鸡胸肉（熟）",
+     "label": "鸡胸肉（熟） 350g",
+     "kcal": 577.5,
+     "protein": 108.5,
+     "fat": 12.6,
+     "carbs": 0.0
+    },
+    {
+     "name": "Lankan Curry House 土豆咖喱 Potato Curry（估）",
+     "label": "Lankan Curry House 土豆咖喱 Potato Curry（估） 280g",
+     "kcal": 358.4,
+     "protein": 5.6,
+     "fat": 19.6,
+     "carbs": 39.2,
+     "fiber": 5.0
+    },
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 2个",
+     "kcal": 140.0,
+     "protein": 12.6,
+     "fat": 9.6,
+     "carbs": 0.8
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "草莓 450g",
+     "label": "草莓 450g",
+     "kcal": 144.0,
+     "protein": 3.2,
+     "fat": 1.4,
+     "carbs": 34.7,
+     "fiber": 9.0
+    },
+    {
+     "name": "冰拿铁 1 杯（估：全脂奶无糖）",
+     "label": "冰拿铁 1 杯（估：全脂奶无糖）",
+     "kcal": 145.0,
+     "protein": 7.3,
+     "fat": 7.5,
+     "carbs": 11.0,
+     "fiber": 0.0
+    },
+    {
+     "name": "Café Leura 烟熏三文鱼 Poke Bowl（少沾 mayo，估）",
+     "label": "Café Leura 烟熏三文鱼 Poke Bowl（少沾 mayo，估）",
+     "kcal": 542.0,
+     "protein": 28.5,
+     "fat": 24.2,
+     "carbs": 51.7,
+     "fiber": 10.7
+    },
+    {
+     "name": "Gamberoni 12寸薄底大虾披萨（去 aioli 酱，估）",
+     "label": "Gamberoni 12寸薄底大虾披萨（去 aioli 酱，估）",
+     "kcal": 1135.0,
+     "protein": 69.0,
+     "fat": 35.0,
+     "carbs": 134.0,
+     "fiber": 7.5
+    }
+   ],
+   "ex": [
+    {
+     "type": "徒步/步行（40,069步 / 28.39km）",
+     "min": 341,
+     "kcal": 2292
+    }
+   ]
   }
  },
  "weights": {
