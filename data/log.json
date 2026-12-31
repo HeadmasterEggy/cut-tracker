@@ -2072,6 +2072,54 @@
      "kcal": 2292
     }
    ]
+  },
+  "2026-12-31": {
+   "foods": [
+    {
+     "name": "鸡蛋",
+     "label": "鸡蛋 3个",
+     "kcal": 210.0,
+     "protein": 18.9,
+     "fat": 14.4,
+     "carbs": 1.2
+    },
+    {
+     "name": "全脂奶",
+     "label": "全脂奶 468g（约 454ml）",
+     "kcal": 295.0,
+     "protein": 15.4,
+     "fat": 15.4,
+     "carbs": 21.8,
+     "fiber": 0.0
+    },
+    {
+     "name": "鸡胸肉（熟）",
+     "label": "鸡胸肉（熟） 300g",
+     "kcal": 495.0,
+     "protein": 93.0,
+     "fat": 10.8,
+     "carbs": 0.0
+    },
+    {
+     "name": "Lankan Curry House 椰汁南瓜咖喱 Pumpkin Gravy（估）",
+     "label": "Lankan Curry House 椰汁南瓜咖喱 Pumpkin Gravy（估） 150g",
+     "kcal": 174.0,
+     "protein": 3.0,
+     "fat": 12.0,
+     "carbs": 13.5,
+     "fiber": 2.4
+    },
+    {
+     "name": "Lankan Curry House 土豆咖喱 Potato Curry（估）",
+     "label": "Lankan Curry House 土豆咖喱 Potato Curry（估） 160g",
+     "kcal": 204.8,
+     "protein": 3.2,
+     "fat": 11.2,
+     "carbs": 22.4,
+     "fiber": 2.9
+    }
+   ],
+   "ex": []
   }
  },
  "weights": {
@@ -2097,7 +2145,8 @@
   "2026-12-26": 90.3,
   "2026-12-27": 89.4,
   "2026-12-28": 89.8,
-  "2026-12-29": 89.5
+  "2026-12-29": 89.5,
+  "2026-12-31": 89.8
  },
  "setupDone": true,
  "coach": {
